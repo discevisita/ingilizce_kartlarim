@@ -157,16 +157,17 @@ function chooseEnglishVoice(){
  const voices=window.speechSynthesis.getVoices();
  const english=voices.filter(v=>/^en(-|$)/i.test(v.lang));
  if(!english.length)return null;
- // iPhone Safari diagnostics showed Samantha (en-US) as the selected available voice.
- // Prefer that familiar US voice; never choose a voice Safari does not expose.
- const samantha=english.find(v=>/^samantha$/i.test(v.name)&&/^en-us$/i.test(v.lang));
- if(samantha)return samantha;
- const us=english.filter(v=>/^en-us$/i.test(v.lang));
- const pool=us.length?us:english;
+ // Prefer Karen (Australian English), confirmed available in this iPhone's Safari.
+ const karen=english.find(v=>/^karen$/i.test(v.name)&&/^en-au$/i.test(v.lang));
+ if(karen)return karen;
+ // If Karen is unavailable, avoid Samantha and choose another available English voice.
+ const alternatives=english.filter(v=>!/^samantha$/i.test(v.name));
+ const pool=alternatives.length?alternatives:english;
  return pool.slice().sort((a,b)=>{
    const score=v=>{
      const n=v.name.toLowerCase();let s=0;
      if(v.localService===true)s+=30;
+     if(/^en-au$/i.test(v.lang))s+=15;
      if(/high quality|premium|enhanced|neural|natural/i.test(n))s+=20;
      if(/compact|basic/i.test(n))s-=30;
      return s;
