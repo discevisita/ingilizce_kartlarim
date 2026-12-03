@@ -93,7 +93,7 @@ function renderProgress(){const pct=state.answered?Math.round(state.correct/stat
 $("patternVerb").onchange=()=>{patternActionIndex=Number($("patternVerb").value);patternRender()};
 $("patternSubject").onchange=patternRender;
 $("patternNext").onclick=()=>{patternActionIndex=(patternActionIndex+1)%patternActions.length;patternRender()};
-$("patternCheck").onclick=()=>{const expected=patternExpected().toLowerCase().replace(/[.!?]/g,"").replace(/\\s+/g," ").trim();const answer=$("patternAnswer").value.toLowerCase().replace(/[.!?]/g,"").replace(/\\s+/g," ").trim();const ok=answer===expected;$("patternFeedback").className="pattern-feedback "+(ok?"good":"bad");$("patternFeedback").textContent=ok?"Harika! Cümlen doğru. Bir kez de sesli söyle.":"Henüz tam doğru değil. Kalıbı ve fiilin yalın hâlini kontrol et. İstersen doğru cevabı göster.";
+$("patternCheck").onclick=()=>{const expected=patternExpected().toLowerCase().replace(/[.!?]/g,"").replace(/\s+/g," ").trim();const answer=$("patternAnswer").value.toLowerCase().replace(/[.!?]/g,"").replace(/\s+/g," ").trim();const ok=answer===expected;$("patternFeedback").className="pattern-feedback "+(ok?"good":"bad");$("patternFeedback").textContent=ok?"Harika! Cümlen doğru. Bir kez de sesli söyle.":"Henüz tam doğru değil. Kalıbı ve fiilin yalın hâlini kontrol et. İstersen doğru cevabı göster.";
 };
 $("patternHint").onclick=()=>{$("patternFeedback").className="pattern-feedback";$("patternFeedback").textContent="Doğru örnek: "+patternExpected()};
 $("patternListen").onclick=()=>{if("speechSynthesis" in window){const u=new SpeechSynthesisUtterance(patternExpected());u.lang="en-US";u.rate=.88;const voice=chooseEnglishVoice();if(voice)u.voice=voice;window.speechSynthesis.cancel();window.speechSynthesis.speak(u)}};
