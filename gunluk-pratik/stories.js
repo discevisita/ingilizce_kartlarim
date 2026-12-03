@@ -26,6 +26,18 @@ window.A2_STORIES = [
       [
         "arrive",
         "varmak"
+      ],
+      [
+        "by mistake",
+        "yanlışlıkla"
+      ],
+      [
+        "wrong direction",
+        "yanlış yön"
+      ],
+      [
+        "get off",
+        "inmek"
       ]
     ],
     "focus": "Simple Past · yön sorma",
@@ -90,6 +102,18 @@ window.A2_STORIES = [
       [
         "let me know",
         "bana haber ver"
+      ],
+      [
+        "would you like",
+        "ister misin"
+      ],
+      [
+        "weather",
+        "hava durumu"
+      ],
+      [
+        "jacket",
+        "ceket"
       ]
     ],
     "focus": "Be going to / can · davet",
@@ -154,6 +178,18 @@ window.A2_STORIES = [
       [
         "luggage",
         "bagaj"
+      ],
+      [
+        "dining room",
+        "yemek salonu"
+      ],
+      [
+        "room key",
+        "oda anahtarı"
+      ],
+      [
+        "stay",
+        "konaklama"
       ]
     ],
     "focus": "Yönergeler · saatler",
@@ -218,6 +254,18 @@ window.A2_STORIES = [
       [
         "rest",
         "dinlenmek"
+      ],
+      [
+        "cough",
+        "öksürük"
+      ],
+      [
+        "medicine",
+        "ilaç"
+      ],
+      [
+        "manager",
+        "yönetici"
       ]
     ],
     "focus": "Simple Past · sağlık kelimeleri",
@@ -282,6 +330,18 @@ window.A2_STORIES = [
       [
         "of course",
         "elbette"
+      ],
+      [
+        "customer",
+        "müşteri"
+      ],
+      [
+        "assistant",
+        "görevli"
+      ],
+      [
+        "size",
+        "beden"
       ]
     ],
     "focus": "Can · mağazada rica",
@@ -346,6 +406,18 @@ window.A2_STORIES = [
       [
         "by 12",
         "12'ye kadar"
+      ],
+      [
+        "heating",
+        "ısıtma"
+      ],
+      [
+        "lunchtime",
+        "öğle yemeği vakti"
+      ],
+      [
+        "report",
+        "rapor"
       ]
     ],
     "focus": "Present Perfect ve will",
@@ -410,6 +482,18 @@ window.A2_STORIES = [
       [
         "community centre",
         "toplum merkezi"
+      ],
+      [
+        "entrance hall",
+        "giriş holü"
+      ],
+      [
+        "stairs",
+        "merdivenler"
+      ],
+      [
+        "language course",
+        "dil kursu"
       ]
     ],
     "focus": "Past Continuous ve Simple Past",
@@ -474,6 +558,18 @@ window.A2_STORIES = [
       [
         "boil",
         "kaynatmak"
+      ],
+      [
+        "vegetable",
+        "sebze"
+      ],
+      [
+        "pan",
+        "tencere"
+      ],
+      [
+        "serve",
+        "servis etmek"
       ]
     ],
     "focus": "Emir cümleleri ve sıra ifadeleri",
@@ -538,6 +634,18 @@ window.A2_STORIES = [
       [
         "return",
         "geri dönmek"
+      ],
+      [
+        "spend",
+        "zaman geçirmek"
+      ],
+      [
+        "in the afternoon",
+        "öğleden sonra"
+      ],
+      [
+        "several",
+        "birkaç"
       ]
     ],
     "focus": "Simple Past ve Present Perfect",
@@ -602,6 +710,18 @@ window.A2_STORIES = [
       [
         "have a good time",
         "iyi vakit geçirmek"
+      ],
+      [
+        "sandwich",
+        "sandviç"
+      ],
+      [
+        "fruit",
+        "meyve"
+      ],
+      [
+        "noon",
+        "öğle vakti"
       ]
     ],
     "focus": "Past Continuous ve Simple Past",
@@ -666,6 +786,14 @@ window.A2_STORIES = [
       [
         "relax",
         "rahatlamak"
+      ],
+      [
+        "health",
+        "sağlık"
+      ],
+      [
+        "keep awake",
+        "uykuyu kaçırmak"
       ]
     ],
     "focus": "Should ve emir cümleleri",
@@ -730,6 +858,18 @@ window.A2_STORIES = [
       [
         "collect",
         "gidip almak"
+      ],
+      [
+        "bank card",
+        "banka kartı"
+      ],
+      [
+        "inside",
+        "içinde"
+      ],
+      [
+        "message",
+        "mesaj"
       ]
     ],
     "focus": "Could you please · rica",
@@ -793,6 +933,18 @@ window.A2_STORIES = [
       [
         "brighten",
         "aydınlanmak"
+      ],
+      [
+        "address",
+        "adres"
+      ],
+      [
+        "pick up",
+        "yerden almak"
+      ],
+      [
+        "at once",
+        "hemen"
       ]
     ],
     "focus": "Simple Past · Past Continuous · yardım teklif etme",
@@ -857,6 +1009,18 @@ window.A2_STORIES = [
       [
         "garlic",
         "sarımsak"
+      ],
+      [
+        "move into",
+        "taşınmak"
+      ],
+      [
+        "living alone",
+        "yalnız yaşamak"
+      ],
+      [
+        "step",
+        "adım"
       ]
     ],
     "focus": "Simple Past · used to · sıra bildirme",
@@ -921,6 +1085,18 @@ window.A2_STORIES = [
       [
         "choice",
         "seçim"
+      ],
+      [
+        "empty seat",
+        "boş koltuk"
+      ],
+      [
+        "station staff",
+        "istasyon görevlileri"
+      ],
+      [
+        "lunch break",
+        "öğle molası"
       ]
     ],
     "focus": "Past modals · could have · Simple Past",
@@ -985,6 +1161,18 @@ window.A2_STORIES = [
       [
         "booking",
         "rezervasyon"
+      ],
+      [
+        "bedroom window",
+        "yatak odası penceresi"
+      ],
+      [
+        "almost full",
+        "neredeyse dolu"
+      ],
+      [
+        "top floor",
+        "en üst kat"
       ]
     ],
     "focus": "Past Perfect'e giriş · otel ve seyahat dili",
@@ -1049,6 +1237,18 @@ window.A2_STORIES = [
       [
         "perfect",
         "kusursuz"
+      ],
+      [
+        "bookshop",
+        "kitapçı"
+      ],
+      [
+        "price",
+        "fiyat"
+      ],
+      [
+        "conversation",
+        "konuşma"
       ]
     ],
     "focus": "Simple Past · dolaylı anlatım · rica",
@@ -1113,6 +1313,18 @@ window.A2_STORIES = [
       [
         "shared",
         "ortak kullanılan"
+      ],
+      [
+        "remove",
+        "kaldırmak"
+      ],
+      [
+        "pile",
+        "yığın"
+      ],
+      [
+        "tools",
+        "aletler"
       ]
     ],
     "focus": "Past Simple · Past Perfect · topluluk ve iş birliği",
@@ -1177,6 +1389,18 @@ window.A2_STORIES = [
       [
         "in the end",
         "sonunda"
+      ],
+      [
+        "bakery",
+        "pastane"
+      ],
+      [
+        "care",
+        "özen"
+      ],
+      [
+        "order",
+        "sipariş"
       ]
     ],
     "focus": "Simple Past · because / so · hata anlatma",
@@ -1241,6 +1465,18 @@ window.A2_STORIES = [
       [
         "safely",
         "güvenli şekilde"
+      ],
+      [
+        "village",
+        "köy"
+      ],
+      [
+        "forest",
+        "orman"
+      ],
+      [
+        "marked trail",
+        "işaretli patika"
       ]
     ],
     "focus": "Past Continuous · Simple Past · güvenli karar verme",
@@ -1305,6 +1541,18 @@ window.A2_STORIES = [
       [
         "repair",
         "tamir etmek"
+      ],
+      [
+        "neighbour",
+        "komşu"
+      ],
+      [
+        "knock on",
+        "kapısını çalmak"
+      ],
+      [
+        "fresh bread",
+        "taze ekmek"
       ]
     ],
     "focus": "Simple Past · although / while · nazik davet",
@@ -1369,6 +1617,18 @@ window.A2_STORIES = [
       [
         "smoothly",
         "sorunsuz şekilde"
+      ],
+      [
+        "laptop",
+        "dizüstü bilgisayar"
+      ],
+      [
+        "cloud folder",
+        "bulut klasörü"
+      ],
+      [
+        "download",
+        "indirmek"
       ]
     ],
     "focus": "Past Perfect · Simple Past · problem çözme",
@@ -1433,6 +1693,18 @@ window.A2_STORIES = [
       [
         "hold a story",
         "bir hikâye barındırmak"
+      ],
+      [
+        "wooden",
+        "ahşap"
+      ],
+      [
+        "bicycle",
+        "bisiklet"
+      ],
+      [
+        "photograph",
+        "fotoğraf"
       ]
     ],
     "focus": "Used to · Past Continuous · geçmiş alışkanlıklar",
@@ -1497,6 +1769,18 @@ window.A2_STORIES = [
       [
         "relief",
         "rahatlama"
+      ],
+      [
+        "newspaper",
+        "gazete"
+      ],
+      [
+        "shopkeeper",
+        "dükkân sahibi"
+      ],
+      [
+        "elderly",
+        "yaşlı"
       ]
     ],
     "focus": "Simple Past · although · ahlaki seçim",
@@ -1561,6 +1845,18 @@ window.A2_STORIES = [
       [
         "give up",
         "vazgeçmek"
+      ],
+      [
+        "waiter",
+        "garson"
+      ],
+      [
+        "confidently",
+        "özgüvenli şekilde"
+      ],
+      [
+        "order",
+        "sipariş"
       ]
     ],
     "focus": "Past Simple · Past Continuous · phrasal verb: give up",
