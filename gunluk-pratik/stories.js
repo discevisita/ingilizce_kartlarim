@@ -4,8 +4,8 @@ window.A2_STORIES = [
     "unit": "Daily life",
     "type": "Hikâye",
     "title": "The Wrong Bus",
-    "text": "Emma got on the number 16 bus on Saturday. She wanted to visit the city museum. After ten minutes, she noticed that the streets looked unfamiliar. The driver told her to take bus 18. A woman at the next stop helped her read the map. Emma arrived twenty minutes later.",
-    "tr": "Emma cumartesi günü 16 numaralı otobüse bindi. Şehir müzesini ziyaret etmek istiyordu. On dakika sonra sokakların tanıdık olmadığını fark etti. Şoför ona 18 numaralı otobüse binmesini söyledi. Bir kadın haritayı okumasına yardım etti. Emma yirmi dakika sonra vardı.",
+    "text": "Emma wanted to visit the city museum on Saturday. She checked the bus map, but she got on the number 16 bus by mistake. When she saw that the bus was going in the wrong direction, she asked the driver for help. He told her to get off at the next stop and take bus 18. Emma changed buses and arrived at the museum twenty minutes later.",
+    "tr": "Emma cumartesi günü şehir müzesini ziyaret etmek istiyordu. Otobüs haritasına baktı ama yanlışlıkla 16 numaralı otobüse bindi. Otobüsün yanlış yöne gittiğini görünce şoförden yardım istedi. Şoför ona bir sonraki durakta inip 18 numaralı otobüse binmesini söyledi. Emma otobüs değiştirdi ve yirmi dakika sonra müzeye vardı.",
     "words": [
       [
         "notice",
@@ -31,10 +31,10 @@ window.A2_STORIES = [
     "focus": "Simple Past · yön sorma",
     "questions": [
       {
-        "q": "Why did Emma ask the driver?",
+        "q": "Why did Emma ask the driver for help?",
         "a": [
+          "The bus was going in the wrong direction.",
           "She was hungry.",
-          "The streets looked unfamiliar.",
           "She lost her bag."
         ],
         "c": 1,
