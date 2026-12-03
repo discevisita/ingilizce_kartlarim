@@ -890,10 +890,6 @@ window.A2_STORIES = [
       [
         "first",
         "ilk"
-      ],
-      [
-        "salt",
-        "tuz"
       ]
     ],
     "focus": "Emir cümleleri ve sıra ifadeleri",
@@ -1354,6 +1350,10 @@ window.A2_STORIES = [
       [
         "under",
         "altında"
+      ],
+      [
+        "train tomorrow morning",
+        "yarın sabahki tren"
       ]
     ],
     "focus": "Could you please · rica",
@@ -1813,6 +1813,10 @@ window.A2_STORIES = [
       [
         "short wait",
         "kısa bekleyiş"
+      ],
+      [
+        "another room",
+        "başka bir oda"
       ]
     ],
     "focus": "Past Perfect'e giriş · otel ve seyahat dili",
