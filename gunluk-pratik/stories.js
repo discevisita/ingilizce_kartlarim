@@ -2599,6 +2599,14 @@ window.A2_STORIES = [
       [
         "right away",
         "hemen"
+      ],
+      [
+        "two glasses of water",
+        "iki bardak su"
+      ],
+      [
+        "bring them right away",
+        "hemen getirmek"
       ]
     ],
     "questions": [
@@ -2751,6 +2759,10 @@ window.A2_STORIES = [
       [
         "appreciate",
         "takdir etmek"
+      ],
+      [
+        "platform three",
+        "üçüncü peron"
       ]
     ],
     "questions": [
@@ -2823,6 +2835,10 @@ window.A2_STORIES = [
       [
         "book online",
         "internetten rezervasyon yapmak"
+      ],
+      [
+        "per person",
+        "kişi başı"
       ]
     ],
     "questions": [
@@ -4749,12 +4765,12 @@ window.A2_STORIES = [
         "ayrı tepsi"
       ],
       [
-        "remove your jacket",
-        "ceketinizi çıkarmak"
-      ],
-      [
         "international flights",
         "uluslararası uçuşlar"
+      ],
+      [
+        "take off your belt",
+        "kemerinizi çıkarmak"
       ]
     ],
     "questions": [
