@@ -84,7 +84,7 @@ let patternType="want",patternActionIndex=0,patternQuestion=0,patternCorrect=0,p
 {q:"Look at the sky! It ___ rain.",a:["is going to","will have","has"],c:0,e:"Kanıta dayalı tahmin: be going to."},
 {q:"At this time tomorrow, we ___ to Ankara.",a:["will be driving","drive","have driven"],c:0,e:"Future Continuous: will be + V-ing."},
 {q:"By Friday, I ___ the project.",a:["will finish","will have finished","finished"],c:1,e:"Future Perfect: will have + V3."}
-;
+];
 let state={read:0,gram:0,qi:0,correct:0,answered:0,readDone:[],days:[],doneToday:[],quizDone:false};try{state={...state,...JSON.parse(localStorage.getItem("coach-state")||"{}")}}catch(e){}if(!state.levelTrack)state.levelTrack={reads:[],answered:0,correct:0};
 const $=id=>document.getElementById(id);function save(){localStorage.setItem("coach-state",JSON.stringify(state))}
 function today(){return new Date().toISOString().slice(0,10)}function touch(){if(!state.days.includes(today()))state.days.push(today());save()}
