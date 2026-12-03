@@ -1,0 +1,22 @@
+const DECKS={words:[
+{front:"accept",meaning:"Kabul etmek",example:"I accept your offer.",translation:"Teklifini kabul ediyorum."},
+{front:"arrive",meaning:"Ulaşmak; varmak",example:"We arrive at six.",translation:"Saat altıda varıyoruz."},
+{front:"believe",meaning:"İnanmak",example:"I believe you.",translation:"Sana inanıyorum."},
+{front:"borrow",meaning:"Ödünç almak",example:"Can I borrow your pen?",translation:"Kalemini ödünç alabilir miyim?"},
+{front:"bring",meaning:"Getirmek",example:"Please bring some water.",translation:"Lütfen biraz su getir."},
+{front:"build",meaning:"İnşa etmek",example:"They build houses.",translation:"Evler inşa ederler."},
+{front:"choose",meaning:"Seçmek",example:"Choose your favorite color.",translation:"En sevdiğin rengi seç."},
+{front:"clean",meaning:"Temizlemek",example:"I clean my room every day.",translation:"Odamı her gün temizlerim."},
+{front:"decide",meaning:"Karar vermek",example:"I decided to stay home.",translation:"Evde kalmaya karar verdim."},
+{front:"explain",meaning:"Açıklamak",example:"Please explain this word.",translation:"Lütfen bu kelimeyi açıkla."},
+{front:"forget",meaning:"Unutmak",example:"Don't forget your keys.",translation:"Anahtarlarını unutma."},
+{front:"happen",meaning:"Olmak; meydana gelmek",example:"What happened yesterday?",translation:"Dün ne oldu?"},
+{front:"improve",meaning:"Geliştirmek",example:"I want to improve my English.",translation:"İngilizcemi geliştirmek istiyorum."},
+{front:"invite",meaning:"Davet etmek",example:"I invited my friends.",translation:"Arkadaşlarımı davet ettim."},
+{front:"learn",meaning:"Öğrenmek",example:"I learn English every day.",translation:"Her gün İngilizce öğreniyorum."},
+{front:"leave",meaning:"Ayrılmak",example:"I leave home at eight.",translation:"Evden saat sekizde ayrılırım."},
+{front:"remember",meaning:"Hatırlamak",example:"I remember his name.",translation:"Onun adını hatırlıyorum."},
+{front:"spend",meaning:"Harcamak; vakit geçirmek",example:"I spend time with my family.",translation:"Ailemle vakit geçiririm."},
+{front:"travel",meaning:"Seyahat etmek",example:"We travel every summer.",translation:"Her yaz seyahat ederiz."},
+{front:"understand",meaning:"Anlamak",example:"I understand the question.",translation:"Soruyu anlıyorum."}
+],sentences:[],verbs:[]};
