@@ -34,6 +34,6 @@ function mark(known){let p=saved();p[deck]=p[deck]||[];if(known&&!p[deck].includ
 $('picker').onchange=()=>{idx=Number($('picker').value);render()};$('tenseFilter').onchange=()=>{idx=0;render()};$('cardSearch').oninput=()=>{idx=0;render()};
 $('card').onclick=()=> $('inner').classList.toggle('flip');$('audio').onclick=e=>{e.stopPropagation();say(deck==='sentences'&&$('tenseFilter').value!=='all'&&visibleIndices.indexOf(idx)===0?DECKS[deck][idx].front:$('front').textContent)};$('exampleAudio').onclick=e=>{e.stopPropagation();say($('example').textContent)};
 $('know').onclick=()=>mark(true);$('miss').onclick=()=>mark(false);$('next').onclick=()=>move(1);$('prev').onclick=()=>move(-1);
-document.querySelectorAll('[data-deck]').forEach(b=>b.onclick=()=>{deck=b.dataset.deck;idx=0;document.querySelectorAll('[data-deck]').forEach(x=>x.classList.toggle('active',x===b));setupTenseFilter();render()});
+document.querySelectorAll('[data-deck]').forEach(b=>b.onclick=()=>{deck=b.dataset.deck;idx=0;document.querySelectorAll('[data-deck]').forEach(x=>x.classList.toggle('active',x===b));setupTenseFilter();const total=(DECKS[deck]||[]).length;$('counter').textContent='1 / '+total;render()});
 let sx=0;$('card').addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});$('card').addEventListener('touchend',e=>{let d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>55)move(d<0?1:-1)},{passive:true});
 if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('./sw.js'));setupTenseFilter();render();</script></body></html>
