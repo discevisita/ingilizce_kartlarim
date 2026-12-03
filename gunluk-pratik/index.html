@@ -197,6 +197,6 @@ const oldLevel=level;
 level=function(){return "A2 · Temel program"};
 const oldLevelProgress=levelProgress;
 levelProgress=function(){const n=Object.keys(state.storyResults||{}).filter(k=>state.storyResults[k].complete).length;return {pct:Math.round(n/lessons.length*100),detail:n+"/"+lessons.length+" A2 dersi tamamlandı. B1 için ayrıca beceri değerlendirmesi gerekir."};};
-renderRead();renderProgress();
+renderRead=renderStory;renderRead();renderProgress();
 })();
 </script></body></html>
