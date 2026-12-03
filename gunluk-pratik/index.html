@@ -195,9 +195,11 @@ function renderStory(){
  $("readMeta").textContent="Ders "+(state.read+1)+" / "+lessons.length+" · "+l.unit+" · "+l.type;
  $("readLevel").textContent="A2 · "+l.unit+" · "+l.type;
  $("readTitle").textContent=l.title;
- $("writingPrompt").textContent=l.prompt;
- $("writingAnswer").value=state.writings&&state.writings[state.read]||"";
- $("writingFeedback").textContent="";
+ renderInteractiveStory(l.text,l.words);
+ $("storyFocus").textContent="Bu derste: "+l.focus;
+ $("readTranslation").textContent=l.tr;
+ $("readTranslation").style.display="none";
+ $("showTranslation").textContent="Türkçe çeviriyi göster";
  const vocab=$("vocab");vocab.innerHTML="";
  l.words.forEach(w=>{const b=document.createElement("button");b.className="word vocab-word";const a=document.createElement("b");a.textContent=w[0];const m=document.createElement("span");m.textContent=w[1];b.append(a,m);b.onclick=()=>speakVocabWord(w[0]);vocab.append(b)});
  qi=0;correct=0;renderQuestion();
@@ -209,7 +211,7 @@ function renderQuestion(){
  $("storyOptions").innerHTML="";$("storyFeedback").textContent="";$("storyNext").disabled=true;answered=false;
  q.a.forEach((a,i)=>{const b=document.createElement("button");b.className="option";b.textContent=a;b.onclick=()=>{if(answered)return;answered=true;const ok=i===q.c;if(ok)correct++;state.answered++;state.correct+=ok?1:0;state.levelTrack.answered++;state.levelTrack.correct+=ok?1:0;[...$("storyOptions").children].forEach((x,j)=>{x.disabled=true;if(j===q.c)x.classList.add("correct")});if(!ok)b.classList.add("wrong");$("storyFeedback").textContent=(ok?"Doğru. ":"Tekrar incele. ")+q.why;$("storyNext").disabled=false;$("storyNext").textContent=qi===2?"Anlama bölümünü bitir":"Sonraki soru";save()};$("storyOptions").append(b)});
 }
-$("storyNext").onclick=()=>{if(!answered)return;if(qi<2){qi++;renderQuestion()}else{$("storyQuestion").textContent="Anlama bölümü tamamlandı · "+correct+"/3";$("storyOptions").innerHTML="";$("storyFeedback").textContent="Şimdi kelimeleri gözden geçir ve kendi cümleni yaz.";$("storyNext").disabled=true;$("storyNext").textContent="Tamamlandı"}};
+$("storyNext").onclick=()=>{if(!answered)return;if(qi<2){qi++;renderQuestion()}else{$("storyQuestion").textContent="Anlama bölümü tamamlandı · "+correct+"/3";$("storyOptions").innerHTML="";$("storyFeedback").textContent="Şimdi öyküdeki kelimeleri gözden geçir.";$("storyNext").disabled=true;$("storyNext").textContent="Tamamlandı"}};
 $("saveWriting").onclick=()=>{const a=$("writingAnswer").value.trim();if(a.length<12){$("writingFeedback").textContent="Lütfen İngilizce en az bir anlamlı cümle yaz.";return;}state.writings=state.writings||{};state.writings[state.read]=a;state.storyResults=state.storyResults||{};state.storyResults[state.read]={complete:true,correct,total:3};if(!state.readDone.includes(state.read))state.readDone.push(state.read);state.reviewCards=state.reviewCards||[];lessons[state.read].words.forEach(w=>{if(!state.reviewCards.some(c=>c.word===w[0]))state.reviewCards.push({word:w[0],meaning:w[1],due:Date.now()+86400000,interval:1})});save();$("writingFeedback").textContent="Yanıtın kaydedildi. Ders tamamlandı; kelimeler yarın tekrar listene gelecek.";renderProgress()};
 $("nextRead").onclick=()=>{state.read=(state.read+1)%lessons.length;save();renderRead()};
 $("reviewNow").onclick=()=>{const due=(state.reviewCards||[]).filter(c=>c.due<=Date.now());if(!due.length){$("reviewSummary").textContent="Bugün tekrar zamanı gelen kelime yok.";return;}const c=due[0];const yes=confirm(c.word+"\nAnlamı: "+c.meaning+"\nHatırladın mı?");c.interval=yes?Math.min(c.interval*2,30):1;c.due=Date.now()+c.interval*86400000;save();renderProgress()};
