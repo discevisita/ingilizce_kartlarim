@@ -654,6 +654,14 @@ window.A2_STORIES = [
       [
         "what size",
         "hangi beden"
+      ],
+      [
+        "thank you",
+        "teşekkür ederim"
+      ],
+      [
+        "we have one",
+        "bir tane var"
       ]
     ],
     "focus": "Can · mağazada rica",
@@ -1210,6 +1218,18 @@ window.A2_STORIES = [
       [
         "one of his favourites",
         "en sevdiklerinden biri"
+      ],
+      [
+        "the guide told",
+        "rehber anlattı"
+      ],
+      [
+        "he wants",
+        "istiyor"
+      ],
+      [
+        "one day",
+        "bir gün"
       ]
     ],
     "focus": "Simple Past ve Present Perfect",
@@ -1346,6 +1366,14 @@ window.A2_STORIES = [
       [
         "ate together",
         "birlikte yemek yediler"
+      ],
+      [
+        "everyone arrived",
+        "herkes geldi"
+      ],
+      [
+        "had a good time",
+        "iyi vakit geçirdi"
       ]
     ],
     "focus": "Past Continuous ve Simple Past",
@@ -1618,6 +1646,14 @@ window.A2_STORIES = [
       [
         "before my train",
         "trenimden önce"
+      ],
+      [
+        "could you please check",
+        "kontrol edebilir misin"
+      ],
+      [
+        "I can collect it",
+        "alıp teslim alabilirim"
       ]
     ],
     "focus": "Could you please · rica",
@@ -2029,6 +2065,18 @@ window.A2_STORIES = [
       [
         "thanked him",
         "ona teşekkür etti"
+      ],
+      [
+        "without it",
+        "onu almadan"
+      ],
+      [
+        "during his lunch break",
+        "öğle molasında"
+      ],
+      [
+        "small choice",
+        "küçük bir seçim"
       ]
     ],
     "focus": "Past modals · could have · Simple Past",
@@ -2161,6 +2209,10 @@ window.A2_STORIES = [
       [
         "listened carefully",
         "dikkatle dinledi"
+      ],
+      [
+        "the receptionist",
+        "resepsiyon görevlisi"
       ]
     ],
     "focus": "Past Perfect'e giriş · otel ve seyahat dili",
@@ -2861,6 +2913,10 @@ window.A2_STORIES = [
       [
         "over tea",
         "çay içerken"
+      ],
+      [
+        "at first",
+        "ilk başta"
       ]
     ],
     "focus": "Simple Past · although / while · nazik davet",
@@ -2993,6 +3049,14 @@ window.A2_STORIES = [
       [
         "just before",
         "hemen öncesinde"
+      ],
+      [
+        "the file",
+        "dosya"
+      ],
+      [
+        "found the file",
+        "dosyayı buldu"
       ]
     ],
     "focus": "Past Perfect · Simple Past · problem çözme",
@@ -3125,6 +3189,14 @@ window.A2_STORIES = [
       [
         "that evening",
         "o akşam"
+      ],
+      [
+        "her father",
+        "babası"
+      ],
+      [
+        "first one",
+        "ilk bisikleti"
       ]
     ],
     "focus": "Used to · Past Continuous · geçmiş alışkanlıklar",
@@ -3253,6 +3325,10 @@ window.A2_STORIES = [
       [
         "smiled with relief",
         "rahatlayarak gülümsedi"
+      ],
+      [
+        "elderly customer",
+        "yaşlı müşteri"
       ]
     ],
     "focus": "Simple Past · although · ahlaki seçim",
@@ -3389,6 +3465,10 @@ window.A2_STORIES = [
       [
         "by lunchtime",
         "öğle saatine kadar"
+      ],
+      [
+        "older waiter",
+        "yaşça büyük garson"
       ]
     ],
     "focus": "Past Simple · Past Continuous · phrasal verb: give up",
