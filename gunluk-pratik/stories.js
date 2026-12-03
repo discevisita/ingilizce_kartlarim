@@ -8,16 +8,28 @@ window.A2_STORIES = [
     "tr": "Emma cumartesi günü şehir müzesini ziyaret etmek istiyordu. Otobüs haritasına baktı ama yanlışlıkla 16 numaralı otobüse bindi. Otobüsün yanlış yöne gittiğini görünce şoförden yardım istedi. Şoför ona bir sonraki durakta inip 18 numaralı otobüse binmesini söyledi. Emma otobüs değiştirdi ve yirmi dakika sonra müzeye vardı.",
     "words": [
       [
+        "museum",
+        "müze"
+      ],
+      [
+        "got on",
+        "(otobüse) bindi"
+      ],
+      [
         "by mistake",
         "yanlışlıkla"
+      ],
+      [
+        "noticed",
+        "fark etti"
       ],
       [
         "wrong direction",
         "yanlış yön"
       ],
       [
-        "got on",
-        "(otobüse) bindi"
+        "asked the driver",
+        "şoföre sordu"
       ],
       [
         "get off",
@@ -28,16 +40,8 @@ window.A2_STORIES = [
         "sonraki durak"
       ],
       [
-        "noticed",
-        "fark etti"
-      ],
-      [
         "take bus 18",
         "18 numaralı otobüse binmek"
-      ],
-      [
-        "asked the driver",
-        "şoföre sordu"
       ],
       [
         "arrived at",
@@ -88,28 +92,48 @@ window.A2_STORIES = [
     "tr": "Sam, Alex'i öğle yemeğine davet ettiğinde bu kadar çabuk cevap alacağını beklemiyordu. Alex şehre taşındığından beri kendini yalnız hissediyordu ve bu davet Sam'in tahmin ettiğinden daha çok şey ifade ediyordu. Pazar günü Alex, dairesinin yakınındaki fırından aldığı küçük bir pasta kutusuyla geldi. Sam'in ailesi onu sıcak karşıladı ama Alex başlangıçta sessizdi. Öğle yemeğinden sonra Sam dolapta eski bir kutu oyunu buldu. İki arkadaş kurallar hakkında neşeyle tartışarak oynamaya başladı. Yağmur durduğunda Alex yıllardır orada yaşayan biri gibi gülüyordu. Ayrılırken yeniden geleceğine söz verdi. Sam onun sokakta yürüyüşünü izledi ve basit bir davetin yeni bir dostluğa kapı açmasına sevindi.",
     "words": [
       [
-        "invitation",
-        "davet"
+        "invited",
+        "davet etti"
       ],
       [
         "feeling lonely",
         "kendini yalnız hissetmek"
       ],
       [
+        "invitation",
+        "davet"
+      ],
+      [
         "meant more than",
         "...den daha çok anlam ifade etmek"
+      ],
+      [
+        "bakery",
+        "fırın"
       ],
       [
         "welcomed him",
         "onu karşıladılar"
       ],
       [
+        "warmly",
+        "sıcak bir şekilde"
+      ],
+      [
         "board game",
         "kutu oyunu"
       ],
       [
+        "cupboard",
+        "dolap"
+      ],
+      [
         "arguing",
         "tartışarak"
+      ],
+      [
+        "cheerfully",
+        "neşeyle"
       ],
       [
         "by the time",
@@ -122,6 +146,10 @@ window.A2_STORIES = [
       [
         "opened the door to",
         "...e kapı açtı"
+      ],
+      [
+        "friendship",
+        "arkadaşlık"
       ]
     ],
     "focus": "Simple Past · Past Perfect · friendship",
@@ -172,6 +200,10 @@ window.A2_STORIES = [
         "resepsiyon görevlisi"
       ],
       [
+        "pointed",
+        "işaret etti"
+      ],
+      [
         "narrow staircase",
         "dar merdiven"
       ],
@@ -198,6 +230,10 @@ window.A2_STORIES = [
       [
         "tune",
         "ezgi"
+      ],
+      [
+        "explained",
+        "açıkladı"
       ],
       [
         "sharing the memory",
@@ -248,8 +284,32 @@ window.A2_STORIES = [
     "tr": "David baş ağrısı, boğaz ağrısı ve öksürükle uyandı. Ofiste önemli bir toplantısı vardı ama kendini iyi hissetmiyordu. Evden çıkmadan önce yöneticisini arayıp durumu açıkladı. Sonra dairesinin yakınındaki bir eczaneye gitti. Eczacı ateşi olup olmadığını sordu ve su içip dinlenmesini önerdi. David ilaç aldı ve o gün evden çalıştı.",
     "words": [
       [
+        "headache",
+        "baş ağrısı"
+      ],
+      [
         "sore throat",
         "boğaz ağrısı"
+      ],
+      [
+        "cough",
+        "öksürük"
+      ],
+      [
+        "important meeting",
+        "önemli toplantı"
+      ],
+      [
+        "manager",
+        "yönetici"
+      ],
+      [
+        "explained the situation",
+        "durumu açıkladı"
+      ],
+      [
+        "pharmacy",
+        "eczane"
       ],
       [
         "pharmacist",
@@ -264,24 +324,12 @@ window.A2_STORIES = [
         "ona tavsiyede bulundu"
       ],
       [
-        "explained the situation",
-        "durumu açıkladı"
-      ],
-      [
-        "pharmacy",
-        "eczane"
-      ],
-      [
         "medicine",
         "ilaç"
       ],
       [
         "worked from home",
         "evden çalıştı"
-      ],
-      [
-        "important meeting",
-        "önemli toplantı"
       ]
     ],
     "focus": "Simple Past · sağlık kelimeleri",
@@ -340,8 +388,20 @@ window.A2_STORIES = [
         "hiç düşünmeden"
       ],
       [
+        "noticed",
+        "fark etti"
+      ],
+      [
+        "button",
+        "düğme"
+      ],
+      [
         "sewn inside",
         "içine dikilmiş"
+      ],
+      [
+        "pocket",
+        "cep"
       ],
       [
         "beneath",
@@ -352,16 +412,48 @@ window.A2_STORIES = [
         "katlanmış kâğıt parçası"
       ],
       [
+        "wondered",
+        "merak etti"
+      ],
+      [
+        "owned",
+        "sahipti"
+      ],
+      [
+        "hidden",
+        "gizlenmiş"
+      ],
+      [
+        "surprise",
+        "şaşırtmak"
+      ],
+      [
         "belonged to",
         "...e aitti"
+      ],
+      [
+        "earlier",
+        "daha erken"
       ],
       [
         "given it away",
         "onu bağışladı"
       ],
       [
+        "mistake",
+        "hata"
+      ],
+      [
         "clearing a cupboard",
         "dolabı boşaltırken"
+      ],
+      [
+        "offered",
+        "teklif etti"
+      ],
+      [
+        "invited",
+        "davet etti"
       ]
     ],
     "focus": "Simple Past · relative clauses · discovery",
@@ -416,6 +508,10 @@ window.A2_STORIES = [
         "gelmesi bekleniyordu"
       ],
       [
+        "realised",
+        "fark etti"
+      ],
+      [
         "ticket machine",
         "bilet makinesi"
       ],
@@ -428,12 +524,28 @@ window.A2_STORIES = [
         "vazgeçmek"
       ],
       [
+        "cleaner",
+        "temizlik görevlisi"
+      ],
+      [
+        "noticed",
+        "fark etti"
+      ],
+      [
         "worried face",
         "endişeli yüz"
       ],
       [
         "lent her",
         "ona ödünç verdi"
+      ],
+      [
+        "coins",
+        "madeni paralar"
+      ],
+      [
+        "promised",
+        "söz verdi"
       ],
       [
         "just as",
@@ -504,20 +616,20 @@ window.A2_STORIES = [
         "taşımayı teklif etti"
       ],
       [
-        "language course",
-        "dil kursu"
-      ],
-      [
         "moved from",
         "...den taşındı"
       ],
       [
-        "community centre",
-        "toplum merkezi"
+        "language course",
+        "dil kursu"
       ],
       [
         "recommended",
         "önerdi"
+      ],
+      [
+        "community centre",
+        "toplum merkezi"
       ]
     ],
     "focus": "Past Continuous ve Simple Past",
@@ -580,6 +692,14 @@ window.A2_STORIES = [
         "yanında asılı duran"
       ],
       [
+        "stove",
+        "ocak"
+      ],
+      [
+        "explained",
+        "açıkladı"
+      ],
+      [
         "refused to eat",
         "yemeyi reddetti"
       ],
@@ -594,6 +714,10 @@ window.A2_STORIES = [
       [
         "familiar smells",
         "tanıdık kokular"
+      ],
+      [
+        "mentioned",
+        "bahsetti"
       ],
       [
         "empty bowls",
@@ -656,6 +780,14 @@ window.A2_STORIES = [
         "yol tarifi"
       ],
       [
+        "museum",
+        "müze"
+      ],
+      [
+        "unfolded",
+        "açtı"
+      ],
+      [
         "hand-drawn map",
         "elle çizilmiş harita"
       ],
@@ -668,12 +800,28 @@ window.A2_STORIES = [
         "gezi rehberi"
       ],
       [
+        "discovered",
+        "keşfetti"
+      ],
+      [
         "second-hand bookshop",
         "ikinci el kitapçı"
       ],
       [
         "travel diaries",
         "seyahat günlükleri"
+      ],
+      [
+        "strangers",
+        "yabancılar"
+      ],
+      [
+        "pocket",
+        "cep"
+      ],
+      [
+        "reminder",
+        "hatırlatıcı"
       ],
       [
         "getting lost",
@@ -736,6 +884,10 @@ window.A2_STORIES = [
         "soğuk içecekler"
       ],
       [
+        "started to rain",
+        "yağmur yağmaya başladı"
+      ],
+      [
         "cancel",
         "iptal etmek"
       ],
@@ -754,10 +906,6 @@ window.A2_STORIES = [
       [
         "had a good time",
         "iyi vakit geçirdi"
-      ],
-      [
-        "started to rain",
-        "yağmur yağmaya başladı"
       ]
     ],
     "focus": "Past Continuous ve Simple Past",
@@ -804,6 +952,10 @@ window.A2_STORIES = [
     "tr": "Daniel her gece avlunun karşısındaki boş dairede bir ışık fark ediyordu. Bina yöneticisi aylardır orada kimsenin yaşamadığını söylemişti. Bir akşam perdelerin arkasında bir gölge hareket ettiğini gördü ve duvarın öte yanından hafif bir ses duydu. Endişelendi ama aşağı inip yöneticiyi çağırdı. Birlikte dairenin kapısını açtılar. İçeride bir lambanın yanında oturan yaşlı bir kadın buldular. Bir kutu mektubu almaya geri dönmüş ama merdivenlerden inemeyecek kadar yorulmuştu. Yönetici kızını ararken Daniel ona çay yaptı. Ertesi hafta kadın küçük bir kekle Daniel'i ziyaret etti. Mektupların rahmetli eşinden geldiğini anlattı. O günden sonra yedinci dairedeki ışık artık gizemli görünmüyordu. Birinin hatırlandığının işareti gibiydi.",
     "words": [
       [
+        "noticed",
+        "fark etti"
+      ],
+      [
         "courtyard",
         "avlu"
       ],
@@ -824,20 +976,28 @@ window.A2_STORIES = [
         "hafif kapı vurma sesi"
       ],
       [
+        "nervous",
+        "gergin"
+      ],
+      [
         "collect a box of letters",
         "bir kutu mektubu almaya gelmek"
+      ],
+      [
+        "explained",
+        "açıkladı"
       ],
       [
         "late husband",
         "rahmetli eşi"
       ],
       [
-        "mysterious",
-        "gizemli"
-      ],
-      [
         "no longer seemed",
         "artık ... gibi görünmüyordu"
+      ],
+      [
+        "mysterious",
+        "gizemli"
       ]
     ],
     "focus": "Past Continuous · Simple Past · mystery",
@@ -888,6 +1048,10 @@ window.A2_STORIES = [
         "cüzdan"
       ],
       [
+        "photograph",
+        "fotoğraf"
+      ],
+      [
         "school card",
         "okul kartı"
       ],
@@ -896,12 +1060,24 @@ window.A2_STORIES = [
         "arka tarafında"
       ],
       [
+        "take the wallet there",
+        "cüzdanı oraya götürmek"
+      ],
+      [
         "looked frightened",
         "korkmuş göründü"
       ],
       [
+        "explained",
+        "açıkladı"
+      ],
+      [
         "missing the wallet",
         "cüzdanı kayıp olan"
+      ],
+      [
+        "as if",
+        "sanki"
       ],
       [
         "priceless",
@@ -910,14 +1086,6 @@ window.A2_STORIES = [
       [
         "ordinary afternoon",
         "sıradan bir öğleden sonra"
-      ],
-      [
-        "as if",
-        "sanki"
-      ],
-      [
-        "take the wallet there",
-        "cüzdanı oraya götürmek"
       ]
     ],
     "focus": "Simple Past · relative clauses · honesty",
@@ -963,6 +1131,14 @@ window.A2_STORIES = [
     "tr": "Nora her sabah aynı otobüsle kütüphaneye giderdi ve her sabah yaşlı bir adam pencerenin yanında tek başına otururdu. Yağmurlu bir salı günü, adamın elinde bir mektup tuttuğunu ama onu hiç okumadığını fark etti. Otobüs durunca mektup yere düştü. Nora mektubu aldı ve zarfın üzerinde bir adres gördü. Adam üzgünce gülümsedi ve mektubun uzakta yaşayan kızından geldiğini anlattı. Sohbet etmeye başladılar; Nora adamın kızını üç yıldır görmediğini öğrendi. Otobüsten inmeden önce ona görüntülü arama yapmasına yardım etmeyi önerdi. Adamın yüzü hemen aydınlandı.",
     "words": [
       [
+        "noticed",
+        "fark etti"
+      ],
+      [
+        "holding a letter",
+        "mektup tutmak"
+      ],
+      [
         "slipped onto the floor",
         "yere kayıp düştü"
       ],
@@ -979,8 +1155,16 @@ window.A2_STORIES = [
         "üzgünce gülümsedi"
       ],
       [
+        "explained",
+        "açıkladı"
+      ],
+      [
         "far away",
         "uzakta"
+      ],
+      [
+        "suggested helping",
+        "yardım etmeyi önerdi"
       ],
       [
         "video call",
@@ -989,14 +1173,6 @@ window.A2_STORIES = [
       [
         "brightened",
         "aydınlandı"
-      ],
-      [
-        "holding a letter",
-        "mektup tutmak"
-      ],
-      [
-        "suggested helping",
-        "yardım etmeyi önerdi"
       ]
     ],
     "focus": "Simple Past · Past Continuous · yardım teklif etme",
@@ -1043,20 +1219,36 @@ window.A2_STORIES = [
     "tr": "Ella ilk dairesine taşındığında tek başına yaşayacağı için heyecanlıydı; ancak yemek yapmanın beklediğinden daha zor olduğunu kısa sürede anladı. Bir akşam büyükannesinin eskiden yaptığı sebze çorbasını hazırlamaya çalıştı. Tarifi dikkatle uyguladı ama çorbanın tadı tamamen farklıydı. Hayal kırıklığına uğrayınca büyükannesini aradı. Yaşlı kadın yeni bir tarif vermek yerine Ella'dan her adımı anlatmasını istedi. Birkaç sorudan sonra gülerek Ella'nın sarımsağı unuttuğunu ve fazla su eklediğini açıkladı. Ertesi akşam Ella yeniden denedi. Bu kez mutfak ev gibi kokuyordu.",
     "words": [
       [
+        "living alone",
+        "yalnız yaşamak"
+      ],
+      [
+        "discovered",
+        "keşfetti"
+      ],
+      [
         "expected",
         "beklemek / ummak"
       ],
       [
-        "living alone",
-        "yalnız yaşamak"
+        "prepare",
+        "hazırlamak"
+      ],
+      [
+        "followed the recipe",
+        "tarifi uyguladı"
       ],
       [
         "recipe",
         "yemek tarifi"
       ],
       [
-        "followed the recipe",
-        "tarifi uyguladı"
+        "carefully",
+        "dikkatlice"
+      ],
+      [
+        "completely",
+        "tamamen"
       ],
       [
         "disappointed",
@@ -1065,6 +1257,10 @@ window.A2_STORIES = [
       [
         "describe every step",
         "her adımı anlatmak"
+      ],
+      [
+        "explained",
+        "açıkladı"
       ],
       [
         "forgotten the garlic",
@@ -1139,6 +1335,10 @@ window.A2_STORIES = [
         "istasyon görevlileri"
       ],
       [
+        "noticed",
+        "fark etti"
+      ],
+      [
         "written on the handle",
         "sapına yazılmış"
       ],
@@ -1149,6 +1349,10 @@ window.A2_STORIES = [
       [
         "recognised it",
         "onu tanıdı"
+      ],
+      [
+        "immediately",
+        "hemen"
       ],
       [
         "returned to work",
@@ -1215,6 +1419,14 @@ window.A2_STORIES = [
         "manzaralı oda"
       ],
       [
+        "receptionist",
+        "resepsiyon görevlisi"
+      ],
+      [
+        "promised",
+        "söz verdi"
+      ],
+      [
         "almost full",
         "neredeyse tamamen dolu"
       ],
@@ -1223,20 +1435,36 @@ window.A2_STORIES = [
         "tuğla duvar"
       ],
       [
-        "booking",
-        "rezervasyon"
+        "disappointed",
+        "hayal kırıklığına uğramış"
+      ],
+      [
+        "carefully",
+        "dikkatlice"
       ],
       [
         "checked the booking again",
         "rezervasyonu tekrar kontrol etti"
       ],
       [
-        "top floor",
-        "en üst kat"
+        "booking",
+        "rezervasyon"
+      ],
+      [
+        "mistake",
+        "hata"
       ],
       [
         "short wait",
         "kısa bekleyiş"
+      ],
+      [
+        "top floor",
+        "en üst kat"
+      ],
+      [
+        "wide",
+        "geniş"
       ]
     ],
     "focus": "Past Perfect'e giriş · otel ve seyahat dili",
@@ -1283,6 +1511,10 @@ window.A2_STORIES = [
     "tr": "Leo iki yıldır İngilizce çalışıyordu ama konuşması gerektiğinde hâlâ heyecanlanıyordu. Londra'daki bir kitapçıya yaptığı ziyarette almak istediği bir kitap buldu, ancak fiyatını göremedi. Görevliye doğru yürüdü, zihninde bir cümle hazırladı ama sonra bütün kelimeleri unuttu. Görevli gülümsedi ve bekledi. Leo derin bir nefes alıp yavaşça, 'Affedersiniz, bu kitap ne kadar?' diye sordu. Cevap basitti ve konuşma bir dakikadan kısa sürdü. Yine de Leo dükkândan bir kitaptan fazlasıyla ayrıldı: konuşmanın işe yaraması için kusursuz olması gerekmediğini anlamıştı.",
     "words": [
       [
+        "became nervous",
+        "gerginleşti"
+      ],
+      [
         "whenever",
         "ne zaman ...sa"
       ],
@@ -1295,12 +1527,20 @@ window.A2_STORIES = [
         "bir cümle hazırladı"
       ],
       [
-        "lasted less than",
-        "...den kısa sürdü"
+        "took a breath",
+        "derin nefes aldı"
       ],
       [
         "conversation",
         "konuşma"
+      ],
+      [
+        "lasted less than",
+        "...den kısa sürdü"
+      ],
+      [
+        "discovered",
+        "keşfetti"
       ],
       [
         "speaking did not need to be perfect",
@@ -1309,14 +1549,6 @@ window.A2_STORIES = [
       [
         "useful",
         "işe yarar"
-      ],
-      [
-        "became nervous",
-        "gerginleşti"
-      ],
-      [
-        "took a breath",
-        "derin nefes aldı"
       ]
     ],
     "focus": "Simple Past · dolaylı anlatım · rica",
@@ -1367,6 +1599,10 @@ window.A2_STORIES = [
         "arsa parçası"
       ],
       [
+        "owned",
+        "sahipti"
+      ],
+      [
         "retired teacher",
         "emekli öğretmen"
       ],
@@ -1393,6 +1629,10 @@ window.A2_STORIES = [
       [
         "wooden benches",
         "ahşap banklar"
+      ],
+      [
+        "forgotten",
+        "unutulmuş"
       ],
       [
         "shared garden",
@@ -1451,12 +1691,20 @@ window.A2_STORIES = [
         "sipariş etti"
       ],
       [
-        "with great care",
-        "büyük bir özenle"
+        "bakery",
+        "fırın"
+      ],
+      [
+        "carefully",
+        "dikkatlice"
       ],
       [
         "collected the cake",
         "pastayı teslim aldı"
+      ],
+      [
+        "with great care",
+        "büyük bir özenle"
       ],
       [
         "looked embarrassed",
@@ -1539,12 +1787,24 @@ window.A2_STORIES = [
         "yakınlarda"
       ],
       [
+        "path",
+        "patika"
+      ],
+      [
+        "realised",
+        "fark etti"
+      ],
+      [
         "wrong turn",
         "yanlış dönüş"
       ],
       [
         "rather than",
         "...mek yerine"
+      ],
+      [
+        "guessing",
+        "tahmin etmek"
       ],
       [
         "marked trail",
@@ -1557,6 +1817,10 @@ window.A2_STORIES = [
       [
         "returned to the village",
         "köye geri döndüler"
+      ],
+      [
+        "safely",
+        "güvenli şekilde"
       ]
     ],
     "focus": "Past Continuous · Simple Past · güvenli karar verme",
@@ -1607,6 +1871,10 @@ window.A2_STORIES = [
         "nadiren"
       ],
       [
+        "neighbours",
+        "komşular"
+      ],
+      [
         "waved",
         "el salladı"
       ],
@@ -1615,12 +1883,24 @@ window.A2_STORIES = [
         "elektrik kesildi"
       ],
       [
+        "noticed",
+        "fark etti"
+      ],
+      [
         "knocked on his door",
         "kapısını çaldı"
       ],
       [
+        "thick",
+        "yoğun"
+      ],
+      [
         "perfectly fine",
         "gayet iyi"
+      ],
+      [
+        "invited",
+        "davet etti"
       ],
       [
         "repaired the problem",
@@ -1631,12 +1911,12 @@ window.A2_STORIES = [
         "reddetti"
       ],
       [
-        "changed his mind",
-        "fikrini değiştirdi"
+        "fresh",
+        "taze"
       ],
       [
-        "neighbours",
-        "komşular"
+        "changed his mind",
+        "fikrini değiştirdi"
       ]
     ],
     "focus": "Simple Past · although / while · nazik davet",
@@ -1683,12 +1963,24 @@ window.A2_STORIES = [
     "tr": "Önemli bir toplantının sabahında Priya sunumunu hazırlamak için ofise erken geldi. Dizüstü bilgisayarını açtı, ekrana bağladı ve dosyayı aradı. Dosya orada değildi. E-postasını ve bulut klasörünü kontrol etti ama en son sürüm kaybolmuş gibiydi. Bir an paniklemeye başladı. Sonra önceki akşam bir kopyasını iş arkadaşına gönderdiğini hatırladı. Onu aradı ve arkadaşı dosyayı gelen kutusunda buldu. Priya toplantı başlamadan hemen önce dosyayı indirdi. Elleri hâlâ titriyordu ama sunumu sorunsuz geçti.",
     "words": [
       [
+        "prepare",
+        "hazırlamak"
+      ],
+      [
         "presentation",
         "sunum"
       ],
       [
         "connected it to",
         "ona bağladı"
+      ],
+      [
+        "screen",
+        "ekran"
+      ],
+      [
+        "searched",
+        "arad"
       ],
       [
         "latest version",
@@ -1707,12 +1999,20 @@ window.A2_STORIES = [
         "iş arkadaşı"
       ],
       [
+        "previous",
+        "önceki"
+      ],
+      [
         "in his inbox",
         "gelen kutusunda"
       ],
       [
         "downloaded",
         "indirdi"
+      ],
+      [
+        "shaking",
+        "titreyen"
       ],
       [
         "went smoothly",
@@ -1771,6 +2071,10 @@ window.A2_STORIES = [
         "geniş gülümseme"
       ],
       [
+        "explained",
+        "açıkladı"
+      ],
+      [
         "saved money",
         "para biriktirdi"
       ],
@@ -1793,6 +2097,10 @@ window.A2_STORIES = [
       [
         "more photographs",
         "daha fazla fotoğraf"
+      ],
+      [
+        "discovered",
+        "keşfetti"
       ],
       [
         "could hold",
@@ -1843,6 +2151,14 @@ window.A2_STORIES = [
     "tr": "Bir gazete aldıktan sonra Sam dükkân sahibinin kendisine fazla para üstü verdiğini fark etti. Dükkânın dışında dururken madeni paraları yeniden saydı. Miktar çok küçük değildi ve otobüse yetişmek için acele ediyordu. Birkaç saniyeliğine parayı tutmayı düşündü. Sonra dükkân sahibinin az önce yaşlı bir müşteriye nasıl özenle yardım ettiğini hatırladı. Sam içeri dönüp fazla parayı iade etti. Dükkân sahibi şaşırdı, sonra rahatlamış bir şekilde gülümsedi. 'Teşekkür ederim,' dedi. 'Bir hata yaptım diye endişelenmiştim.' Sam dükkândan daha hafiflemiş hissederek çıktı; oysa az önce cüzdanı biraz daha ağırdı.",
     "words": [
       [
+        "noticed",
+        "fark etti"
+      ],
+      [
+        "shopkeeper",
+        "dükkân sahibi"
+      ],
+      [
         "too much change",
         "fazla para üstü"
       ],
@@ -1859,8 +2175,16 @@ window.A2_STORIES = [
         "onu alıkoymayı düşündü"
       ],
       [
+        "carefully",
+        "dikkatlice"
+      ],
+      [
         "elderly customer",
         "yaşlı müşteri"
+      ],
+      [
+        "earlier",
+        "daha erken"
       ],
       [
         "returned the extra coins",
@@ -1927,6 +2251,22 @@ window.A2_STORIES = [
         "garson (kadın)"
       ],
       [
+        "practised",
+        "pratik yaptı"
+      ],
+      [
+        "carrying",
+        "taşımak"
+      ],
+      [
+        "tray",
+        "tepsi"
+      ],
+      [
+        "imagined",
+        "hayal etti"
+      ],
+      [
         "breakfast rush",
         "kahvaltı yoğunluğu"
       ],
@@ -1939,12 +2279,16 @@ window.A2_STORIES = [
         "neredeyse düşürüyordu"
       ],
       [
-        "take over",
-        "devralmak"
+        "noticed",
+        "fark etti"
       ],
       [
         "organise the tickets",
         "sipariş fişlerini düzenlemek"
+      ],
+      [
+        "take over",
+        "devralmak"
       ],
       [
         "stayed nearby",
@@ -2009,24 +2353,20 @@ window.A2_STORIES = [
         "amaç"
       ],
       [
+        "purpose of your visit",
+        "ziyaret amacı"
+      ],
+      [
+        "tourism",
+        "turizm"
+      ],
+      [
         "return ticket",
         "dönüş bileti"
       ],
       [
         "booking confirmation",
         "rezervasyon onayı"
-      ],
-      [
-        "credit card",
-        "kredi kartı"
-      ],
-      [
-        "Enjoy your visit",
-        "İyi gezmeler"
-      ],
-      [
-        "purpose of your visit",
-        "ziyaret amacı"
       ],
       [
         "travelling alone",
@@ -2037,8 +2377,16 @@ window.A2_STORIES = [
         "yeterli para"
       ],
       [
+        "credit card",
+        "kredi kartı"
+      ],
+      [
         "cash",
         "nakit para"
+      ],
+      [
+        "Enjoy your visit",
+        "İyi gezmeler"
       ]
     ],
     "questions": [
@@ -2085,6 +2433,10 @@ window.A2_STORIES = [
     "focus": "Would like · Could I...? · food and restaurant requests",
     "words": [
       [
+        "reservation",
+        "rezervasyon"
+      ],
+      [
         "a table for two",
         "iki kişilik masa"
       ],
@@ -2093,8 +2445,24 @@ window.A2_STORIES = [
         "... adına"
       ],
       [
+        "recommend",
+        "önermek"
+      ],
+      [
         "grilled fish",
         "ızgara balık"
+      ],
+      [
+        "vegetables",
+        "sebzeler"
+      ],
+      [
+        "That sounds good",
+        "Kulağa güzel geliyor"
+      ],
+      [
+        "spicy",
+        "acı / baharatlı"
       ],
       [
         "start with",
@@ -2105,28 +2473,12 @@ window.A2_STORIES = [
         "çorba"
       ],
       [
-        "when we're finished",
-        "işimiz bitince"
-      ],
-      [
-        "That sounds good",
-        "Kulağa güzel geliyor"
-      ],
-      [
-        "reservation",
-        "rezervasyon"
-      ],
-      [
-        "recommend",
-        "önermek"
-      ],
-      [
-        "spicy",
-        "acı / baharatlı"
-      ],
-      [
         "main course",
         "ana yemek"
+      ],
+      [
+        "when we're finished",
+        "işimiz bitince"
       ]
     ],
     "questions": [
@@ -2173,6 +2525,10 @@ window.A2_STORIES = [
     "focus": "Hotel vocabulary · Past Simple reservation · polite questions",
     "words": [
       [
+        "receptionist",
+        "resepsiyon görevlisi"
+      ],
+      [
         "reservation",
         "rezervasyon"
       ],
@@ -2189,12 +2545,20 @@ window.A2_STORIES = [
         "dâhil"
       ],
       [
+        "served",
+        "servis edildi"
+      ],
+      [
         "check-out",
         "otelden çıkış"
       ],
       [
         "available",
         "mevcut"
+      ],
+      [
+        "password",
+        "şifre"
       ],
       [
         "around the corner",
@@ -2249,6 +2613,10 @@ window.A2_STORIES = [
     "focus": "Polite questions · Directions · Prepositions of place",
     "words": [
       [
+        "British Museum",
+        "British Museum"
+      ],
+      [
         "ten-minute walk",
         "on dakikalık yürüyüş"
       ],
@@ -2275,10 +2643,6 @@ window.A2_STORIES = [
       [
         "beside",
         "bitişiğinde"
-      ],
-      [
-        "British Museum",
-        "British Museum"
       ],
       [
         "main entrance",
@@ -2337,8 +2701,16 @@ window.A2_STORIES = [
         "bölge"
       ],
       [
+        "central London",
+        "Londra'nın merkezi"
+      ],
+      [
         "main sights",
         "başlıca turistik yerler"
+      ],
+      [
+        "underground",
+        "metro"
       ],
       [
         "valid",
@@ -2349,24 +2721,20 @@ window.A2_STORIES = [
         "her ikisi"
       ],
       [
-        "touch",
-        "dokundurmak"
-      ],
-      [
-        "reader",
-        "kart okuyucu"
-      ],
-      [
-        "central London",
-        "Londra'nın merkezi"
-      ],
-      [
         "as many times as you like",
         "istediğin kadar"
       ],
       [
+        "touch",
+        "dokundurmak"
+      ],
+      [
         "yellow reader",
         "sarı kart okuyucu"
+      ],
+      [
+        "reader",
+        "kart okuyucu"
       ],
       [
         "touch in",
@@ -2421,6 +2789,10 @@ window.A2_STORIES = [
         "ertelenmiş"
       ],
       [
+        "information",
+        "bilgi"
+      ],
+      [
         "expected",
         "beklenen"
       ],
@@ -2437,8 +2809,24 @@ window.A2_STORIES = [
         "havayolu şirketi"
       ],
       [
+        "connection",
+        "bağlantı"
+      ],
+      [
         "desk",
         "danışma masası"
+      ],
+      [
+        "opposite",
+        "karşısında"
+      ],
+      [
+        "gate",
+        "biniş kapısı"
+      ],
+      [
+        "charge",
+        "ücret"
       ],
       [
         "charging point",
@@ -2497,16 +2885,36 @@ window.A2_STORIES = [
         "geç çıkış"
       ],
       [
+        "receptionist",
+        "resepsiyon görevlisi"
+      ],
+      [
+        "flight",
+        "uçuş"
+      ],
+      [
         "offer",
         "sunmak"
+      ],
+      [
+        "until one thirty",
+        "bir buçuğa kadar"
       ],
       [
         "extra charge",
         "ek ücret"
       ],
       [
+        "small fee",
+        "küçük ücret"
+      ],
+      [
         "fee",
         "ücret"
+      ],
+      [
+        "keep it",
+        "onu muhafaza etmek"
       ],
       [
         "luggage room",
@@ -2519,18 +2927,6 @@ window.A2_STORIES = [
       [
         "front desk",
         "resepsiyon"
-      ],
-      [
-        "until one thirty",
-        "bir buçuğa kadar"
-      ],
-      [
-        "small fee",
-        "küçük ücret"
-      ],
-      [
-        "keep it",
-        "onu muhafaza etmek"
       ]
     ],
     "questions": [
@@ -2597,16 +2993,16 @@ window.A2_STORIES = [
         "arkada"
       ],
       [
-        "right away",
-        "hemen"
-      ],
-      [
         "two glasses of water",
         "iki bardak su"
       ],
       [
         "bring them right away",
         "hemen getirmek"
+      ],
+      [
+        "right away",
+        "hemen"
       ]
     ],
     "questions": [
@@ -2657,6 +3053,10 @@ window.A2_STORIES = [
         "en yakın"
       ],
       [
+        "underground",
+        "metro"
+      ],
+      [
         "get there",
         "oraya gitmek"
       ],
@@ -2665,28 +3065,28 @@ window.A2_STORIES = [
         "sağa dönmek"
       ],
       [
-        "travel card",
-        "ulaşım kartı"
-      ],
-      [
-        "entrance",
-        "giriş"
-      ],
-      [
-        "contactless",
-        "temassız"
-      ],
-      [
         "five minutes on foot",
         "yürüyerek beş dakika"
+      ],
+      [
+        "travel card",
+        "ulaşım kartı"
       ],
       [
         "ticket machines",
         "bilet makineleri"
       ],
       [
+        "entrance",
+        "giriş"
+      ],
+      [
         "accept contactless cards",
         "temassız kart kabul etmek"
+      ],
+      [
+        "contactless",
+        "temassız"
       ]
     ],
     "questions": [
@@ -2745,6 +3145,10 @@ window.A2_STORIES = [
         "trene yetişmek / binmek"
       ],
       [
+        "valid",
+        "geçerli"
+      ],
+      [
         "route",
         "güzergâh"
       ],
@@ -2757,12 +3161,12 @@ window.A2_STORIES = [
         "peron"
       ],
       [
-        "appreciate",
-        "takdir etmek"
-      ],
-      [
         "platform three",
         "üçüncü peron"
+      ],
+      [
+        "appreciate",
+        "takdir etmek"
       ]
     ],
     "questions": [
@@ -2809,6 +3213,14 @@ window.A2_STORIES = [
     "focus": "Suggestions · Could / would recommend · prefer",
     "words": [
       [
+        "recommend",
+        "önermek"
+      ],
+      [
+        "assistant",
+        "görevli"
+      ],
+      [
         "indoors",
         "kapalı alanda"
       ],
@@ -2825,6 +3237,10 @@ window.A2_STORIES = [
         "tekne gezisi"
       ],
       [
+        "per person",
+        "kişi başı"
+      ],
+      [
         "walking tour",
         "yürüyüş turu"
       ],
@@ -2837,8 +3253,8 @@ window.A2_STORIES = [
         "internetten rezervasyon yapmak"
       ],
       [
-        "per person",
-        "kişi başı"
+        "especially",
+        "özellikle"
       ]
     ],
     "questions": [
@@ -2885,8 +3301,20 @@ window.A2_STORIES = [
     "focus": "Shopping · Would like · Comparatives · Can I exchange?",
     "words": [
       [
+        "customer",
+        "müşteri"
+      ],
+      [
         "return",
         "iade etmek"
+      ],
+      [
+        "assistant",
+        "görevli"
+      ],
+      [
+        "too small",
+        "çok küçük"
       ],
       [
         "larger size",
@@ -2897,32 +3325,28 @@ window.A2_STORIES = [
         "fiş"
       ],
       [
-        "exchange",
-        "değiştirmek"
-      ],
-      [
-        "changing room",
-        "soyunma kabini"
-      ],
-      [
-        "at the back",
-        "arkada"
-      ],
-      [
-        "too small",
-        "çok küçük"
-      ],
-      [
         "same shirt",
         "aynı gömlek"
+      ],
+      [
+        "exchange",
+        "değiştirmek"
       ],
       [
         "try it on",
         "denemek"
       ],
       [
+        "changing room",
+        "soyunma kabini"
+      ],
+      [
         "changing rooms",
         "deneme kabinleri"
+      ],
+      [
+        "at the back",
+        "arkada"
       ]
     ],
     "questions": [
@@ -2969,8 +3393,20 @@ window.A2_STORIES = [
     "focus": "Café orders · Could I have...? · Would you like...?",
     "words": [
       [
+        "customer",
+        "müşteri"
+      ],
+      [
+        "cappuccino",
+        "cappuccino"
+      ],
+      [
         "barista",
         "barista"
+      ],
+      [
+        "medium",
+        "orta boy"
       ],
       [
         "oat milk",
@@ -2991,14 +3427,6 @@ window.A2_STORIES = [
       [
         "terrace",
         "teras"
-      ],
-      [
-        "cappuccino",
-        "cappuccino"
-      ],
-      [
-        "medium",
-        "orta boy"
       ]
     ],
     "questions": [
@@ -3045,8 +3473,32 @@ window.A2_STORIES = [
     "focus": "Pharmacy vocabulary · Present Perfect · advice",
     "words": [
       [
+        "customer",
+        "müşteri"
+      ],
+      [
+        "headache",
+        "baş ağrısı"
+      ],
+      [
+        "recommend",
+        "önermek"
+      ],
+      [
+        "pharmacist",
+        "eczacı"
+      ],
+      [
+        "allergies",
+        "alerjiler"
+      ],
+      [
         "sore throat",
         "boğaz ağrısı"
+      ],
+      [
+        "options",
+        "seçenekler"
       ],
       [
         "instruction",
@@ -3057,24 +3509,8 @@ window.A2_STORIES = [
         "dikkatlice"
       ],
       [
-        "make you sleepy",
-        "uykunuzu getirmek"
-      ],
-      [
-        "feel worse",
-        "daha kötü hissetmek"
-      ],
-      [
-        "medical centre",
-        "sağlık merkezi"
-      ],
-      [
-        "allergies",
-        "alerjiler"
-      ],
-      [
-        "options",
-        "seçenekler"
+        "medicine",
+        "ilaç"
       ],
       [
         "before driving",
@@ -3083,6 +3519,22 @@ window.A2_STORIES = [
       [
         "label",
         "etiket"
+      ],
+      [
+        "make you sleepy",
+        "uykunuzu getirmek"
+      ],
+      [
+        "nearby",
+        "yakınlarda"
+      ],
+      [
+        "feel worse",
+        "daha kötü hissetmek"
+      ],
+      [
+        "medical centre",
+        "sağlık merkezi"
       ]
     ],
     "questions": [
@@ -3129,12 +3581,28 @@ window.A2_STORIES = [
     "focus": "Airport · Present Perfect question · directions",
     "words": [
       [
+        "gate",
+        "kapı"
+      ],
+      [
+        "flight",
+        "uçuş"
+      ],
+      [
         "boarding",
         "uçağa biniş"
       ],
       [
+        "fifteen minutes",
+        "on beş dakika"
+      ],
+      [
         "straight ahead",
         "dümdüz ileride"
+      ],
+      [
+        "take the escalator",
+        "Yürüyen merdivene binmek"
       ],
       [
         "escalator",
@@ -3147,18 +3615,6 @@ window.A2_STORIES = [
       [
         "boarding pass",
         "biniş kartı"
-      ],
-      [
-        "take the escalator",
-        "Yürüyen merdivene binmek"
-      ],
-      [
-        "gate",
-        "kapı"
-      ],
-      [
-        "fifteen minutes",
-        "on beş dakika"
       ],
       [
         "opposite it",
@@ -3213,8 +3669,20 @@ window.A2_STORIES = [
         "vejetaryen"
       ],
       [
+        "vegetarian dishes",
+        "vejetaryen yemekler"
+      ],
+      [
+        "mushroom risotto",
+        "mantarlı risotto"
+      ],
+      [
         "contain",
         "içermek"
+      ],
+      [
+        "contain cheese",
+        "peynir içermek"
       ],
       [
         "Parmesan",
@@ -3229,24 +3697,12 @@ window.A2_STORIES = [
         "kuruyemiş"
       ],
       [
-        "chef",
-        "şef"
-      ],
-      [
-        "vegetarian dishes",
-        "vejetaryen yemekler"
-      ],
-      [
-        "mushroom risotto",
-        "mantarlı risotto"
-      ],
-      [
-        "contain cheese",
-        "peynir içermek"
-      ],
-      [
         "nut allergy",
         "kuruyemiş alerjisi"
+      ],
+      [
+        "chef",
+        "şef"
       ]
     ],
     "questions": [
@@ -3293,6 +3749,14 @@ window.A2_STORIES = [
     "focus": "Hotel · yet / when · polite requests",
     "words": [
       [
+        "reservation",
+        "rezervasyon"
+      ],
+      [
+        "receptionist",
+        "resepsiyon görevlisi"
+      ],
+      [
         "I'm afraid",
         "üzülerek belirtmeliyim"
       ],
@@ -3317,12 +3781,12 @@ window.A2_STORIES = [
         "bir yer"
       ],
       [
-        "mobile number",
-        "cep telefonu numarası"
-      ],
-      [
         "when",
         "... olduğunda"
+      ],
+      [
+        "mobile number",
+        "cep telefonu numarası"
       ]
     ],
     "questions": [
@@ -3369,6 +3833,22 @@ window.A2_STORIES = [
     "focus": "Hotel facilities · Could you tell me...? · can",
     "words": [
       [
+        "password",
+        "şifre"
+      ],
+      [
+        "receptionist",
+        "resepsiyon görevlisi"
+      ],
+      [
+        "written on",
+        "üzerine yazılmış"
+      ],
+      [
+        "room card",
+        "oda kartı"
+      ],
+      [
         "free",
         "ücretsiz"
       ],
@@ -3377,8 +3857,16 @@ window.A2_STORIES = [
         "... boyunca / her yerinde"
       ],
       [
+        "lobby",
+        "lobi"
+      ],
+      [
         "printer",
         "yazıcı"
+      ],
+      [
+        "print",
+        "yazdırmak"
       ],
       [
         "business centre",
@@ -3389,24 +3877,8 @@ window.A2_STORIES = [
         "zemin kat"
       ],
       [
-        "print",
-        "yazdırmak"
-      ],
-      [
         "boarding pass",
         "biniş kartı"
-      ],
-      [
-        "room card",
-        "oda kartı"
-      ],
-      [
-        "written on",
-        "üzerine yazılmış"
-      ],
-      [
-        "lobby",
-        "lobi"
       ]
     ],
     "questions": [
@@ -3457,12 +3929,12 @@ window.A2_STORIES = [
         "... yapmanızın sakıncası var mı?"
       ],
       [
-        "take a photo",
-        "fotoğraf çekmek"
-      ],
-      [
         "include",
         "dâhil etmek"
+      ],
+      [
+        "include the clock tower",
+        "saat kulesini kadraja almak"
       ],
       [
         "clock tower",
@@ -3473,20 +3945,20 @@ window.A2_STORIES = [
         "açı"
       ],
       [
-        "That's very kind of you",
-        "Çok naziksiniz"
-      ],
-      [
-        "include the clock tower",
-        "saat kulesini kadraja almak"
-      ],
-      [
         "to the left",
         "sola doğru"
       ],
       [
         "one more",
         "bir tane daha"
+      ],
+      [
+        "That's very kind of you",
+        "Çok naziksiniz"
+      ],
+      [
+        "take a photo",
+        "fotoğraf çekmek"
       ]
     ],
     "questions": [
@@ -3532,6 +4004,14 @@ window.A2_STORIES = [
     "tr": "Müşteri: Merhaba. Yılmaz adına araç rezervasyonum var.\nGörevli: Hoş geldiniz. Ehliyetinizi ve pasaportunuzu görebilir miyim?\nMüşteri: Elbette. Buyurun.\nGörevli: Teşekkürler. Dört günlüğüne küçük otomatik bir araç ayırtmışsınız.\nMüşteri: Doğru. Sigorta dâhil mi?\nGörevli: Temel sigorta dâhil ama ek güvence mevcut.\nMüşteri: Ek güvence neleri kapsıyor?\nGörevli: Araç hasar görürse ödeyeceğiniz tutarı azaltır.\nMüşteri: Anladım. Arabayı nereden teslim alacağım?\nGörevli: Dışarıdaki otoparktan. Haritada göstereyim.\nMüşteri: Teşekkür ederim.",
     "focus": "Car rental · Past booking · included / available",
     "words": [
+      [
+        "customer",
+        "müşteri"
+      ],
+      [
+        "reservation",
+        "rezervasyon"
+      ],
       [
         "driving licence",
         "ehliyet"
@@ -3609,8 +4089,20 @@ window.A2_STORIES = [
     "focus": "Bus travel · Do/does questions · directions",
     "words": [
       [
+        "city centre",
+        "şehir merkezi"
+      ],
+      [
+        "number 24",
+        "24 numara"
+      ],
+      [
         "get off",
         "inmek"
+      ],
+      [
+        "central market",
+        "merkez pazar"
       ],
       [
         "six stops",
@@ -3633,24 +4125,12 @@ window.A2_STORIES = [
         "düğme"
       ],
       [
-        "explain",
-        "açıklamak"
-      ],
-      [
-        "city centre",
-        "şehir merkezi"
-      ],
-      [
-        "number 24",
-        "24 numara"
-      ],
-      [
-        "central market",
-        "merkez pazar"
-      ],
-      [
         "stop button",
         "durak düğmesi"
+      ],
+      [
+        "explain",
+        "açıklamak"
       ]
     ],
     "questions": [
@@ -3696,6 +4176,14 @@ window.A2_STORIES = [
     "tr": "Misafir: Günaydın. Kahvaltı oda ücretine dâhil mi?\nGörevli: Evet. Kahvaltı zemin kattaki restoranda servis edilir.\nMisafir: Saat kaçta bitiyor?\nGörevli: Hafta içi 10.30'da, hafta sonları 11'de.\nMisafir: Vejetaryen seçenekleriniz var mı?\nGörevli: Evet. Meyve, gevrek, yumurta ve sıcak yemeklerimiz var.\nMisafir: Biraz kahve ve kızarmış ekmek alabilir miyim lütfen?\nGörevli: Elbette. Beyaz mı kepekli mi istersiniz?\nMisafir: Kepekli lütfen. Dışarıda masa var mı?\nGörevli: Evet ama bu sabah biraz soğuk olabilir.\nMisafir: Sorun değil. Teşekkürler.",
     "focus": "Hotel breakfast · Is breakfast included? · would like",
     "words": [
+      [
+        "breakfast",
+        "kahvaltı"
+      ],
+      [
+        "included",
+        "dahil"
+      ],
       [
         "served",
         "servis edilir"
@@ -3773,8 +4261,28 @@ window.A2_STORIES = [
     "focus": "Hotel requests · Present Perfect · would like / hoping for",
     "words": [
       [
+        "checked into",
+        "giriş yaptı"
+      ],
+      [
+        "receptionist",
+        "resepsiyon görevlisi"
+      ],
+      [
+        "comfortable",
+        "rahat"
+      ],
+      [
         "sea view",
         "deniz manzarası"
+      ],
+      [
+        "available",
+        "mevcut"
+      ],
+      [
+        "don't mind",
+        "sakıncası yok"
       ],
       [
         "extra",
@@ -3789,24 +4297,16 @@ window.A2_STORIES = [
         "yarından itibaren"
       ],
       [
+        "make a note",
+        "not almak"
+      ],
+      [
         "reservation",
         "rezervasyon"
       ],
       [
         "luggage",
         "bagaj"
-      ],
-      [
-        "checked into",
-        "giriş yaptı"
-      ],
-      [
-        "don't mind",
-        "sakıncası yok"
-      ],
-      [
-        "make a note",
-        "not almak"
       ]
     ],
     "questions": [
@@ -3853,6 +4353,14 @@ window.A2_STORIES = [
     "focus": "Sightseeing · can / does · ticket options",
     "words": [
       [
+        "sightseeing bus",
+        "turistik gezi otobüsü"
+      ],
+      [
+        "one-day ticket",
+        "bir günlük bilet"
+      ],
+      [
         "include",
         "dâhil etmek"
       ],
@@ -3865,6 +4373,10 @@ window.A2_STORIES = [
         "sesli rehber"
       ],
       [
+        "extra",
+        "ekstra"
+      ],
+      [
         "hop on and off",
         "inip binmek"
       ],
@@ -3875,14 +4387,6 @@ window.A2_STORIES = [
       [
         "Tower of London",
         "Londra Kulesi"
-      ],
-      [
-        "sightseeing bus",
-        "turistik gezi otobüsü"
-      ],
-      [
-        "one-day ticket",
-        "bir günlük bilet"
       ]
     ],
     "questions": [
@@ -3929,6 +4433,14 @@ window.A2_STORIES = [
     "focus": "Car hire · Have to / should · Insurance questions",
     "words": [
       [
+        "customer",
+        "müşteri"
+      ],
+      [
+        "reservation",
+        "rezervasyon"
+      ],
+      [
         "driving licence",
         "ehliyet"
       ],
@@ -3937,8 +4449,16 @@ window.A2_STORIES = [
         "sigorta"
       ],
       [
+        "included",
+        "dahil"
+      ],
+      [
         "full cover",
         "tam kapsamlı sigorta"
+      ],
+      [
+        "extra",
+        "ekstra"
       ],
       [
         "built-in",
@@ -4004,6 +4524,10 @@ window.A2_STORIES = [
     "tr": "Yolcu: Affedersiniz. Bavulum gelmedi.\nGörevli: Buna üzüldüm. Onu tarif edebilir misiniz?\nYolcu: Kırmızı etiketli, orta boy mavi bir bavul.\nGörevli: Bagaj fişiniz var mı?\nYolcu: Evet. Numarası burada.\nGörevli: Teşekkürler. Bir rapor oluşturacağım.\nYolcu: Sizden ne zaman haber alırım?\nGörevli: Onu bulur bulmaz sizinle iletişime geçeceğiz.\nYolcu: Otelime teslim edebilir misiniz?\nGörevli: Evet, bugün bulursak.\nYolcu: Teşekkürler. Otel adresim bu.\nGörevli: Tamam. Lütfen bu referans numarasını saklayın.\nYolcu: Saklayacağım.",
     "focus": "Lost luggage · Present Perfect · will / as soon as",
     "words": [
+      [
+        "suitcase",
+        "bavul"
+      ],
       [
         "describe",
         "tarif etmek"
@@ -4081,6 +4605,14 @@ window.A2_STORIES = [
     "focus": "Food restrictions · contain · Does it have...?",
     "words": [
       [
+        "vegetarian",
+        "vejetaryen"
+      ],
+      [
+        "mushroom",
+        "mantar"
+      ],
+      [
         "contain",
         "içermek"
       ],
@@ -4157,6 +4689,10 @@ window.A2_STORIES = [
     "focus": "Hotel check-in delay · Present Perfect · when clauses",
     "words": [
       [
+        "receptionist",
+        "resepsiyon görevlisi"
+      ],
+      [
         "housekeeping",
         "kat hizmetleri"
       ],
@@ -4179,6 +4715,18 @@ window.A2_STORIES = [
       [
         "behind",
         "arkasında"
+      ],
+      [
+        "breakfast",
+        "kahvaltı"
+      ],
+      [
+        "included",
+        "dahil"
+      ],
+      [
+        "served",
+        "servis edildi"
       ],
       [
         "call",
@@ -4233,8 +4781,28 @@ window.A2_STORIES = [
     "focus": "Hotel facilities · Can / won't · Present Simple opening hours",
     "words": [
       [
+        "password",
+        "şifre"
+      ],
+      [
+        "receptionist",
+        "resepsiyon görevlisi"
+      ],
+      [
+        "room card",
+        "oda kartı"
+      ],
+      [
+        "won't connect",
+        "bağlanmıyor"
+      ],
+      [
         "connect",
         "bağlanmak"
+      ],
+      [
+        "hotel network",
+        "otel ağı"
       ],
       [
         "network",
@@ -4245,28 +4813,16 @@ window.A2_STORIES = [
         "doğru"
       ],
       [
+        "turn Wi-Fi off and on",
+        "Wi-Fi'yi kapatıp açmak"
+      ],
+      [
         "again",
         "tekrar"
       ],
       [
         "gym",
         "spor salonu"
-      ],
-      [
-        "won't connect",
-        "bağlanmıyor"
-      ],
-      [
-        "room card",
-        "oda kartı"
-      ],
-      [
-        "hotel network",
-        "otel ağı"
-      ],
-      [
-        "turn Wi-Fi off and on",
-        "Wi-Fi'yi kapatıp açmak"
       ],
       [
         "opens at six",
@@ -4321,8 +4877,20 @@ window.A2_STORIES = [
         "umumi tuvalet"
       ],
       [
+        "nearby",
+        "yakınlarda"
+      ],
+      [
         "shopping centre",
         "alışveriş merkezi"
+      ],
+      [
+        "free to use",
+        "kullanımı ücretsiz"
+      ],
+      [
+        "ground",
+        "zemin"
       ],
       [
         "main entrance",
@@ -4333,8 +4901,16 @@ window.A2_STORIES = [
         "yanında"
       ],
       [
+        "information desk",
+        "danışma masası"
+      ],
+      [
         "accessible",
         "erişilebilir"
+      ],
+      [
+        "accessible toilets",
+        "engelli tuvaletleri"
       ],
       [
         "clearly",
@@ -4343,18 +4919,6 @@ window.A2_STORIES = [
       [
         "marked",
         "işaretlenmiş"
-      ],
-      [
-        "free to use",
-        "kullanımı ücretsiz"
-      ],
-      [
-        "information desk",
-        "danışma masası"
-      ],
-      [
-        "accessible toilets",
-        "engelli tuvaletleri"
       ]
     ],
     "questions": [
@@ -4401,6 +4965,10 @@ window.A2_STORIES = [
     "focus": "Hotel breakfast · Is it included? · help yourself",
     "words": [
       [
+        "breakfast included",
+        "kahvaltı dahil"
+      ],
+      [
         "buffet",
         "açık büfe"
       ],
@@ -4411,6 +4979,10 @@ window.A2_STORIES = [
       [
         "vegetarian",
         "vejetaryen"
+      ],
+      [
+        "vegetarian options",
+        "vejetaryen seçenekler"
       ],
       [
         "option",
@@ -4427,14 +4999,6 @@ window.A2_STORIES = [
       [
         "cooked",
         "pişmiş"
-      ],
-      [
-        "breakfast included",
-        "kahvaltı dahil"
-      ],
-      [
-        "vegetarian options",
-        "vejetaryen seçenekler"
       ],
       [
         "cooked vegetables",
@@ -4485,6 +5049,10 @@ window.A2_STORIES = [
     "focus": "Polite requests · Could you...? · Imperatives",
     "words": [
       [
+        "whole building",
+        "binanın tamamı"
+      ],
+      [
         "include",
         "dâhil etmek"
       ],
@@ -4501,8 +5069,16 @@ window.A2_STORIES = [
         "daha yakın"
       ],
       [
+        "closer together",
+        "birbirinize daha yakın"
+      ],
+      [
         "look at",
         "... bakmak"
+      ],
+      [
+        "look at the camera",
+        "kameraya bakmak"
       ],
       [
         "camera",
@@ -4511,18 +5087,6 @@ window.A2_STORIES = [
       [
         "kindness",
         "nezaket"
-      ],
-      [
-        "whole building",
-        "binanın tamamı"
-      ],
-      [
-        "closer together",
-        "birbirinize daha yakın"
-      ],
-      [
-        "look at the camera",
-        "kameraya bakmak"
       ]
     ],
     "questions": [
@@ -4573,6 +5137,10 @@ window.A2_STORIES = [
         "çamaşır hizmeti"
       ],
       [
+        "receptionist",
+        "resepsiyon görevlisi"
+      ],
+      [
         "wash",
         "yıkamak"
       ],
@@ -4593,8 +5161,16 @@ window.A2_STORIES = [
         "üç saat"
       ],
       [
+        "available",
+        "mevcut"
+      ],
+      [
         "cost",
         "tutmak"
+      ],
+      [
+        "collect",
+        "toplamak"
       ],
       [
         "laundry bag",
@@ -4649,8 +5225,20 @@ window.A2_STORIES = [
         "gürültülü"
       ],
       [
+        "receptionist",
+        "resepsiyon görevlisi"
+      ],
+      [
+        "a lot of traffic",
+        "yoğun trafik"
+      ],
+      [
         "traffic",
         "trafik"
+      ],
+      [
+        "move to another room",
+        "başka odaya geçmek"
       ],
       [
         "another",
@@ -4669,20 +5257,20 @@ window.A2_STORIES = [
         "... uzağında"
       ],
       [
-        "porter",
-        "bellboy / bagaj görevlisi"
-      ],
-      [
-        "a lot of traffic",
-        "yoğun trafik"
-      ],
-      [
-        "move to another room",
-        "başka odaya geçmek"
-      ],
-      [
         "away from the road",
         "yoldan uzakta"
+      ],
+      [
+        "extra",
+        "ekstra"
+      ],
+      [
+        "charge",
+        "ücret"
+      ],
+      [
+        "porter",
+        "bellboy / bagaj görevlisi"
       ]
     ],
     "questions": [
@@ -4729,8 +5317,20 @@ window.A2_STORIES = [
     "focus": "Airport security · Need to / should · Imperatives",
     "words": [
       [
+        "place your bag",
+        "çantanızı koyun"
+      ],
+      [
+        "belt",
+        "kemer"
+      ],
+      [
         "laptop",
         "dizüstü bilgisayar"
+      ],
+      [
+        "separate tray",
+        "ayrı tepsi"
       ],
       [
         "tray",
@@ -4745,32 +5345,20 @@ window.A2_STORIES = [
         "çıkarmak"
       ],
       [
-        "belt",
-        "kemer"
+        "take off your belt",
+        "kemerinizi çıkarmak"
       ],
       [
         "queue",
         "kuyruk"
       ],
       [
-        "scanner",
-        "tarayıcı"
-      ],
-      [
-        "place your bag",
-        "çantanızı koyun"
-      ],
-      [
-        "separate tray",
-        "ayrı tepsi"
-      ],
-      [
         "international flights",
         "uluslararası uçuşlar"
       ],
       [
-        "take off your belt",
-        "kemerinizi çıkarmak"
+        "scanner",
+        "tarayıcı"
       ]
     ],
     "questions": [
@@ -4816,6 +5404,10 @@ window.A2_STORIES = [
     "tr": "Turist: Affedersiniz. Bu otobüs şehir merkezine gidiyor mu?\nYolcu: Evet ama Market Street'te inmeniz gerekiyor.\nTurist: Kaç durak?\nYolcu: Buradan dört durak.\nTurist: Şoföre ödeme yapabilir miyim?\nYolcu: Hayır, binmeden önce bilet almalısınız.\nTurist: Nereden alabilirim?\nYolcu: Otobüs durağında bir makine var.\nTurist: Temassız kart kabul ediyor mu?\nYolcu: Evet.\nTurist: Teşekkürler. Market Street'e geldiğimizde bana söyleyebilir misiniz?\nYolcu: Elbette.",
     "focus": "Bus travel · Does this go to...? · Need to",
     "words": [
+      [
+        "centre",
+        "merkez"
+      ],
       [
         "get off",
         "inmek"
@@ -4897,12 +5489,20 @@ window.A2_STORIES = [
         "yürüyüş turu"
       ],
       [
+        "guide",
+        "rehber"
+      ],
+      [
         "last",
         "sürmek"
       ],
       [
         "two and a half hours",
         "iki buçuk saat"
+      ],
+      [
+        "entrance",
+        "giriş"
       ],
       [
         "cathedral",
@@ -4969,6 +5569,10 @@ window.A2_STORIES = [
     "focus": "Recommendations · Could you recommend...? · Comparatives",
     "words": [
       [
+        "recommend",
+        "önermek"
+      ],
+      [
         "nearby",
         "yakınlarda"
       ],
@@ -4991,6 +5595,10 @@ window.A2_STORIES = [
       [
         "book a table",
         "masa ayırtmak"
+      ],
+      [
+        "reservation",
+        "rezervasyon"
       ],
       [
         "especially",
@@ -5044,6 +5652,14 @@ window.A2_STORIES = [
     "tr": "Müşteri: Merhaba. Ailem için küçük bir hediye arıyorum.\nGörevli: Kartpostallarımız, kupalarımız ve anahtarlıklarımız var.\nMüşteri: Bu kupa ne kadar?\nGörevli: Altı sterlin.\nMüşteri: Farklı bir rengi var mı?\nGörevli: Evet, mavi ve yeşil var.\nMüşteri: Mavi olanı alacağım. Paketleyebilir misiniz lütfen?\nGörevli: Elbette. Hediye poşeti ister misiniz?\nMüşteri: Evet lütfen. Nakit ödeyebilir miyim?\nGörevli: Elbette.\nMüşteri: Buyurun, on sterlin.\nGörevli: Teşekkürler. Para üstünüz ve fişiniz burada.\nMüşteri: Teşekkürler.",
     "focus": "Shopping · How much is...? · this/that/one",
     "words": [
+      [
+        "customer",
+        "müşteri"
+      ],
+      [
+        "assistant",
+        "görevli"
+      ],
       [
         "postcard",
         "kartpostal"
@@ -5125,12 +5741,24 @@ window.A2_STORIES = [
         "tekne gezisi"
       ],
       [
+        "leaves at half past two",
+        "iki buçukta kalkar"
+      ],
+      [
         "half past two",
         "iki buçuk"
       ],
       [
         "past",
         "önünden geçmek"
+      ],
+      [
+        "takes about one hour",
+        "yaklaşık bir saat sürer"
+      ],
+      [
+        "seats inside",
+        "içeride koltuklar"
       ],
       [
         "open deck",
@@ -5147,18 +5775,6 @@ window.A2_STORIES = [
       [
         "in total",
         "toplam"
-      ],
-      [
-        "leaves at half past two",
-        "iki buçukta kalkar"
-      ],
-      [
-        "takes about one hour",
-        "yaklaşık bir saat sürer"
-      ],
-      [
-        "seats inside",
-        "içeride koltuklar"
       ]
     ],
     "questions": [
@@ -5205,12 +5821,32 @@ window.A2_STORIES = [
     "focus": "Late check-in · Past Simple · still / yet",
     "words": [
       [
+        "checking in",
+        "giriş işlemi yapmak"
+      ],
+      [
+        "reservation",
+        "rezervasyon"
+      ],
+      [
+        "receptionist",
+        "resepsiyon görevlisi"
+      ],
+      [
         "flight",
         "uçuş"
       ],
       [
         "delayed",
         "ertelenmiş"
+      ],
+      [
+        "we were expecting you",
+        "sizi bekliyorduk"
+      ],
+      [
+        "closed at ten",
+        "onda kapandı"
       ],
       [
         "room service",
@@ -5229,24 +5865,12 @@ window.A2_STORIES = [
         "bitmek"
       ],
       [
-        "midnight",
-        "gece yarısı"
-      ],
-      [
-        "checking in",
-        "giriş işlemi yapmak"
-      ],
-      [
-        "we were expecting you",
-        "sizi bekliyorduk"
-      ],
-      [
-        "closed at ten",
-        "onda kapandı"
-      ],
-      [
         "at midnight",
         "gece yarısında"
+      ],
+      [
+        "midnight",
+        "gece yarısı"
       ]
     ],
     "questions": [
@@ -5292,6 +5916,10 @@ window.A2_STORIES = [
     "tr": "Turist: Affedersiniz. Yakınlarda eczane var mı?\nYerel kişi: Evet. Süpermarketin karşısında bir tane var.\nTurist: Şu anda açık mı?\nYerel kişi: Saat dokuza kadar açık olmalı.\nTurist: Oraya nasıl gidebilirim?\nYerel kişi: Dümdüz yürüyün ve trafik ışıklarından karşıya geçin.\nTurist: Bu otelden uzak mı?\nYerel kişi: Hayır, yürüyerek yaklaşık beş dakika.\nTurist: Teşekkürler. Pazar günleri açık olup olmadığını biliyor musunuz?\nYerel kişi: Emin değilim. Açılış saatleri kapıda yazıyor.\nTurist: Bu yardımcı oldu. Çok teşekkür ederim.",
     "focus": "Finding local services · Is there...? · should / opening hours",
     "words": [
+      [
+        "pharmacy",
+        "eczane"
+      ],
       [
         "opposite",
         "karşısında"
@@ -5368,20 +5996,32 @@ window.A2_STORIES = [
     "tr": "Lucy uçuşundan iki saat önce havaalanına vardı. Check-in bankosunda havayolu çalışanı pasaportunu ve biletini istedi. Lucy valizini tartıya koydu. Valizi iki kilo fazla ağırdı, bu yüzden bazı kitapları el bagajına koydu. Güvenlik kontrolünden sonra bir şişe su aldı ve kapısını buldu. Uçuş zamanındaydı ve oturduğunda kendini rahatlamış hissetti.",
     "words": [
       [
+        "flight",
+        "uçuş"
+      ],
+      [
         "check-in desk",
         "check-in kontuarı"
+      ],
+      [
+        "airline worker",
+        "havayolu görevlisi"
+      ],
+      [
+        "suitcase",
+        "bavul"
       ],
       [
         "scale",
         "tartı"
       ],
       [
-        "hand luggage",
-        "el bagajı"
-      ],
-      [
         "two kilos too heavy",
         "iki kilo fazla"
+      ],
+      [
+        "hand luggage",
+        "el bagajı"
       ],
       [
         "security",
@@ -5396,8 +6036,8 @@ window.A2_STORIES = [
         "zamanında"
       ],
       [
-        "airline worker",
-        "havayolu görevlisi"
+        "relaxed",
+        "rahatlamış"
       ]
     ],
     "focus": "Simple Past · airport vocabulary",
@@ -5448,6 +6088,14 @@ window.A2_STORIES = [
         "otele giriş yaptı"
       ],
       [
+        "entered",
+        "girildi"
+      ],
+      [
+        "noticed",
+        "fark etti"
+      ],
+      [
         "air conditioner",
         "klima"
       ],
@@ -5460,6 +6108,10 @@ window.A2_STORIES = [
         "resepsiyon"
       ],
       [
+        "explained",
+        "açıkladı"
+      ],
+      [
         "apologised",
         "özür diledi"
       ],
@@ -5470,6 +6122,10 @@ window.A2_STORIES = [
       [
         "fixed",
         "tamir etti"
+      ],
+      [
+        "pleased",
+        "memnun"
       ],
       [
         "solved the problem",
@@ -5524,6 +6180,10 @@ window.A2_STORIES = [
         "seçti"
       ],
       [
+        "ordered",
+        "sipariş etti"
+      ],
+      [
         "grilled fish",
         "ızgara balık"
       ],
@@ -5538,6 +6198,14 @@ window.A2_STORIES = [
       [
         "waiter",
         "garson"
+      ],
+      [
+        "fresh",
+        "taze"
+      ],
+      [
+        "delicious",
+        "lezzetli"
       ],
       [
         "could not finish",
@@ -5692,6 +6360,10 @@ window.A2_STORIES = [
         "ziyaret etmeyi önerdi"
       ],
       [
+        "museum",
+        "müze"
+      ],
+      [
         "quieter",
         "daha sakin"
       ],
@@ -5748,10 +6420,6 @@ window.A2_STORIES = [
     "tr": "James evde kitap okurken komşusu aradı. Onu o akşam küçük bir bahçe partisine davet etti. James mahallede çok kişiyi tanımadığı için neredeyse hayır diyecekti. Sonra gitmeye karar verdi ve yanında ev yapımı bir kek götürdü. Misafirler onu sıcak karşıladı. Kendisi gibi yürüyüş yapmayı seven iki kişiyle tanıştı. Akşamın sonunda yeni arkadaşlar edinmişti.",
     "words": [
       [
-        "neighbourhood",
-        "mahalle"
-      ],
-      [
         "invited him",
         "onu davet etti"
       ],
@@ -5762,6 +6430,10 @@ window.A2_STORIES = [
       [
         "almost said no",
         "neredeyse hayır diyecekti"
+      ],
+      [
+        "neighbourhood",
+        "mahalle"
       ],
       [
         "homemade cake",
@@ -5824,6 +6496,10 @@ window.A2_STORIES = [
     "tr": "Peter Oxford'a tren bileti internetten aldı. İstasyonda kalkış panosunu kontrol etti ve treninin dördüncü perondan kalkacağını gördü. Erken geldi ve sandviç aldı. İstasyon anonsu yolcuları trenin beş dakika gecikeceği konusunda uyardı. Peter fazladan zamanı kız kardeşini aramak için kullandı. Tren geldiğinde koltuğunu buldu ve çantasını rafa koydu.",
     "words": [
       [
+        "station",
+        "istasyon"
+      ],
+      [
         "departure board",
         "kalkış panosu"
       ],
@@ -5846,10 +6522,6 @@ window.A2_STORIES = [
       [
         "extra time",
         "ekstra zaman"
-      ],
-      [
-        "station",
-        "istasyon"
       ],
       [
         "put his bag on the rack",
@@ -5900,12 +6572,24 @@ window.A2_STORIES = [
     "tr": "Emma arkadaşının birkaç gündür alışılmadık derecede sessiz olduğunu fark etti. Sebebini tahmin etmek yerine onu kahve içmeye davet etti ve her şeyin yolunda olup olmadığını sordu. Arkadaşı yeni işi hakkında endişeli olduğunu ve baskı hissettiğini açıkladı. Emma sözünü kesmeden dinledi. Her sorunu çözmeye çalışmadı; ona işleri adım adım ele almasını söyledi. Arkadaşı dinlediği için teşekkür etti.",
     "words": [
       [
+        "noticed",
+        "fark etti"
+      ],
+      [
         "unusually quiet",
         "alışılmadık derecede sessiz"
       ],
       [
         "guessing the reason",
         "sebebi tahmin etmek"
+      ],
+      [
+        "invited",
+        "davet etti"
+      ],
+      [
+        "explained",
+        "açıkladı"
       ],
       [
         "under pressure",
@@ -5916,20 +6600,20 @@ window.A2_STORIES = [
         "sözünü kesmeden"
       ],
       [
-        "encouraged him",
-        "onu cesaretlendirdi"
-      ],
-      [
         "solve every problem",
         "her sorunu çözmek"
       ],
       [
-        "one step at a time",
-        "adım adım"
+        "encouraged him",
+        "onu cesaretlendirdi"
       ],
       [
         "take things",
         "işleri ele almak"
+      ],
+      [
+        "one step at a time",
+        "adım adım"
       ]
     ],
     "focus": "Past Simple · expressing feelings",
@@ -6056,6 +6740,10 @@ window.A2_STORIES = [
     "tr": "David otele ulaştığında valizini açtı ve kendisine ait olmayan kıyafetler buldu. Havaalanındaki bagaj bandından başka birinin siyah valizini almıştı. Hemen havayolunun kayıp bagaj ofisini aradı. Bir çalışan ondan valizi tarif etmesini ve etiketini kontrol etmesini istedi. Neyse ki diğer yolcu da aynı hatayı bildirmişti. Ertesi sabah valizler değiştirildi ve iki yolcu da tatillerine devam etti.",
     "words": [
       [
+        "suitcase",
+        "bavul"
+      ],
+      [
         "did not belong to him",
         "ona ait değildi"
       ],
@@ -6068,12 +6756,20 @@ window.A2_STORIES = [
         "havaalanı bagaj bandı"
       ],
       [
+        "immediately",
+        "hemen"
+      ],
+      [
         "lost-luggage office",
         "kayıp bagaj ofisi"
       ],
       [
         "staff member",
         "personel"
+      ],
+      [
+        "describe",
+        "anlatmak"
       ],
       [
         "label",
@@ -6140,6 +6836,10 @@ window.A2_STORIES = [
         "tanıdı"
       ],
       [
+        "had not seen",
+        "görmemişti"
+      ],
+      [
         "shared flat",
         "paylaşımlı daire"
       ],
@@ -6156,12 +6856,12 @@ window.A2_STORIES = [
         "buluşmayı ayarladılar"
       ],
       [
-        "had not seen",
-        "görmemişti"
-      ],
-      [
         "old friendships",
         "eski dostluklar"
+      ],
+      [
+        "familiar",
+        "tanıdık"
       ]
     ],
     "focus": "Present Perfect · memories",
@@ -6224,8 +6924,16 @@ window.A2_STORIES = [
         "birkaç dakikada bir"
       ],
       [
+        "vegetables",
+        "sebzeler"
+      ],
+      [
         "board game",
         "kutu oyunu"
+      ],
+      [
+        "realised",
+        "fark etti"
       ],
       [
         "peaceful day",
@@ -6288,20 +6996,20 @@ window.A2_STORIES = [
         "yaşlı adam"
       ],
       [
-        "looked confused",
-        "kafası karışmış görünüyordu"
-      ],
-      [
         "railway station",
         "tren istasyonu"
       ],
       [
-        "route",
-        "güzergâh"
+        "looked confused",
+        "kafası karışmış görünüyordu"
       ],
       [
         "small signs",
         "küçük tabelalar"
+      ],
+      [
+        "route",
+        "güzergâh"
       ],
       [
         "correct stop",
@@ -6364,6 +7072,18 @@ window.A2_STORIES = [
         "okul gezisi"
       ],
       [
+        "museum",
+        "müze"
+      ],
+      [
+        "guide",
+        "rehber"
+      ],
+      [
+        "photographs",
+        "fotoğraflar"
+      ],
+      [
         "everyday objects",
         "günlük eşyalar"
       ],
@@ -6388,8 +7108,16 @@ window.A2_STORIES = [
         "yakınlarda"
       ],
       [
+        "information",
+        "bilgi"
+      ],
+      [
         "took notes",
         "notlar aldı"
+      ],
+      [
+        "understanding",
+        "anlayış"
       ]
     ],
     "focus": "Past Simple · learning about history",
@@ -6442,6 +7170,10 @@ window.A2_STORIES = [
       [
         "narrow street",
         "dar sokak"
+      ],
+      [
+        "realised",
+        "fark etti"
       ],
       [
         "recognise",
@@ -6532,20 +7264,28 @@ window.A2_STORIES = [
         "kendilerini tanıttılar"
       ],
       [
+        "explained",
+        "açıkladı"
+      ],
+      [
         "same age as",
         "... ile aynı yaşta"
       ],
       [
-        "each other",
-        "birbirleri"
+        "began sharing",
+        "paylaşmaya başladılar"
+      ],
+      [
+        "useful",
+        "faydalı"
       ],
       [
         "local information",
         "yerel bilgiler"
       ],
       [
-        "began sharing",
-        "paylaşmaya başladılar"
+        "each other",
+        "birbirleri"
       ]
     ],
     "focus": "Present Simple · getting to know people",
@@ -6592,8 +7332,20 @@ window.A2_STORIES = [
     "tr": "Yeni bir restoranı denedikten sonra Clara mahalle internet sitesi için yorum yazmayı teklif etti. Sıcak karşılamayı, taze malzemeleri ve makul fiyatları anlattı. Ancak müziğin fazla yüksek olduğunu ve ana yemeğin beklenenden geç geldiğini de belirtti. Yorumunun adil olmasını istediği için hem olumlu hem olumsuz noktaları ekledi. Ayrıntılar ziyaret edip etmemeye karar vermelerine yardımcı olduğu için birkaç okuyucu ona teşekkür etti.",
     "words": [
       [
+        "offered",
+        "teklif etti"
+      ],
+      [
         "review",
         "değerlendirme yazısı"
+      ],
+      [
+        "neighbourhood",
+        "mahalle"
+      ],
+      [
+        "fresh",
+        "taze"
       ],
       [
         "ingredients",
@@ -6602,6 +7354,10 @@ window.A2_STORIES = [
       [
         "reasonable prices",
         "makul fiyatlar"
+      ],
+      [
+        "mentioned",
+        "bahsetti"
       ],
       [
         "main course",
@@ -6614,6 +7370,10 @@ window.A2_STORIES = [
       [
         "fair",
         "adil"
+      ],
+      [
+        "included",
+        "dahil"
       ],
       [
         "positive and negative points",
@@ -6668,6 +7428,14 @@ window.A2_STORIES = [
     "tr": "Bay Lewis her sabah ağır bir alışveriş çantasıyla aynı otobüs durağında beklerdi. Soğuk bir gün, bir genç onun çantayı taşımakta zorlandığını fark etti. Yardım etmeyi teklif etti ve onunla binasına kadar yürüdü. Kısa yürüyüş sırasında aynı sokakta yaşadıklarını öğrendiler. Ertesi hafta Bay Lewis ona küçük bir teşekkür kartı getirdi. Genç kız birkaç dakikalık yardımın anlamlı bir bağ kurabileceğini fark etti.",
     "words": [
       [
+        "teenager",
+        "ergen"
+      ],
+      [
+        "noticed",
+        "fark etti"
+      ],
+      [
         "struggling to carry",
         "taşımakta zorlanmak"
       ],
@@ -6688,16 +7456,16 @@ window.A2_STORIES = [
         "teşekkür kartı"
       ],
       [
-        "meaningful connection",
-        "anlamlı bağ"
-      ],
-      [
-        "teenager",
-        "ergen"
+        "realised",
+        "fark etti"
       ],
       [
         "a few minutes of help",
         "birkaç dakikalık yardım"
+      ],
+      [
+        "meaningful connection",
+        "anlamlı bağ"
       ]
     ],
     "focus": "Past Simple · cause and effect",
@@ -6746,6 +7514,10 @@ window.A2_STORIES = [
       [
         "travelled north",
         "kuzeye doğru seyahat etti"
+      ],
+      [
+        "explore",
+        "keşfetmek"
       ],
       [
         "distant mountains",
@@ -6820,8 +7592,16 @@ window.A2_STORIES = [
     "tr": "Yolcular kapıya ulaştığında havayolu kötü hava nedeniyle uçuşun ertelendiğini duyurdu. Bazı yolcular sabırsızlandı ama Maya bilgi ekranını kontrol etti ve anonsları dinledi. Varış noktasında kendisini bekleyen kişiye önceden mesaj göndermişti. Havayolu yemek kuponları verdi, bu yüzden sandviç aldı ve sakin bir yer buldu. Gecikme rahatsız edici olsa da sakin kaldı ve zamanı kitap okumak için kullandı.",
     "words": [
       [
+        "passengers",
+        "yolcular"
+      ],
+      [
         "reached the gate",
         "kapıya ulaştı"
+      ],
+      [
+        "flight",
+        "uçuş"
       ],
       [
         "had been delayed",
@@ -6838,6 +7618,10 @@ window.A2_STORIES = [
       [
         "destination",
         "varış noktası"
+      ],
+      [
+        "offered",
+        "teklif etti"
       ],
       [
         "meal vouchers",
@@ -6906,6 +7690,10 @@ window.A2_STORIES = [
       [
         "several old friends",
         "birkaç eski arkadaş"
+      ],
+      [
+        "prepared",
+        "hazırladı"
       ],
       [
         "photo album",
@@ -6980,8 +7768,20 @@ window.A2_STORIES = [
         "yemek kursu"
       ],
       [
+        "community",
+        "topluluk"
+      ],
+      [
+        "centre",
+        "merkez"
+      ],
+      [
         "instructions",
         "talimatlar"
+      ],
+      [
+        "especially",
+        "özellikle"
       ],
       [
         "unfamiliar words",
@@ -6994,6 +7794,10 @@ window.A2_STORIES = [
       [
         "practising at home",
         "evde pratik yapmak"
+      ],
+      [
+        "prepare",
+        "hazırlamak"
       ],
       [
         "steady practice",
@@ -7048,6 +7852,10 @@ window.A2_STORIES = [
     "tr": "Geç bir akşam yorgun bir yolcu otele geldi ve rezervasyonunun bilgisayarda görünmediğini fark etti. Resepsiyon görevlisi dikkatle dinledi, rezervasyon numarasını kontrol etti ve sistemi yeniden aradı. Rezervasyonun soyadının biraz farklı yazılışıyla girildiğini buldu. Özür diledi ve oda anahtarını hazırladı. Otel yoğun olmasına rağmen sabırlı ve profesyonel davrandığı için yolcu ona teşekkür etti.",
     "words": [
       [
+        "discovered",
+        "keşfetti"
+      ],
+      [
         "reservation",
         "rezervasyon"
       ],
@@ -7056,8 +7864,24 @@ window.A2_STORIES = [
         "bilgisayarda görünmüyordu"
       ],
       [
+        "receptionist",
+        "resepsiyon görevlisi"
+      ],
+      [
+        "carefully",
+        "dikkatlice"
+      ],
+      [
         "booking reference",
         "rezervasyon referansı"
+      ],
+      [
+        "searched",
+        "arad"
+      ],
+      [
+        "system",
+        "sistem"
       ],
       [
         "entered under",
@@ -7074,6 +7898,10 @@ window.A2_STORIES = [
       [
         "apologised",
         "özür diledi"
+      ],
+      [
+        "prepared",
+        "hazırladı"
       ],
       [
         "patient and professional",
@@ -7128,12 +7956,12 @@ window.A2_STORIES = [
         "sanat galerisi"
       ],
       [
-        "street musician",
-        "sokak müzisyeni"
-      ],
-      [
         "familiar song",
         "tanıdık şarkı"
+      ],
+      [
+        "street musician",
+        "sokak müzisyeni"
       ],
       [
         "stopped to listen",
@@ -7208,6 +8036,10 @@ window.A2_STORIES = [
         "hayal kırıklığına uğramış"
       ],
       [
+        "suggested",
+        "önerdi"
+      ],
+      [
         "approach",
         "yaklaşım"
       ],
@@ -7224,8 +8056,20 @@ window.A2_STORIES = [
         "giderek"
       ],
       [
+        "confident",
+        "özgüvenli"
+      ],
+      [
         "hold simple conversations",
         "basit sohbetler yapabilmek"
+      ],
+      [
+        "progress",
+        "ilerleme"
+      ],
+      [
+        "patience",
+        "sabır"
       ],
       [
         "rather than",
@@ -7280,6 +8124,10 @@ window.A2_STORIES = [
     "tr": "İş yerinde yoğun bir ayın ardından Grace kuzeninin kırsalda bir gün geçirme davetini kabul etti. Erken çıktılar ve nehir kenarındaki yürüyüş yoluna ulaşmadan önce küçük köylerden geçtiler. Hava temizdi ve ağaçlar renk değiştirmeye başlamıştı. Eski taş bir köprünün yakınında öğle yemeği için durdular ve suyun üzerindeki kuşları izlediler. Grace eve yorgun ama yenilenmiş döndü ve doğaya daha sık zaman ayırmaya karar verdi.",
     "words": [
       [
+        "accepted her cousin's invitation",
+        "kuzeninin davetini kabul etti"
+      ],
+      [
         "countryside",
         "kırsal bölge"
       ],
@@ -7308,8 +8156,8 @@ window.A2_STORIES = [
         "...e zaman ayırmak"
       ],
       [
-        "accepted her cousin's invitation",
-        "kuzeninin davetini kabul etti"
+        "nature",
+        "doğa"
       ]
     ],
     "focus": "Past Simple · describing nature",
@@ -7356,6 +8204,10 @@ window.A2_STORIES = [
     "tr": "Daniel'a birkaç aydır başka bir şehirde iş teklif ediliyordu. Pozisyon daha iyi maaş ve yeni fırsatlar vaat ediyordu ama ailesinden uzakta yaşaması gerekecekti. Avantaj ve dezavantajların listesini yaptı ve teklifi eşiyle konuştu. Taşınma maliyetini, yeni sorumlulukları ve hafta sonları ziyaret etme olasılığını değerlendirdiler. Sonunda uzun vadeli hedeflerine uyduğu için işi kabul etti. İlk ayların zor olacağını biliyordu ama hazır hissediyordu.",
     "words": [
       [
+        "offered",
+        "teklif etti"
+      ],
+      [
         "position",
         "pozisyon"
       ],
@@ -7382,6 +8234,10 @@ window.A2_STORIES = [
       [
         "possibility",
         "olasılık"
+      ],
+      [
+        "accepted",
+        "kabul etti"
       ],
       [
         "long-term goals",
@@ -7440,12 +8296,20 @@ window.A2_STORIES = [
         "kapı zili çaldı"
       ],
       [
+        "family friend",
+        "aile dostu"
+      ],
+      [
         "earlier than expected",
         "beklenenden daha erken"
       ],
       [
         "welcomed him inside",
         "onu içeri buyur ettiler"
+      ],
+      [
+        "immediately",
+        "hemen"
       ],
       [
         "not enough food",
@@ -7462,10 +8326,6 @@ window.A2_STORIES = [
       [
         "joyful reunion",
         "neşeli buluşma"
-      ],
-      [
-        "family friend",
-        "aile dostu"
       ]
     ],
     "focus": "Past Perfect · hosting",
@@ -7524,6 +8384,10 @@ window.A2_STORIES = [
         "satmayı değerlendirdi"
       ],
       [
+        "unsure",
+        "emin değil"
+      ],
+      [
         "find customers",
         "müşteri bulmak"
       ],
@@ -7532,8 +8396,8 @@ window.A2_STORIES = [
         "adil fiyatlar belirlemek"
       ],
       [
-        "unsure",
-        "emin değil"
+        "photographs",
+        "fotoğraflar"
       ],
       [
         "honest feedback",
@@ -7592,16 +8456,32 @@ window.A2_STORIES = [
         "yurt dışında"
       ],
       [
+        "travelling",
+        "seyahat etmek"
+      ],
+      [
         "boarding pass",
         "biniş kartı"
+      ],
+      [
+        "during the flight",
+        "uçuş sırasında"
       ],
       [
         "looked through",
         "gözden geçirdi"
       ],
       [
+        "photographs",
+        "fotoğraflar"
+      ],
+      [
         "coastlines",
         "kıyı şeritleri"
+      ],
+      [
+        "best part",
+        "en güzel kısım"
       ],
       [
         "grateful",
@@ -7610,14 +8490,6 @@ window.A2_STORIES = [
       [
         "experience",
         "deneyim"
-      ],
-      [
-        "during the flight",
-        "uçuş sırasında"
-      ],
-      [
-        "best part",
-        "en güzel kısım"
       ]
     ],
     "focus": "Past Perfect · travel reflections",
@@ -7664,12 +8536,20 @@ window.A2_STORIES = [
     "tr": "İki arkadaş Eva ve Nina'ya fotoğrafçılık kursunda yer teklif edildi ama akşam grubunda yalnızca bir kişilik yer vardı. Kurs tanınmış bir fotoğrafçı tarafından verildiği için ikisi de katılmak istiyordu. Tartışmak yerine organizatörle konuştular ve başka bir oturum olup olamayacağını sordular. Organizatör sonraki ay hafta sonu grubunun başlayacağını açıkladı. Arkadaşlar farklı oturumları seçti ve öğrendiklerini paylaşmaya söz verdi.",
     "words": [
       [
-        "available",
-        "mevcut"
+        "offered",
+        "teklif etti"
       ],
       [
         "photography course",
         "fotoğrafçılık kursu"
+      ],
+      [
+        "available",
+        "mevcut"
+      ],
+      [
+        "attend",
+        "katılmak"
       ],
       [
         "well-known photographer",
@@ -7688,12 +8568,20 @@ window.A2_STORIES = [
         "başka bir oturum"
       ],
       [
+        "explained",
+        "açıkladı"
+      ],
+      [
         "following month",
         "sonraki ay"
       ],
       [
         "chose different sessions",
         "farklı oturumlar seçtiler"
+      ],
+      [
+        "promised",
+        "söz verdi"
       ]
     ],
     "focus": "Second Conditional · hypothetical situations",
@@ -7740,16 +8628,40 @@ window.A2_STORIES = [
     "tr": "Yıl sonunda bir dergi okuyuculardan en güzel tatillerini anlatmalarını istedi. Julia için bu, en pahalı gezi ya da en iyi otelde kaldığı tatil değildi. Yerel bir aileyle kaldığı küçük bir köyde geçirdiği haftayı hatırlıyordu. Aile onu yemek yapmaya davet etti, yürüyüş yollarını gösterdi ve geleneklerini anlattı. Julia birçok ünlü yere seyahat etmişti ama bu sade tatil ona günlük yaşam ve misafirperverlik hakkında herhangi bir rehber kitaptan daha fazlasını öğretmişti.",
     "words": [
       [
+        "describe",
+        "anlatmak"
+      ],
+      [
+        "spent in a small village",
+        "küçük bir köyde geçirdiği"
+      ],
+      [
         "local family",
         "yerel aile"
+      ],
+      [
+        "invited",
+        "davet etti"
       ],
       [
         "walking paths",
         "yürüyüş yolları"
       ],
       [
+        "explained",
+        "açıkladı"
+      ],
+      [
         "traditions",
         "gelenekler"
+      ],
+      [
+        "taught her more about",
+        "ona ... hakkında daha fazlasını öğretti"
+      ],
+      [
+        "everyday life",
+        "günlük yaşam"
       ],
       [
         "hospitality",
@@ -7758,18 +8670,6 @@ window.A2_STORIES = [
       [
         "guidebook",
         "gezi rehberi"
-      ],
-      [
-        "everyday life",
-        "günlük yaşam"
-      ],
-      [
-        "taught her more about",
-        "ona ... hakkında daha fazlasını öğretti"
-      ],
-      [
-        "spent in a small village",
-        "küçük bir köyde geçirdiği"
       ]
     ],
     "focus": "Present Perfect · superlatives and reflection",
@@ -7836,6 +8736,10 @@ window.A2_STORIES = [
         "tam olarak ne"
       ],
       [
+        "promised",
+        "söz verdi"
+      ],
+      [
         "stay curious",
         "meraklı kalmak"
       ],
@@ -7844,8 +8748,16 @@ window.A2_STORIES = [
         "değişime açık"
       ],
       [
+        "opportunity",
+        "fırsat"
+      ],
+      [
         "rather than",
         "... yerine"
+      ],
+      [
+        "worry",
+        "endişe"
       ]
     ],
     "focus": "Future forms · hopes and plans",
