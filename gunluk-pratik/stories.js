@@ -1222,14 +1222,6 @@ window.A2_STORIES = [
       [
         "the guide told",
         "rehber anlattı"
-      ],
-      [
-        "he wants",
-        "istiyor"
-      ],
-      [
-        "one day",
-        "bir gün"
       ]
     ],
     "focus": "Simple Past ve Present Perfect",
@@ -1370,10 +1362,6 @@ window.A2_STORIES = [
       [
         "everyone arrived",
         "herkes geldi"
-      ],
-      [
-        "had a good time",
-        "iyi vakit geçirdi"
       ]
     ],
     "focus": "Past Continuous ve Simple Past",
@@ -1789,6 +1777,10 @@ window.A2_STORIES = [
       [
         "make a video call",
         "görüntülü arama yapmak"
+      ],
+      [
+        "on the bus",
+        "otobüste"
       ]
     ],
     "focus": "Simple Past · Past Continuous · yardım teklif etme",
@@ -2069,14 +2061,6 @@ window.A2_STORIES = [
       [
         "without it",
         "onu almadan"
-      ],
-      [
-        "during his lunch break",
-        "öğle molasında"
-      ],
-      [
-        "small choice",
-        "küçük bir seçim"
       ]
     ],
     "focus": "Past modals · could have · Simple Past",
@@ -2913,10 +2897,6 @@ window.A2_STORIES = [
       [
         "over tea",
         "çay içerken"
-      ],
-      [
-        "at first",
-        "ilk başta"
       ]
     ],
     "focus": "Simple Past · although / while · nazik davet",
@@ -3329,6 +3309,14 @@ window.A2_STORIES = [
       [
         "elderly customer",
         "yaşlı müşteri"
+      ],
+      [
+        "shop",
+        "dükkân"
+      ],
+      [
+        "wallet",
+        "cüzdan"
       ]
     ],
     "focus": "Simple Past · although · ahlaki seçim",
