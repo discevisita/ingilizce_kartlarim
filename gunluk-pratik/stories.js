@@ -9446,5 +9446,2117 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Yakınlarda eczane ararken yol ve açılış saatlerini sor."
+  },
+  {
+    "level": "A2",
+    "unit": "Airport · Check-in",
+    "type": "Hikâye",
+    "title": "A Day at the Airport",
+    "text": "Lucy arrived at the airport two hours before her flight. At the check-in desk, the airline worker asked for her passport and ticket. Lucy put her suitcase on the scale. It was two kilos too heavy, so she moved some books into her hand luggage. After security, she bought a bottle of water and found her gate. The flight was on time, and she felt relaxed when she sat down.",
+    "tr": "Lucy uçuşundan iki saat önce havaalanına vardı. Check-in bankosunda havayolu çalışanı pasaportunu ve biletini istedi. Lucy valizini tartıya koydu. Valizi iki kilo fazla ağırdı, bu yüzden bazı kitapları el bagajına koydu. Güvenlik kontrolünden sonra bir şişe su aldı ve kapısını buldu. Uçuş zamanındaydı ve oturduğunda kendini rahatlamış hissetti.",
+    "words": [
+      [
+        "arrive",
+        "varmak"
+      ],
+      [
+        "check-in desk",
+        "check-in bankosu"
+      ],
+      [
+        "scale",
+        "tartı"
+      ],
+      [
+        "hand luggage",
+        "el bagajı"
+      ],
+      [
+        "gate",
+        "uçuş kapısı"
+      ]
+    ],
+    "focus": "Simple Past · airport vocabulary",
+    "questions": [
+      {
+        "q": "How early did Lucy arrive?",
+        "a": [
+          "One hour before",
+          "Two hours before",
+          "Three hours before"
+        ],
+        "c": 1,
+        "why": "Lucy uçuşundan iki saat önce geldi."
+      },
+      {
+        "q": "Why did she move the books?",
+        "a": [
+          "Her suitcase was too heavy.",
+          "She wanted to read.",
+          "The worker asked her to."
+        ],
+        "c": 0,
+        "why": "Valizi iki kilo fazla ağırdı."
+      },
+      {
+        "q": "Was the flight late?",
+        "a": [
+          "Yes, by an hour.",
+          "Yes, by two hours.",
+          "No, it was on time."
+        ],
+        "c": 2,
+        "why": "Metin uçuşun zamanında olduğunu söylüyor."
+      }
+    ],
+    "prompt": "Havaalanında check-in yaparken yaşadığın bir durumu anlat."
+  },
+  {
+    "level": "A2",
+    "unit": "Hotel · A room problem",
+    "type": "Hikâye",
+    "title": "A Problem at the Hotel",
+    "text": "Daniel checked into a small hotel near the station. When he entered his room, he noticed that the air conditioner was not working. He called reception and explained the problem politely. The receptionist apologised and sent a technician. After ten minutes, the technician fixed the air conditioner. Daniel thanked him and went downstairs for dinner. He was pleased because the staff had solved the problem quickly.",
+    "tr": "Daniel istasyon yakınındaki küçük bir otele giriş yaptı. Odasına girdiğinde klimanın çalışmadığını fark etti. Resepsiyonu aradı ve sorunu nazikçe açıkladı. Resepsiyon görevlisi özür diledi ve bir teknisyen gönderdi. On dakika sonra teknisyen klimayı tamir etti. Daniel ona teşekkür etti ve akşam yemeği için aşağı indi. Personel sorunu hızlıca çözdüğü için memnundu.",
+    "words": [
+      [
+        "check into",
+        "otele giriş yapmak"
+      ],
+      [
+        "air conditioner",
+        "klima"
+      ],
+      [
+        "reception",
+        "resepsiyon"
+      ],
+      [
+        "apologise",
+        "özür dilemek"
+      ],
+      [
+        "technician",
+        "teknisyen"
+      ]
+    ],
+    "focus": "There is / There are · polite requests",
+    "questions": [
+      {
+        "q": "Where was the hotel?",
+        "a": [
+          "Near the station",
+          "Near the beach",
+          "In the city centre"
+        ],
+        "c": 0,
+        "why": "Otel istasyonun yakınındaydı."
+      },
+      {
+        "q": "What was wrong with the room?",
+        "a": [
+          "The window was broken.",
+          "The air conditioner did not work.",
+          "There was no bed."
+        ],
+        "c": 1,
+        "why": "Klimanın çalışmadığını fark etti."
+      },
+      {
+        "q": "Who fixed the problem?",
+        "a": [
+          "The receptionist",
+          "Daniel",
+          "A technician"
+        ],
+        "c": 2,
+        "why": "Teknisyen klimayı tamir etti."
+      }
+    ],
+    "prompt": "Otelde karşılaştığın bir sorunu nazikçe nasıl bildirirsin?"
+  },
+  {
+    "level": "A2",
+    "unit": "Restaurant · Ordering food",
+    "type": "Hikâye",
+    "title": "Dinner at an Italian Restaurant",
+    "text": "Anna and Mark chose a quiet Italian restaurant for dinner. Anna ordered tomato soup and grilled fish, while Mark asked for a mushroom pizza. They also ordered a green salad to share. The waiter brought fresh bread and water first. The food was delicious, but Mark could not finish his pizza. He asked for a box to take the rest home. They paid the bill and thanked the waiter.",
+    "tr": "Anna ve Mark akşam yemeği için sakin bir İtalyan restoranı seçti. Anna domates çorbası ve ızgara balık sipariş etti, Mark ise mantarlı pizza istedi. Paylaşmak için yeşil salata da söylediler. Garson önce taze ekmek ve su getirdi. Yemek lezzetliydi ama Mark pizzasını bitiremedi. Kalanını eve götürmek için bir kutu istedi. Hesabı ödediler ve garsona teşekkür ettiler.",
+    "words": [
+      [
+        "choose",
+        "seçmek"
+      ],
+      [
+        "grilled",
+        "ızgara"
+      ],
+      [
+        "mushroom",
+        "mantar"
+      ],
+      [
+        "to share",
+        "paylaşmak için"
+      ],
+      [
+        "bill",
+        "hesap"
+      ]
+    ],
+    "focus": "Countable nouns · ordering food",
+    "questions": [
+      {
+        "q": "What did Anna order?",
+        "a": [
+          "Mushroom pizza",
+          "Tomato soup and fish",
+          "Chicken and rice"
+        ],
+        "c": 1,
+        "why": "Anna çorba ve ızgara balık söyledi."
+      },
+      {
+        "q": "What did they order to share?",
+        "a": [
+          "A green salad",
+          "A chocolate cake",
+          "A bottle of wine"
+        ],
+        "c": 0,
+        "why": "Paylaşmak için yeşil salata aldılar."
+      },
+      {
+        "q": "Why did Mark ask for a box?",
+        "a": [
+          "The food was cold.",
+          "He wanted a new pizza.",
+          "He could not finish his pizza."
+        ],
+        "c": 2,
+        "why": "Pizzasının tamamını bitiremedi."
+      }
+    ],
+    "prompt": "Bir restoranda siparişini ve özel isteğini İngilizce anlat."
+  },
+  {
+    "level": "A2",
+    "unit": "Travel · Passport",
+    "type": "Hikâye",
+    "title": "The Missing Passport",
+    "text": "Before leaving for the airport, Nora checked her bag and could not find her passport. She looked in the bedroom, on the kitchen table and beside the front door. Her brother suggested checking the small pocket of her travel bag. The passport was there, under a pair of sunglasses. Nora felt relieved. She thanked her brother, put the passport in a safe pocket and left for the airport.",
+    "tr": "Nora havaalanına gitmeden önce çantasını kontrol etti ama pasaportunu bulamadı. Yatak odasına, mutfak masasına ve ön kapının yanına baktı. Erkek kardeşi seyahat çantasının küçük cebini kontrol etmesini önerdi. Pasaport oradaydı, bir güneş gözlüğünün altındaydı. Nora rahatladı. Kardeşine teşekkür etti, pasaportunu güvenli bir cebe koydu ve havaalanına gitti.",
+    "words": [
+      [
+        "look for",
+        "aramak"
+      ],
+      [
+        "suggest",
+        "önermek"
+      ],
+      [
+        "pocket",
+        "cep"
+      ],
+      [
+        "under",
+        "altında"
+      ],
+      [
+        "relieved",
+        "rahatlamış"
+      ]
+    ],
+    "focus": "Past Simple · asking for help",
+    "questions": [
+      {
+        "q": "When did Nora notice the problem?",
+        "a": [
+          "Before leaving for the airport",
+          "After boarding",
+          "At the hotel"
+        ],
+        "c": 0,
+        "why": "Pasaportunu havaalanına gitmeden önce aradı."
+      },
+      {
+        "q": "Where was the passport?",
+        "a": [
+          "On the kitchen table",
+          "In a small pocket",
+          "Beside the front door"
+        ],
+        "c": 1,
+        "why": "Seyahat çantasının küçük cebindeydi."
+      },
+      {
+        "q": "How did Nora feel?",
+        "a": [
+          "Angry",
+          "Tired",
+          "Relieved"
+        ],
+        "c": 2,
+        "why": "Pasaportu bulunca rahatladı."
+      }
+    ],
+    "prompt": "Önemli bir eşyayı kaybettiğini sandığın bir anı anlat."
+  },
+  {
+    "level": "A2",
+    "unit": "City tour · Walking",
+    "type": "Hikâye",
+    "title": "A Walk Through London",
+    "text": "On her first morning in London, Sofia decided to explore the city on foot. She walked along the river and took photographs of the bridges. Near a small market, she stopped for a cup of tea. A local woman recommended visiting the museum before lunch because it was quieter in the morning. Sofia followed her advice and enjoyed the exhibition. In the afternoon, she took the underground back to her hotel.",
+    "tr": "Sofia Londra'daki ilk sabahında şehri yürüyerek keşfetmeye karar verdi. Nehir boyunca yürüdü ve köprülerin fotoğraflarını çekti. Küçük bir pazarın yakınında bir fincan çay içmek için durdu. Yerel bir kadın, sabahları daha sakin olduğu için öğle yemeğinden önce müzeyi ziyaret etmesini önerdi. Sofia bu tavsiyeye uydu ve sergiden keyif aldı. Öğleden sonra metroyla oteline döndü.",
+    "words": [
+      [
+        "explore",
+        "keşfetmek"
+      ],
+      [
+        "on foot",
+        "yürüyerek"
+      ],
+      [
+        "market",
+        "pazar"
+      ],
+      [
+        "recommend",
+        "önermek"
+      ],
+      [
+        "exhibition",
+        "sergi"
+      ]
+    ],
+    "focus": "Past Simple · places in a city",
+    "questions": [
+      {
+        "q": "How did Sofia explore the city?",
+        "a": [
+          "By taxi",
+          "On foot",
+          "By bicycle"
+        ],
+        "c": 1,
+        "why": "Şehri yürüyerek keşfetti."
+      },
+      {
+        "q": "What did the local woman recommend?",
+        "a": [
+          "A museum visit",
+          "A boat trip",
+          "A shopping centre"
+        ],
+        "c": 0,
+        "why": "Müzeyi ziyaret etmesini önerdi."
+      },
+      {
+        "q": "How did Sofia return to the hotel?",
+        "a": [
+          "By bus",
+          "By taxi",
+          "By underground"
+        ],
+        "c": 2,
+        "why": "Metroyla döndü."
+      }
+    ],
+    "prompt": "Bir şehirde gezmek istediğin üç yeri İngilizce tarif et."
+  },
+  {
+    "level": "A2",
+    "unit": "Friendship · Invitation",
+    "type": "Hikâye",
+    "title": "An Unexpected Invitation",
+    "text": "James was reading at home when his neighbour called. She invited him to a small garden party that evening. James almost said no because he did not know many people in the neighbourhood. Then he decided to go and took a homemade cake with him. The guests welcomed him warmly. He met two people who enjoyed hiking, just like him. By the end of the evening, he had made new friends.",
+    "tr": "James evde kitap okurken komşusu aradı. Onu o akşam küçük bir bahçe partisine davet etti. James mahallede çok kişiyi tanımadığı için neredeyse hayır diyecekti. Sonra gitmeye karar verdi ve yanında ev yapımı bir kek götürdü. Misafirler onu sıcak karşıladı. Kendisi gibi yürüyüş yapmayı seven iki kişiyle tanıştı. Akşamın sonunda yeni arkadaşlar edinmişti.",
+    "words": [
+      [
+        "neighbour",
+        "komşu"
+      ],
+      [
+        "invite",
+        "davet etmek"
+      ],
+      [
+        "homemade",
+        "ev yapımı"
+      ],
+      [
+        "welcome",
+        "karşılamak"
+      ],
+      [
+        "by the end",
+        "sonunda"
+      ]
+    ],
+    "focus": "Past Simple · accepting invitations",
+    "questions": [
+      {
+        "q": "Who invited James?",
+        "a": [
+          "His cousin",
+          "His neighbour",
+          "His colleague"
+        ],
+        "c": 1,
+        "why": "James'i komşusu davet etti."
+      },
+      {
+        "q": "What did he take to the party?",
+        "a": [
+          "A homemade cake",
+          "A book",
+          "Flowers"
+        ],
+        "c": 0,
+        "why": "Yanında ev yapımı kek götürdü."
+      },
+      {
+        "q": "What did the new friends enjoy?",
+        "a": [
+          "Cooking",
+          "Swimming",
+          "Hiking"
+        ],
+        "c": 2,
+        "why": "Yeni tanıştığı kişiler yürüyüş yapmayı seviyordu."
+      }
+    ],
+    "prompt": "Bir daveti kabul ettiğin veya reddettiğin bir durumu anlat."
+  },
+  {
+    "level": "A2",
+    "unit": "Transport · Train",
+    "type": "Hikâye",
+    "title": "The Train to Oxford",
+    "text": "Peter bought a train ticket to Oxford online. At the station, he checked the departure board and saw that his train would leave from platform four. He arrived early and bought a sandwich. A station announcement warned passengers that the train was five minutes late. Peter used the extra time to call his sister. When the train arrived, he found his seat and put his bag on the rack.",
+    "tr": "Peter Oxford'a tren bileti internetten aldı. İstasyonda kalkış panosunu kontrol etti ve treninin dördüncü perondan kalkacağını gördü. Erken geldi ve sandviç aldı. İstasyon anonsu yolcuları trenin beş dakika gecikeceği konusunda uyardı. Peter fazladan zamanı kız kardeşini aramak için kullandı. Tren geldiğinde koltuğunu buldu ve çantasını rafa koydu.",
+    "words": [
+      [
+        "departure board",
+        "kalkış panosu"
+      ],
+      [
+        "platform",
+        "peron"
+      ],
+      [
+        "announcement",
+        "anons"
+      ],
+      [
+        "passenger",
+        "yolcu"
+      ],
+      [
+        "rack",
+        "bagaj rafı"
+      ]
+    ],
+    "focus": "Past Simple · transport announcements",
+    "questions": [
+      {
+        "q": "Where was Peter travelling?",
+        "a": [
+          "Oxford",
+          "Bristol",
+          "Manchester"
+        ],
+        "c": 0,
+        "why": "Biletinin varış noktası Oxford'du."
+      },
+      {
+        "q": "Which platform did he need?",
+        "a": [
+          "Two",
+          "Four",
+          "Six"
+        ],
+        "c": 1,
+        "why": "Dördüncü perondan kalkacaktı."
+      },
+      {
+        "q": "How late was the train?",
+        "a": [
+          "Ten minutes",
+          "Fifteen minutes",
+          "Five minutes"
+        ],
+        "c": 2,
+        "why": "Anons beş dakika gecikme olduğunu söyledi."
+      }
+    ],
+    "prompt": "Tren istasyonunda bilet ve peron hakkında soru sor."
+  },
+  {
+    "level": "A2+",
+    "unit": "Communication · Difficult conversations",
+    "type": "Hikâye",
+    "title": "A Difficult Conversation",
+    "text": "Emma noticed that her friend had been unusually quiet for several days. Instead of guessing the reason, she invited him for coffee and asked if everything was all right. He explained that he was worried about a new job and felt under pressure. Emma listened without interrupting. She did not try to solve every problem; she simply encouraged him to take things one step at a time. Her friend thanked her for listening.",
+    "tr": "Emma arkadaşının birkaç gündür alışılmadık derecede sessiz olduğunu fark etti. Sebebini tahmin etmek yerine onu kahve içmeye davet etti ve her şeyin yolunda olup olmadığını sordu. Arkadaşı yeni işi hakkında endişeli olduğunu ve baskı hissettiğini açıkladı. Emma sözünü kesmeden dinledi. Her sorunu çözmeye çalışmadı; ona işleri adım adım ele almasını söyledi. Arkadaşı dinlediği için teşekkür etti.",
+    "words": [
+      [
+        "unusually",
+        "alışılmadık biçimde"
+      ],
+      [
+        "guess",
+        "tahmin etmek"
+      ],
+      [
+        "under pressure",
+        "baskı altında"
+      ],
+      [
+        "interrupt",
+        "sözünü kesmek"
+      ],
+      [
+        "encourage",
+        "cesaretlendirmek"
+      ]
+    ],
+    "focus": "Past Simple · expressing feelings",
+    "questions": [
+      {
+        "q": "What did Emma notice?",
+        "a": [
+          "Her friend was unusually quiet.",
+          "Her friend was moving away.",
+          "Her friend was ill."
+        ],
+        "c": 0,
+        "why": "Arkadaşının birkaç gündür sessiz olduğunu fark etti."
+      },
+      {
+        "q": "Why was he worried?",
+        "a": [
+          "About a holiday",
+          "About a new job",
+          "About his car"
+        ],
+        "c": 1,
+        "why": "Yeni işi hakkında endişeliydi."
+      },
+      {
+        "q": "How did Emma help?",
+        "a": [
+          "She gave him money.",
+          "She called his manager.",
+          "She listened and encouraged him."
+        ],
+        "c": 2,
+        "why": "Sözünü kesmeden dinledi ve destek oldu."
+      }
+    ],
+    "prompt": "Bir arkadaşına destek verdiğin bir konuşmayı anlat."
+  },
+  {
+    "level": "A2+",
+    "unit": "Travel · Weekend",
+    "type": "Hikâye",
+    "title": "A Weekend by the Sea",
+    "text": "Michael and his family rented a small apartment by the sea for the weekend. On Saturday morning, the sun was shining and children were playing on the beach. Michael went swimming while his wife read a book under an umbrella. In the afternoon, dark clouds appeared, so they visited a local aquarium instead. They watched the feeding of the sea turtles and learned about ocean pollution. The rainy afternoon became the best part of their trip.",
+    "tr": "Michael ve ailesi hafta sonu için deniz kenarında küçük bir daire kiraladı. Cumartesi sabahı güneş parlıyordu ve çocuklar sahilde oynuyordu. Michael yüzerken eşi şemsiyenin altında kitap okudu. Öğleden sonra kara bulutlar belirdi, bu yüzden onun yerine yerel bir akvaryumu ziyaret ettiler. Deniz kaplumbağalarının beslenmesini izlediler ve okyanus kirliliği hakkında bilgi edindiler. Yağmurlu öğleden sonra gezilerinin en güzel kısmı oldu.",
+    "words": [
+      [
+        "rent",
+        "kiralamak"
+      ],
+      [
+        "shine",
+        "parlamak"
+      ],
+      [
+        "umbrella",
+        "şemsiye"
+      ],
+      [
+        "aquarium",
+        "akvaryum"
+      ],
+      [
+        "pollution",
+        "kirlilik"
+      ]
+    ],
+    "focus": "Past Continuous · holiday activities",
+    "questions": [
+      {
+        "q": "Where did the family stay?",
+        "a": [
+          "In a city hotel",
+          "In a small apartment by the sea",
+          "At a campsite"
+        ],
+        "c": 1,
+        "why": "Deniz kenarında bir daire kiraladılar."
+      },
+      {
+        "q": "Why did they visit the aquarium?",
+        "a": [
+          "It started raining.",
+          "The beach was closed.",
+          "They missed the bus."
+        ],
+        "c": 0,
+        "why": "Kara bulutlar çıktı ve yağmur beklediler."
+      },
+      {
+        "q": "What did they learn about?",
+        "a": [
+          "Mountain climbing",
+          "Local history",
+          "Ocean pollution"
+        ],
+        "c": 2,
+        "why": "Okyanus kirliliği hakkında bilgi edindiler."
+      }
+    ],
+    "prompt": "Yağmurlu bir tatilde yaptığın alternatif planı anlat."
+  },
+  {
+    "level": "A2+",
+    "unit": "Travel · Luggage",
+    "type": "Hikâye",
+    "title": "The Wrong Suitcase",
+    "text": "When David reached the hotel, he opened his suitcase and found clothes that did not belong to him. He had taken someone else's black suitcase from the airport carousel. He immediately called the airline's lost-luggage office. A staff member asked him to describe the case and check its label. Fortunately, the other passenger had reported the same mistake. The suitcases were exchanged the next morning, and both travellers continued their holidays.",
+    "tr": "David otele ulaştığında valizini açtı ve kendisine ait olmayan kıyafetler buldu. Havaalanındaki bagaj bandından başka birinin siyah valizini almıştı. Hemen havayolunun kayıp bagaj ofisini aradı. Bir çalışan ondan valizi tarif etmesini ve etiketini kontrol etmesini istedi. Neyse ki diğer yolcu da aynı hatayı bildirmişti. Ertesi sabah valizler değiştirildi ve iki yolcu da tatillerine devam etti.",
+    "words": [
+      [
+        "belong to",
+        "ait olmak"
+      ],
+      [
+        "carousel",
+        "bagaj bandı"
+      ],
+      [
+        "immediately",
+        "hemen"
+      ],
+      [
+        "label",
+        "etiket"
+      ],
+      [
+        "exchange",
+        "değiş tokuş etmek"
+      ]
+    ],
+    "focus": "Past Simple · possessives",
+    "questions": [
+      {
+        "q": "Where did David take the wrong suitcase?",
+        "a": [
+          "At the hotel",
+          "At the airport carousel",
+          "On the train"
+        ],
+        "c": 1,
+        "why": "Yanlış valizi havaalanındaki bagaj bandından aldı."
+      },
+      {
+        "q": "Who did he call?",
+        "a": [
+          "The airline's lost-luggage office",
+          "The hotel restaurant",
+          "A taxi company"
+        ],
+        "c": 0,
+        "why": "Havayolunun kayıp bagaj ofisini aradı."
+      },
+      {
+        "q": "When were the suitcases exchanged?",
+        "a": [
+          "That evening",
+          "A week later",
+          "The next morning"
+        ],
+        "c": 2,
+        "why": "Valizler ertesi sabah değiştirildi."
+      }
+    ],
+    "prompt": "Bagajın kaybolursa havaalanında nasıl yardım istersin?"
+  },
+  {
+    "level": "A2+",
+    "unit": "Friendship · Reunion",
+    "type": "Hikâye",
+    "title": "Meeting an Old Friend",
+    "text": "While waiting for a bus, Helen heard someone say her name. She turned around and recognised Tom, a friend from university whom she had not seen for twelve years. They laughed and talked about their old teachers, shared flat and first jobs. Tom had recently moved back to the city, so they exchanged phone numbers and arranged to meet for lunch. Helen went home smiling, surprised by how quickly old friendships could feel familiar again.",
+    "tr": "Helen otobüs beklerken birinin adını söylediğini duydu. Döndü ve üniversiteden on iki yıldır görmediği arkadaşı Tom'u tanıdı. Gülüp eski öğretmenleri, paylaştıkları evi ve ilk işlerini konuştular. Tom yakın zamanda şehre geri taşınmıştı, bu yüzden telefon numaralarını değiştirdiler ve öğle yemeğinde buluşmak için anlaştılar. Helen eski dostlukların ne kadar çabuk yeniden tanıdık hissettirebildiğine şaşırarak gülümseyerek eve gitti.",
+    "words": [
+      [
+        "recognise",
+        "tanımak"
+      ],
+      [
+        "university",
+        "üniversite"
+      ],
+      [
+        "shared flat",
+        "paylaşımlı ev"
+      ],
+      [
+        "arrange",
+        "ayarlamak"
+      ],
+      [
+        "familiar",
+        "tanıdık"
+      ]
+    ],
+    "focus": "Present Perfect · memories",
+    "questions": [
+      {
+        "q": "How long had Helen not seen Tom?",
+        "a": [
+          "Five years",
+          "Twelve years",
+          "Twenty years"
+        ],
+        "c": 1,
+        "why": "Tom'u on iki yıldır görmemişti."
+      },
+      {
+        "q": "Where did they know each other from?",
+        "a": [
+          "University",
+          "Work",
+          "School"
+        ],
+        "c": 0,
+        "why": "Üniversiteden arkadaştılar."
+      },
+      {
+        "q": "What did they arrange?",
+        "a": [
+          "A phone call that night",
+          "A trip abroad",
+          "Lunch together"
+        ],
+        "c": 2,
+        "why": "Öğle yemeğinde buluşmaya karar verdiler."
+      }
+    ],
+    "prompt": "Uzun zamandır görmediğin biriyle karşılaşsan neler konuşursun?"
+  },
+  {
+    "level": "A2+",
+    "unit": "Daily life · Technology",
+    "type": "Hikâye",
+    "title": "A Day Without a Phone",
+    "text": "On Sunday, Rachel's phone stopped working, and she decided not to borrow another one. At first, she felt uncomfortable because she usually checked messages every few minutes. Then she went for a long walk, bought vegetables at the market and cooked lunch with her son. In the afternoon, they played a board game and talked about school. Rachel realised that she had enjoyed a peaceful day and did not miss her phone as much as she expected.",
+    "tr": "Pazar günü Rachel'ın telefonu çalışmayı durdurdu ve başka bir telefon ödünç almamaya karar verdi. Başta rahatsız hissetti çünkü normalde birkaç dakikada bir mesajlarını kontrol ediyordu. Sonra uzun bir yürüyüşe çıktı, pazardan sebze aldı ve oğluyla öğle yemeği pişirdi. Öğleden sonra masa oyunu oynadılar ve okul hakkında konuştular. Rachel huzurlu bir gün geçirdiğini ve telefonunu beklediği kadar özlemediğini fark etti.",
+    "words": [
+      [
+        "stop working",
+        "çalışmayı durdurmak"
+      ],
+      [
+        "uncomfortable",
+        "rahatsız"
+      ],
+      [
+        "market",
+        "pazar"
+      ],
+      [
+        "board game",
+        "masa oyunu"
+      ],
+      [
+        "peaceful",
+        "huzurlu"
+      ]
+    ],
+    "focus": "Past Simple · daily routines",
+    "questions": [
+      {
+        "q": "Why did Rachel feel uncomfortable at first?",
+        "a": [
+          "She had no money.",
+          "She could not check messages.",
+          "She was late."
+        ],
+        "c": 1,
+        "why": "Telefonundan mesajlarını kontrol edemiyordu."
+      },
+      {
+        "q": "What did she do with her son?",
+        "a": [
+          "They cooked and played a game.",
+          "They watched a film.",
+          "They went shopping for clothes."
+        ],
+        "c": 0,
+        "why": "Birlikte yemek pişirip masa oyunu oynadılar."
+      },
+      {
+        "q": "How did she feel at the end?",
+        "a": [
+          "Bored",
+          "Angry",
+          "Peaceful"
+        ],
+        "c": 2,
+        "why": "Günün sonunda huzurluydu."
+      }
+    ],
+    "prompt": "Telefon kullanmadan geçirdiğin bir günü anlat."
+  },
+  {
+    "level": "A2+",
+    "unit": "Kindness · Community",
+    "type": "Hikâye",
+    "title": "The Helpful Stranger",
+    "text": "An elderly man was standing outside the railway station with a large map. He looked confused, so Maya asked if he needed help. He wanted to find the bus to the hospital but could not read the small signs. Maya checked the route on a station map and walked with him to the correct stop. Before the bus arrived, he thanked her and said that her kindness had made his morning much easier.",
+    "tr": "Yaşlı bir adam büyük bir haritayla tren istasyonunun dışında duruyordu. Kafası karışmış görünüyordu, bu yüzden Maya yardıma ihtiyacı olup olmadığını sordu. Hastaneye giden otobüsü bulmak istiyordu ama küçük tabelaları okuyamıyordu. Maya istasyon haritasından güzergâhı kontrol etti ve onunla doğru durağa kadar yürüdü. Otobüs gelmeden önce adam ona teşekkür etti ve nezaketinin sabahını çok kolaylaştırdığını söyledi.",
+    "words": [
+      [
+        "elderly",
+        "yaşlı"
+      ],
+      [
+        "confused",
+        "kafası karışmış"
+      ],
+      [
+        "route",
+        "güzergâh"
+      ],
+      [
+        "correct",
+        "doğru"
+      ],
+      [
+        "kindness",
+        "nezaket"
+      ]
+    ],
+    "focus": "Past Simple · offering help",
+    "questions": [
+      {
+        "q": "Where was the man standing?",
+        "a": [
+          "Outside the railway station",
+          "Inside a hospital",
+          "At a supermarket"
+        ],
+        "c": 0,
+        "why": "İstasyonun dışındaydı."
+      },
+      {
+        "q": "Where did he want to go?",
+        "a": [
+          "The airport",
+          "The hospital",
+          "The museum"
+        ],
+        "c": 1,
+        "why": "Hastaneye giden otobüsü arıyordu."
+      },
+      {
+        "q": "How did Maya help him?",
+        "a": [
+          "She called a taxi.",
+          "She gave him money.",
+          "She walked with him to the correct stop."
+        ],
+        "c": 2,
+        "why": "Onu doğru otobüs durağına götürdü."
+      }
+    ],
+    "prompt": "Yabancı birine yol tarif ederken kullanacağın ifadeleri anlat."
+  },
+  {
+    "level": "A2+",
+    "unit": "Culture · Museum",
+    "type": "Hikâye",
+    "title": "A Visit to the Museum",
+    "text": "On a school trip, Ben visited a museum about the history of the city. A guide showed the group old photographs, maps and everyday objects from a hundred years ago. Ben was especially interested in a small shop sign because his great-grandfather had owned a shop nearby. After the tour, he read more information in the museum library and took notes. He went home with a better understanding of his family's past.",
+    "tr": "Bir okul gezisinde Ben şehrin tarihini anlatan bir müzeyi ziyaret etti. Bir rehber gruba yüz yıl öncesinden eski fotoğraflar, haritalar ve günlük eşyalar gösterdi. Ben özellikle küçük bir dükkân tabelasıyla ilgilendi çünkü büyük büyükbabası yakınlarda bir dükkân işletmişti. Geziden sonra müze kütüphanesinde daha fazla bilgi okudu ve notlar aldı. Ailesinin geçmişini daha iyi anlayarak eve döndü.",
+    "words": [
+      [
+        "school trip",
+        "okul gezisi"
+      ],
+      [
+        "guide",
+        "rehber"
+      ],
+      [
+        "everyday objects",
+        "günlük eşyalar"
+      ],
+      [
+        "nearby",
+        "yakınlarda"
+      ],
+      [
+        "understanding",
+        "anlayış"
+      ]
+    ],
+    "focus": "Past Simple · learning about history",
+    "questions": [
+      {
+        "q": "What was the museum about?",
+        "a": [
+          "Art",
+          "City history",
+          "Science"
+        ],
+        "c": 1,
+        "why": "Müze şehrin tarihini anlatıyordu."
+      },
+      {
+        "q": "Why was Ben interested in the shop sign?",
+        "a": [
+          "His great-grandfather owned a nearby shop.",
+          "He wanted to buy it.",
+          "It was very new."
+        ],
+        "c": 0,
+        "why": "Büyük büyükbabası yakınlarda dükkân sahibiydi."
+      },
+      {
+        "q": "Where did Ben read more information?",
+        "a": [
+          "At home",
+          "At school",
+          "In the museum library"
+        ],
+        "c": 2,
+        "why": "Müze kütüphanesinde okudu."
+      }
+    ],
+    "prompt": "Ailenden öğrendiğin tarihî bir bilgiyi İngilizce anlat."
+  },
+  {
+    "level": "A2+",
+    "unit": "City tour · Getting lost",
+    "type": "Hikâye",
+    "title": "Lost in the City",
+    "text": "After lunch, Olivia left the main square to visit a famous bookshop. She took a narrow street and soon realised that she did not recognise the buildings. Her phone battery was almost empty, so she asked a shopkeeper for directions. He drew a simple map and pointed to a church at the end of the road. Olivia followed the directions and found the bookshop. She decided to keep a paper map in her bag in the future.",
+    "tr": "Öğle yemeğinden sonra Olivia ünlü bir kitapçıyı ziyaret etmek için ana meydandan ayrıldı. Dar bir sokağa girdi ve kısa süre sonra binaları tanımadığını fark etti. Telefonunun şarjı neredeyse bitmişti, bu yüzden bir dükkân sahibinden yol tarifi istedi. Adam basit bir harita çizdi ve yolun sonundaki kiliseyi işaret etti. Olivia tarifi takip ederek kitapçıyı buldu. Gelecekte çantasında kâğıt harita taşımaya karar verdi.",
+    "words": [
+      [
+        "main square",
+        "ana meydan"
+      ],
+      [
+        "narrow",
+        "dar"
+      ],
+      [
+        "battery",
+        "pil / şarj"
+      ],
+      [
+        "shopkeeper",
+        "dükkân sahibi"
+      ],
+      [
+        "in the future",
+        "gelecekte"
+      ]
+    ],
+    "focus": "Past Continuous · asking directions",
+    "questions": [
+      {
+        "q": "Where was Olivia going?",
+        "a": [
+          "A bookshop",
+          "A museum",
+          "A station"
+        ],
+        "c": 0,
+        "why": "Ünlü bir kitapçıyı arıyordu."
+      },
+      {
+        "q": "Why did she ask for directions?",
+        "a": [
+          "She was hungry.",
+          "She did not recognise the area and her phone was low.",
+          "The shop was closed."
+        ],
+        "c": 1,
+        "why": "Yolu tanımıyordu ve telefonunun şarjı azdı."
+      },
+      {
+        "q": "What did she decide to carry?",
+        "a": [
+          "A compass",
+          "A second phone",
+          "A paper map"
+        ],
+        "c": 2,
+        "why": "Çantasında kâğıt harita taşımaya karar verdi."
+      }
+    ],
+    "prompt": "Şehirde kaybolduğunda yardım istemek için üç soru hazırla."
+  },
+  {
+    "level": "A2+",
+    "unit": "Neighbours · New beginnings",
+    "type": "Hikâye",
+    "title": "A New Neighbour",
+    "text": "When a new family moved into the flat upstairs, Peter decided to welcome them. He knocked on their door with a small box of biscuits. The parents introduced themselves and explained that they had moved from another town because of a new job. Their daughter was the same age as Peter's child. A few days later, the children played together in the garden. Soon, the families began sharing useful local information and helping each other.",
+    "tr": "Üst kattaki daireye yeni bir aile taşınınca Peter onları karşılamaya karar verdi. Küçük bir kutu bisküviyle kapılarını çaldı. Anne baba kendilerini tanıttı ve yeni bir iş nedeniyle başka bir şehirden taşındıklarını açıkladı. Kızları Peter'ın çocuğuyla aynı yaştaydı. Birkaç gün sonra çocuklar bahçede birlikte oynadı. Kısa süre içinde aileler yerel bilgiler paylaşmaya ve birbirlerine yardım etmeye başladı.",
+    "words": [
+      [
+        "move into",
+        "taşınmak"
+      ],
+      [
+        "upstairs",
+        "üst katta"
+      ],
+      [
+        "welcome",
+        "hoş karşılamak"
+      ],
+      [
+        "introduce",
+        "tanıtmak"
+      ],
+      [
+        "each other",
+        "birbirleri"
+      ]
+    ],
+    "focus": "Present Simple · getting to know people",
+    "questions": [
+      {
+        "q": "Where did the new family move?",
+        "a": [
+          "Into the flat upstairs",
+          "Next door",
+          "Into Peter's house"
+        ],
+        "c": 0,
+        "why": "Üst kattaki daireye taşındılar."
+      },
+      {
+        "q": "Why had they moved?",
+        "a": [
+          "To study",
+          "Because of a new job",
+          "To be near the sea"
+        ],
+        "c": 1,
+        "why": "Yeni bir iş nedeniyle taşındılar."
+      },
+      {
+        "q": "What did the children do together?",
+        "a": [
+          "Cooked dinner",
+          "Went shopping",
+          "Played in the garden"
+        ],
+        "c": 2,
+        "why": "Bahçede birlikte oynadılar."
+      }
+    ],
+    "prompt": "Yeni bir komşuyla tanışırken kendini tanıt."
+  },
+  {
+    "level": "B1-",
+    "unit": "Restaurant · Review",
+    "type": "Hikâye",
+    "title": "The Restaurant Review",
+    "text": "After trying a new restaurant, Clara offered to write a review for the neighbourhood website. She described the warm welcome, the fresh ingredients and the reasonable prices. However, she also mentioned that the music had been too loud and that the main course had arrived later than expected. She wanted her review to be fair, so she included both positive and negative points. Several readers thanked her because the details helped them decide whether to visit.",
+    "tr": "Yeni bir restoranı denedikten sonra Clara mahalle internet sitesi için yorum yazmayı teklif etti. Sıcak karşılamayı, taze malzemeleri ve makul fiyatları anlattı. Ancak müziğin fazla yüksek olduğunu ve ana yemeğin beklenenden geç geldiğini de belirtti. Yorumunun adil olmasını istediği için hem olumlu hem olumsuz noktaları ekledi. Ayrıntılar ziyaret edip etmemeye karar vermelerine yardımcı olduğu için birkaç okuyucu ona teşekkür etti.",
+    "words": [
+      [
+        "review",
+        "yorum / değerlendirme"
+      ],
+      [
+        "ingredient",
+        "malzeme"
+      ],
+      [
+        "reasonable",
+        "makul"
+      ],
+      [
+        "main course",
+        "ana yemek"
+      ],
+      [
+        "fair",
+        "adil"
+      ]
+    ],
+    "focus": "Present Perfect · opinions and experiences",
+    "questions": [
+      {
+        "q": "Where would Clara publish her review?",
+        "a": [
+          "A travel magazine",
+          "The neighbourhood website",
+          "A school newspaper"
+        ],
+        "c": 1,
+        "why": "Mahalle internet sitesi için yazdı."
+      },
+      {
+        "q": "What was one negative point?",
+        "a": [
+          "The music was too loud.",
+          "The prices were too low.",
+          "The staff were rude."
+        ],
+        "c": 0,
+        "why": "Müziğin fazla yüksek olduğunu belirtti."
+      },
+      {
+        "q": "Why did readers thank her?",
+        "a": [
+          "She gave them free food.",
+          "She owned the restaurant.",
+          "Her details helped them decide."
+        ],
+        "c": 2,
+        "why": "Ayrıntılar karar vermelerine yardımcı oldu."
+      }
+    ],
+    "prompt": "Bir restoran hakkında dengeli bir değerlendirme yaz."
+  },
+  {
+    "level": "B1-",
+    "unit": "Kindness · Community",
+    "type": "Hikâye",
+    "title": "A Small Act of Kindness",
+    "text": "Every morning, Mr Lewis waited at the same bus stop with a heavy shopping bag. One cold day, a teenager noticed that he was struggling to carry it. She offered to help and walked with him to his building. During the short walk, they discovered that they lived on the same street. The next week, Mr Lewis brought her a small thank-you card. The teenager realised that a few minutes of help could create a meaningful connection.",
+    "tr": "Bay Lewis her sabah ağır bir alışveriş çantasıyla aynı otobüs durağında beklerdi. Soğuk bir gün, bir genç onun çantayı taşımakta zorlandığını fark etti. Yardım etmeyi teklif etti ve onunla binasına kadar yürüdü. Kısa yürüyüş sırasında aynı sokakta yaşadıklarını öğrendiler. Ertesi hafta Bay Lewis ona küçük bir teşekkür kartı getirdi. Genç kız birkaç dakikalık yardımın anlamlı bir bağ kurabileceğini fark etti.",
+    "words": [
+      [
+        "struggle",
+        "zorlanmak"
+      ],
+      [
+        "offer",
+        "teklif etmek"
+      ],
+      [
+        "building",
+        "bina"
+      ],
+      [
+        "thank-you card",
+        "teşekkür kartı"
+      ],
+      [
+        "connection",
+        "bağ"
+      ]
+    ],
+    "focus": "Past Simple · cause and effect",
+    "questions": [
+      {
+        "q": "What was Mr Lewis carrying?",
+        "a": [
+          "A heavy shopping bag",
+          "A suitcase",
+          "A box of books"
+        ],
+        "c": 0,
+        "why": "Ağır bir alışveriş çantası taşıyordu."
+      },
+      {
+        "q": "Where did the teenager walk with him?",
+        "a": [
+          "To the bus station",
+          "To his building",
+          "To a shop"
+        ],
+        "c": 1,
+        "why": "Onunla binasına kadar yürüdü."
+      },
+      {
+        "q": "What did he bring the next week?",
+        "a": [
+          "Flowers",
+          "A book",
+          "A thank-you card"
+        ],
+        "c": 2,
+        "why": "Bir teşekkür kartı getirdi."
+      }
+    ],
+    "prompt": "Küçük bir iyiliğin nasıl büyük etki yaratabileceğini anlat."
+  },
+  {
+    "level": "B1-",
+    "unit": "Travel · Scotland",
+    "type": "Hikâye",
+    "title": "A Journey to Scotland",
+    "text": "During her holiday, Isabel travelled north by train to explore Scotland. She watched green hills, quiet villages and distant mountains pass by the window. In Edinburgh, she joined a walking tour and learned about the city's history. The following day, she took a bus to a small coastal town, where she tried a local seafood dish. The weather changed several times, but she enjoyed every moment and promised herself to return.",
+    "tr": "Isabel tatili sırasında İskoçya'yı keşfetmek için trenle kuzeye gitti. Pencereden yeşil tepeleri, sakin köyleri ve uzaktaki dağları izledi. Edinburgh'da bir yürüyüş turuna katıldı ve şehrin tarihini öğrendi. Ertesi gün küçük bir sahil kasabasına otobüsle gitti ve yerel bir deniz ürünü yemeği denedi. Hava birkaç kez değişti ama her anın tadını çıkardı ve yeniden dönmeye söz verdi.",
+    "words": [
+      [
+        "explore",
+        "keşfetmek"
+      ],
+      [
+        "distant",
+        "uzak"
+      ],
+      [
+        "walking tour",
+        "yürüyüş turu"
+      ],
+      [
+        "coastal",
+        "sahil"
+      ],
+      [
+        "promise",
+        "söz vermek"
+      ]
+    ],
+    "focus": "Past Simple · travel experiences",
+    "questions": [
+      {
+        "q": "How did Isabel travel north?",
+        "a": [
+          "By car",
+          "By train",
+          "By plane"
+        ],
+        "c": 1,
+        "why": "Kuzeye trenle gitti."
+      },
+      {
+        "q": "What did she join in Edinburgh?",
+        "a": [
+          "A walking tour",
+          "A cooking class",
+          "A boat trip"
+        ],
+        "c": 0,
+        "why": "Bir yürüyüş turuna katıldı."
+      },
+      {
+        "q": "What did she try in the coastal town?",
+        "a": [
+          "A local dessert",
+          "A cheese dish",
+          "A seafood dish"
+        ],
+        "c": 2,
+        "why": "Yerel bir deniz ürünü yemeği denedi."
+      }
+    ],
+    "prompt": "Bir ülkede yapmak istediğin yolculuğu planla ve anlat."
+  },
+  {
+    "level": "B1-",
+    "unit": "Airport · Delays",
+    "type": "Hikâye",
+    "title": "The Delayed Flight",
+    "text": "When the passengers reached the gate, the airline announced that the flight had been delayed because of bad weather. Some travellers became impatient, but Maya checked the information screen and listened to the announcements. She had already sent a message to the person waiting for her at the destination. The airline offered meal vouchers, so she bought a sandwich and found a quiet seat. Although the delay was inconvenient, she stayed calm and used the time to read.",
+    "tr": "Yolcular kapıya ulaştığında havayolu kötü hava nedeniyle uçuşun ertelendiğini duyurdu. Bazı yolcular sabırsızlandı ama Maya bilgi ekranını kontrol etti ve anonsları dinledi. Varış noktasında kendisini bekleyen kişiye önceden mesaj göndermişti. Havayolu yemek kuponları verdi, bu yüzden sandviç aldı ve sakin bir yer buldu. Gecikme rahatsız edici olsa da sakin kaldı ve zamanı kitap okumak için kullandı.",
+    "words": [
+      [
+        "delay",
+        "gecikme"
+      ],
+      [
+        "impatient",
+        "sabırsız"
+      ],
+      [
+        "destination",
+        "varış noktası"
+      ],
+      [
+        "voucher",
+        "kupon"
+      ],
+      [
+        "inconvenient",
+        "rahatsız edici"
+      ]
+    ],
+    "focus": "Past Perfect · travel problems",
+    "questions": [
+      {
+        "q": "Why was the flight delayed?",
+        "a": [
+          "Bad weather",
+          "A technical problem",
+          "A missing passenger"
+        ],
+        "c": 0,
+        "why": "Uçuş kötü hava nedeniyle ertelendi."
+      },
+      {
+        "q": "Who had Maya already contacted?",
+        "a": [
+          "The hotel manager",
+          "The person waiting for her",
+          "The airline pilot"
+        ],
+        "c": 1,
+        "why": "Varış noktasında kendisini bekleyen kişiye mesaj gönderdi."
+      },
+      {
+        "q": "What did the airline offer?",
+        "a": [
+          "A free hotel room",
+          "A taxi",
+          "Meal vouchers"
+        ],
+        "c": 2,
+        "why": "Yemek kuponları verdi."
+      }
+    ],
+    "prompt": "Uçuşun gecikirse havayolu görevlisine hangi soruları sorarsın?"
+  },
+  {
+    "level": "B1-",
+    "unit": "Family · Celebration",
+    "type": "Hikâye",
+    "title": "A Memorable Birthday",
+    "text": "Oliver thought his birthday would be an ordinary Tuesday. He planned to have dinner with his parents and go to bed early. However, his sister secretly invited several old friends to the family home. When Oliver opened the door, everyone shouted his name. They had prepared his favourite meal and a photo album with pictures from his childhood. He spent the evening laughing and remembering happy moments. It became a birthday he would never forget.",
+    "tr": "Oliver doğum gününün sıradan bir salı olacağını düşünüyordu. Ailesiyle akşam yemeği yemeyi ve erken yatmayı planlamıştı. Ancak kız kardeşi gizlice birkaç eski arkadaşını aile evine davet etti. Oliver kapıyı açtığında herkes adını bağırdı. En sevdiği yemeği ve çocukluk fotoğraflarından oluşan bir albüm hazırlamışlardı. Akşamı gülerek ve güzel anıları hatırlayarak geçirdi. Bu, asla unutmayacağı bir doğum günü oldu.",
+    "words": [
+      [
+        "ordinary",
+        "sıradan"
+      ],
+      [
+        "secretly",
+        "gizlice"
+      ],
+      [
+        "prepare",
+        "hazırlamak"
+      ],
+      [
+        "childhood",
+        "çocukluk"
+      ],
+      [
+        "remember",
+        "hatırlamak"
+      ]
+    ],
+    "focus": "Past Simple · describing events",
+    "questions": [
+      {
+        "q": "What day did Oliver expect to have?",
+        "a": [
+          "An ordinary Tuesday",
+          "A holiday",
+          "A family trip"
+        ],
+        "c": 0,
+        "why": "Sıradan bir salı bekliyordu."
+      },
+      {
+        "q": "Who organised the surprise?",
+        "a": [
+          "His parents",
+          "His sister",
+          "His friends"
+        ],
+        "c": 1,
+        "why": "Sürprizi kız kardeşi düzenledi."
+      },
+      {
+        "q": "What was in the photo album?",
+        "a": [
+          "Holiday tickets",
+          "New photographs",
+          "Pictures from his childhood"
+        ],
+        "c": 2,
+        "why": "Çocukluk fotoğrafları vardı."
+      }
+    ],
+    "prompt": "Unutamadığın bir kutlamayı geçmiş zamanla anlat."
+  },
+  {
+    "level": "B1-",
+    "unit": "Learning · Personal growth",
+    "type": "Hikâye",
+    "title": "Learning Something New",
+    "text": "For years, Maria had wanted to learn how to cook traditional dishes from her family. She finally joined a weekend cooking class at a local community centre. At first, she found the instructions difficult to follow, especially when the teacher used unfamiliar words. She began writing each step in a notebook and practising at home. After a few weeks, she could prepare two dishes without help. She felt proud because steady practice had made a real difference.",
+    "tr": "Maria yıllardır ailesinin geleneksel yemeklerini yapmayı öğrenmek istiyordu. Sonunda yerel bir toplum merkezinde hafta sonu yemek kursuna katıldı. Başta talimatları takip etmekte zorlandı; özellikle öğretmen bilmediği kelimeleri kullandığında. Her adımı deftere yazmaya ve evde pratik yapmaya başladı. Birkaç hafta sonra yardım almadan iki yemek hazırlayabiliyordu. Düzenli çalışmanın gerçek bir fark yarattığını gördüğü için gurur duydu.",
+    "words": [
+      [
+        "traditional",
+        "geleneksel"
+      ],
+      [
+        "instruction",
+        "talimat"
+      ],
+      [
+        "unfamiliar",
+        "bilinmeyen"
+      ],
+      [
+        "practise",
+        "pratik yapmak"
+      ],
+      [
+        "steady",
+        "düzenli / istikrarlı"
+      ]
+    ],
+    "focus": "Present Perfect · goals and progress",
+    "questions": [
+      {
+        "q": "Where did Maria take the class?",
+        "a": [
+          "At a university",
+          "At a community centre",
+          "At a restaurant"
+        ],
+        "c": 1,
+        "why": "Yerel toplum merkezinde kursa katıldı."
+      },
+      {
+        "q": "What helped her follow the instructions?",
+        "a": [
+          "Writing steps in a notebook",
+          "Watching television",
+          "Buying new equipment"
+        ],
+        "c": 0,
+        "why": "Adımları deftere yazdı."
+      },
+      {
+        "q": "How many dishes could she prepare alone?",
+        "a": [
+          "One",
+          "Three",
+          "Two"
+        ],
+        "c": 2,
+        "why": "Yardım almadan iki yemek yapabiliyordu."
+      }
+    ],
+    "prompt": "Yeni öğrendiğin bir beceriyi ve nasıl geliştirdiğini anlat."
+  },
+  {
+    "level": "B1-",
+    "unit": "Hotel · Reception",
+    "type": "Hikâye",
+    "title": "The Hotel Receptionist",
+    "text": "Late one evening, a tired traveller arrived at a hotel and discovered that his reservation was missing from the computer. The receptionist listened carefully, checked the booking reference and searched the system again. She found that the reservation had been entered under a slightly different spelling of his surname. She apologised and prepared the room key. The traveller thanked her for remaining patient and professional, even though the hotel was busy.",
+    "tr": "Geç bir akşam yorgun bir yolcu otele geldi ve rezervasyonunun bilgisayarda görünmediğini fark etti. Resepsiyon görevlisi dikkatle dinledi, rezervasyon numarasını kontrol etti ve sistemi yeniden aradı. Rezervasyonun soyadının biraz farklı yazılışıyla girildiğini buldu. Özür diledi ve oda anahtarını hazırladı. Otel yoğun olmasına rağmen sabırlı ve profesyonel davrandığı için yolcu ona teşekkür etti.",
+    "words": [
+      [
+        "reservation",
+        "rezervasyon"
+      ],
+      [
+        "booking reference",
+        "rezervasyon numarası"
+      ],
+      [
+        "search",
+        "aramak"
+      ],
+      [
+        "spelling",
+        "yazım"
+      ],
+      [
+        "professional",
+        "profesyonel"
+      ]
+    ],
+    "focus": "Polite requests · problem solving",
+    "questions": [
+      {
+        "q": "What problem did the traveller have?",
+        "a": [
+          "His reservation was missing from the computer.",
+          "His room was dirty.",
+          "He had lost his passport."
+        ],
+        "c": 0,
+        "why": "Rezervasyonu bilgisayarda görünmüyordu."
+      },
+      {
+        "q": "Why was the reservation difficult to find?",
+        "a": [
+          "It was cancelled.",
+          "His surname was spelt differently.",
+          "It was for another date."
+        ],
+        "c": 1,
+        "why": "Soyadı farklı yazılmıştı."
+      },
+      {
+        "q": "How did the receptionist behave?",
+        "a": [
+          "Impatiently",
+          "Rudely",
+          "Patiently and professionally"
+        ],
+        "c": 2,
+        "why": "Sabırlı ve profesyonel davrandı."
+      }
+    ],
+    "prompt": "Otel rezervasyonun bulunamazsa resepsiyonda nasıl konuşursun?"
+  },
+  {
+    "level": "B1-",
+    "unit": "Travel · Paris",
+    "type": "Hikâye",
+    "title": "A Surprise in Paris",
+    "text": "During a short visit to Paris, Nadia planned to spend the afternoon in an art gallery. While she was walking across a bridge, she heard a familiar song coming from a street musician. It was the song her father used to play at home. She stopped to listen and began talking to the musician, who explained that he had learned it from his grandfather. Nadia recorded a short video and sent it to her family. The unexpected moment became her favourite memory of Paris.",
+    "tr": "Nadia Paris'e yaptığı kısa ziyaret sırasında öğleden sonrayı bir sanat galerisinde geçirmeyi planladı. Bir köprüden yürürken sokak müzisyeninden tanıdık bir şarkı duydu. Bu, babasının evde çaldığı şarkıydı. Dinlemek için durdu ve şarkıyı büyükbabasından öğrendiğini anlatan müzisyenle konuşmaya başladı. Kısa bir video çekip ailesine gönderdi. Beklenmedik bu an Paris'teki en sevdiği anıya dönüştü.",
+    "words": [
+      [
+        "gallery",
+        "galeri"
+      ],
+      [
+        "familiar",
+        "tanıdık"
+      ],
+      [
+        "street musician",
+        "sokak müzisyeni"
+      ],
+      [
+        "record",
+        "kaydetmek"
+      ],
+      [
+        "unexpected",
+        "beklenmedik"
+      ]
+    ],
+    "focus": "Past Continuous · unexpected events",
+    "questions": [
+      {
+        "q": "Where was Nadia walking?",
+        "a": [
+          "Across a bridge",
+          "Through a park",
+          "Inside a museum"
+        ],
+        "c": 0,
+        "why": "Bir köprüden geçiyordu."
+      },
+      {
+        "q": "Why was the song familiar?",
+        "a": [
+          "She heard it on the radio.",
+          "Her father used to play it.",
+          "She had written it."
+        ],
+        "c": 1,
+        "why": "Babası bu şarkıyı evde çalardı."
+      },
+      {
+        "q": "Who had taught the musician the song?",
+        "a": [
+          "His teacher",
+          "His friend",
+          "His grandfather"
+        ],
+        "c": 2,
+        "why": "Şarkıyı büyükbabasından öğrenmişti."
+      }
+    ],
+    "prompt": "Seyahatte seni geçmişe götüren beklenmedik bir anı anlat."
+  },
+  {
+    "level": "B1-",
+    "unit": "Personal growth · Patience",
+    "type": "Hikâye",
+    "title": "The Power of Patience",
+    "text": "Leo wanted to improve his English quickly, so he studied for several hours every day. After two weeks, he felt tired and frustrated because he could not remember every new word. His teacher suggested a different approach: shorter lessons, regular review and more speaking practice. Leo followed the advice for three months. He gradually became more confident and could hold simple conversations with visitors. He learned that progress often comes from patience rather than pressure.",
+    "tr": "Leo İngilizcesini hızla geliştirmek istediği için her gün birkaç saat çalıştı. İki hafta sonra her yeni kelimeyi hatırlayamadığı için yorgun ve hayal kırıklığına uğramış hissetti. Öğretmeni farklı bir yöntem önerdi: daha kısa dersler, düzenli tekrar ve daha fazla konuşma pratiği. Leo bu tavsiyeyi üç ay boyunca uyguladı. Zamanla daha özgüvenli oldu ve ziyaretçilerle basit konuşmalar yapabildi. İlerlemenin çoğu zaman baskıdan değil sabırdan geldiğini öğrendi.",
+    "words": [
+      [
+        "improve",
+        "geliştirmek"
+      ],
+      [
+        "frustrated",
+        "hayal kırıklığına uğramış"
+      ],
+      [
+        "approach",
+        "yaklaşım / yöntem"
+      ],
+      [
+        "gradually",
+        "yavaş yavaş"
+      ],
+      [
+        "confidence",
+        "özgüven"
+      ]
+    ],
+    "focus": "Past Perfect · perseverance",
+    "questions": [
+      {
+        "q": "Why did Leo feel frustrated?",
+        "a": [
+          "He could not remember every new word.",
+          "He had no teacher.",
+          "He did not like visitors."
+        ],
+        "c": 0,
+        "why": "Her yeni kelimeyi hatırlayamıyordu."
+      },
+      {
+        "q": "What did the teacher suggest?",
+        "a": [
+          "Longer daily lessons",
+          "Shorter lessons and regular review",
+          "Stopping grammar study"
+        ],
+        "c": 1,
+        "why": "Kısa dersler ve düzenli tekrar önerdi."
+      },
+      {
+        "q": "What did Leo learn?",
+        "a": [
+          "Speed is everything.",
+          "Pressure always works.",
+          "Patience helps progress."
+        ],
+        "c": 2,
+        "why": "İlerlemede sabrın önemli olduğunu öğrendi."
+      }
+    ],
+    "prompt": "Bir konuda sabırla ilerlediğin bir deneyimi anlat."
+  },
+  {
+    "level": "B1-",
+    "unit": "Nature · Countryside",
+    "type": "Hikâye",
+    "title": "A Day in the Countryside",
+    "text": "After a busy month at work, Grace accepted her cousin's invitation to spend a day in the countryside. They left early and drove through small villages before reaching a walking path beside a river. The air was fresh, and the trees were beginning to change colour. They stopped for lunch near an old stone bridge and watched birds above the water. Grace returned home tired but refreshed, and decided to make time for nature more often.",
+    "tr": "İş yerinde yoğun bir ayın ardından Grace kuzeninin kırsalda bir gün geçirme davetini kabul etti. Erken çıktılar ve nehir kenarındaki yürüyüş yoluna ulaşmadan önce küçük köylerden geçtiler. Hava temizdi ve ağaçlar renk değiştirmeye başlamıştı. Eski taş bir köprünün yakınında öğle yemeği için durdular ve suyun üzerindeki kuşları izlediler. Grace eve yorgun ama yenilenmiş döndü ve doğaya daha sık zaman ayırmaya karar verdi.",
+    "words": [
+      [
+        "countryside",
+        "kırsal bölge"
+      ],
+      [
+        "walking path",
+        "yürüyüş yolu"
+      ],
+      [
+        "fresh",
+        "temiz / ferah"
+      ],
+      [
+        "stone bridge",
+        "taş köprü"
+      ],
+      [
+        "refreshed",
+        "yenilenmiş"
+      ]
+    ],
+    "focus": "Past Simple · describing nature",
+    "questions": [
+      {
+        "q": "Why did Grace go to the countryside?",
+        "a": [
+          "Her cousin invited her.",
+          "She had a work meeting.",
+          "She wanted to buy a house."
+        ],
+        "c": 0,
+        "why": "Kuzeni onu davet etti."
+      },
+      {
+        "q": "Where did they stop for lunch?",
+        "a": [
+          "In a village café",
+          "Near an old stone bridge",
+          "At a train station"
+        ],
+        "c": 1,
+        "why": "Eski taş köprünün yakınında durdular."
+      },
+      {
+        "q": "How did Grace feel at home?",
+        "a": [
+          "Angry",
+          "Bored",
+          "Tired but refreshed"
+        ],
+        "c": 2,
+        "why": "Yorgun ama yenilenmiş hissediyordu."
+      }
+    ],
+    "prompt": "Doğada geçirdiğin güzel bir günü anlat."
+  },
+  {
+    "level": "B1",
+    "unit": "Life choices · Decision",
+    "type": "Hikâye",
+    "title": "An Important Decision",
+    "text": "For several months, Daniel had been offered a job in another city. The position promised better pay and new opportunities, but it would mean living far from his family. He made a list of advantages and disadvantages and discussed the offer with his partner. They considered the cost of moving, the new responsibilities and the possibility of visiting at weekends. In the end, Daniel accepted the job because it matched his long-term goals. He knew the first months would be challenging, but he felt ready.",
+    "tr": "Daniel'a birkaç aydır başka bir şehirde iş teklif ediliyordu. Pozisyon daha iyi maaş ve yeni fırsatlar vaat ediyordu ama ailesinden uzakta yaşaması gerekecekti. Avantaj ve dezavantajların listesini yaptı ve teklifi eşiyle konuştu. Taşınma maliyetini, yeni sorumlulukları ve hafta sonları ziyaret etme olasılığını değerlendirdiler. Sonunda uzun vadeli hedeflerine uyduğu için işi kabul etti. İlk ayların zor olacağını biliyordu ama hazır hissediyordu.",
+    "words": [
+      [
+        "position",
+        "pozisyon"
+      ],
+      [
+        "opportunity",
+        "fırsat"
+      ],
+      [
+        "advantage",
+        "avantaj"
+      ],
+      [
+        "responsibility",
+        "sorumluluk"
+      ],
+      [
+        "long-term",
+        "uzun vadeli"
+      ]
+    ],
+    "focus": "First Conditional · weighing options",
+    "questions": [
+      {
+        "q": "What was one advantage of the new job?",
+        "a": [
+          "Better pay",
+          "Shorter working hours",
+          "Living near his family"
+        ],
+        "c": 0,
+        "why": "Yeni iş daha iyi maaş vaat ediyordu."
+      },
+      {
+        "q": "What worried Daniel?",
+        "a": [
+          "The office building",
+          "Living far from his family",
+          "The job title"
+        ],
+        "c": 1,
+        "why": "Ailesinden uzakta yaşamak konusunda düşündü."
+      },
+      {
+        "q": "Why did he accept the job?",
+        "a": [
+          "His friend asked him.",
+          "He had no other choice.",
+          "It matched his long-term goals."
+        ],
+        "c": 2,
+        "why": "Uzun vadeli hedeflerine uyuyordu."
+      }
+    ],
+    "prompt": "Önemli bir karar verirken seçenekleri nasıl değerlendirirsin?"
+  },
+  {
+    "level": "B1",
+    "unit": "Hospitality · Unexpected guest",
+    "type": "Hikâye",
+    "title": "The Unexpected Guest",
+    "text": "One Friday evening, the doorbell rang while the family was preparing dinner. It was an old family friend who had arrived in town earlier than expected. They had not seen him for years, but they welcomed him inside immediately. There was not enough food for another person, so the children helped prepare a quick salad while their mother cooked more pasta. The guest shared stories from his journey, and the simple dinner became a joyful reunion.",
+    "tr": "Bir cuma akşamı aile akşam yemeği hazırlarken kapı zili çaldı. Beklenenden erken şehre gelmiş eski bir aile dostuydu. Onu yıllardır görmemişlerdi ama hemen içeri davet ettiler. Bir kişi için yeterli yemek yoktu, bu yüzden çocuklar hızlıca salata hazırlarken anneleri biraz daha makarna pişirdi. Misafir yolculuğundan hikâyeler anlattı ve sade akşam yemeği neşeli bir buluşmaya dönüştü.",
+    "words": [
+      [
+        "doorbell",
+        "kapı zili"
+      ],
+      [
+        "earlier than expected",
+        "beklenenden erken"
+      ],
+      [
+        "welcome inside",
+        "içeri davet etmek"
+      ],
+      [
+        "prepare",
+        "hazırlamak"
+      ],
+      [
+        "reunion",
+        "yeniden buluşma"
+      ]
+    ],
+    "focus": "Past Perfect · hosting",
+    "questions": [
+      {
+        "q": "Why was the guest unexpected?",
+        "a": [
+          "He arrived earlier than expected.",
+          "He had the wrong address.",
+          "He was a stranger."
+        ],
+        "c": 0,
+        "why": "Beklenenden erken gelmişti."
+      },
+      {
+        "q": "What did the children prepare?",
+        "a": [
+          "Pasta",
+          "A salad",
+          "A cake"
+        ],
+        "c": 1,
+        "why": "Çocuklar salata hazırladı."
+      },
+      {
+        "q": "What did the guest share?",
+        "a": [
+          "Work documents",
+          "Photographs of a house",
+          "Stories from his journey"
+        ],
+        "c": 2,
+        "why": "Yolculuğundan hikâyeler anlattı."
+      }
+    ],
+    "prompt": "Beklenmedik bir misafiri ağırladığın bir anı anlat."
+  },
+  {
+    "level": "B1",
+    "unit": "Personal growth · New beginning",
+    "type": "Hikâye",
+    "title": "A New Beginning",
+    "text": "After working in the same office for fifteen years, Susan decided to start a small business from home. She had always enjoyed making handmade decorations, but she had never considered selling them. At first, she was unsure how to find customers or set fair prices. She created a simple website, shared photographs of her work and asked friends for honest feedback. Orders arrived slowly, then more regularly. Susan understood that a new beginning did not have to be perfect; it only needed a first step.",
+    "tr": "Aynı ofiste on beş yıl çalıştıktan sonra Susan evinden küçük bir iş kurmaya karar verdi. El yapımı süsler yapmaktan her zaman hoşlanmıştı ama bunları satmayı hiç düşünmemişti. Başta müşteri bulma veya adil fiyat belirleme konusunda emin değildi. Basit bir internet sitesi oluşturdu, çalışmalarının fotoğraflarını paylaştı ve arkadaşlarından dürüst geri bildirim istedi. Siparişler önce yavaş, sonra daha düzenli gelmeye başladı. Susan yeni bir başlangıcın kusursuz olmak zorunda olmadığını; yalnızca ilk adımı gerektirdiğini anladı.",
+    "words": [
+      [
+        "handmade",
+        "el yapımı"
+      ],
+      [
+        "consider",
+        "düşünmek / değerlendirmek"
+      ],
+      [
+        "customer",
+        "müşteri"
+      ],
+      [
+        "feedback",
+        "geri bildirim"
+      ],
+      [
+        "regularly",
+        "düzenli olarak"
+      ]
+    ],
+    "focus": "Present Perfect · life changes",
+    "questions": [
+      {
+        "q": "How long had Susan worked in the same office?",
+        "a": [
+          "Five years",
+          "Fifteen years",
+          "Twenty years"
+        ],
+        "c": 1,
+        "why": "Aynı ofiste on beş yıl çalışmıştı."
+      },
+      {
+        "q": "What did she make?",
+        "a": [
+          "Handmade decorations",
+          "Clothes",
+          "Furniture"
+        ],
+        "c": 0,
+        "why": "El yapımı süsler yapıyordu."
+      },
+      {
+        "q": "What did she learn about a new beginning?",
+        "a": [
+          "It must be perfect.",
+          "It needs a lot of money.",
+          "It only needs a first step."
+        ],
+        "c": 2,
+        "why": "Yeni başlangıç için ilk adım yeterliydi."
+      }
+    ],
+    "prompt": "Yeni bir başlangıç yapmak istediğin bir hedefi anlat."
+  },
+  {
+    "level": "B1",
+    "unit": "Travel · Returning home",
+    "type": "Hikâye",
+    "title": "The Journey Home",
+    "text": "After three weeks abroad, Amir was finally travelling home. At the airport, he checked that he had his passport, wallet and boarding pass. During the flight, he looked through the photographs he had taken and chose a few to send to his family. He had visited busy cities, quiet villages and beautiful coastlines, but the best part had been meeting people. When the plane landed, he felt happy to be home and grateful for the experience.",
+    "tr": "Üç haftalık yurt dışı gezisinin ardından Amir sonunda evine dönüyordu. Havaalanında pasaportunun, cüzdanının ve biniş kartının yanında olduğunu kontrol etti. Uçuş sırasında çektiği fotoğraflara baktı ve ailesine göndermek için birkaçını seçti. Kalabalık şehirleri, sakin köyleri ve güzel kıyıları ziyaret etmişti ama en güzel kısmı insanlarla tanışmaktı. Uçak indiğinde evinde olduğu için mutlu ve bu deneyim için minnettardı.",
+    "words": [
+      [
+        "abroad",
+        "yurt dışında"
+      ],
+      [
+        "boarding pass",
+        "biniş kartı"
+      ],
+      [
+        "coastline",
+        "kıyı şeridi"
+      ],
+      [
+        "land",
+        "inmek"
+      ],
+      [
+        "grateful",
+        "minnettar"
+      ]
+    ],
+    "focus": "Past Perfect · travel reflections",
+    "questions": [
+      {
+        "q": "How long had Amir been abroad?",
+        "a": [
+          "One week",
+          "Three weeks",
+          "Two months"
+        ],
+        "c": 1,
+        "why": "Üç haftadır yurt dışındaydı."
+      },
+      {
+        "q": "What did he check at the airport?",
+        "a": [
+          "Passport, wallet and boarding pass",
+          "Only his suitcase",
+          "His hotel booking"
+        ],
+        "c": 0,
+        "why": "Pasaport, cüzdan ve biniş kartını kontrol etti."
+      },
+      {
+        "q": "What had been the best part of the trip?",
+        "a": [
+          "The hotels",
+          "The food",
+          "Meeting people"
+        ],
+        "c": 2,
+        "why": "İnsanlarla tanışmak en güzel kısımdı."
+      }
+    ],
+    "prompt": "Son seyahatinden eve dönerken neler hissettiğini anlat."
+  },
+  {
+    "level": "B1",
+    "unit": "Choices · Problem solving",
+    "type": "Hikâye",
+    "title": "A Difficult Choice",
+    "text": "Two friends, Eva and Nina, were offered places on a photography course, but there was only one place available in the evening group. They both wanted to attend because the course was taught by a well-known photographer. Instead of arguing, they spoke to the organiser and asked whether another session might be possible. The organiser explained that a weekend group would start the following month. The friends chose different sessions and promised to share what they learned.",
+    "tr": "İki arkadaş Eva ve Nina'ya fotoğrafçılık kursunda yer teklif edildi ama akşam grubunda yalnızca bir kişilik yer vardı. Kurs tanınmış bir fotoğrafçı tarafından verildiği için ikisi de katılmak istiyordu. Tartışmak yerine organizatörle konuştular ve başka bir oturum olup olamayacağını sordular. Organizatör sonraki ay hafta sonu grubunun başlayacağını açıkladı. Arkadaşlar farklı oturumları seçti ve öğrendiklerini paylaşmaya söz verdi.",
+    "words": [
+      [
+        "available",
+        "mevcut"
+      ],
+      [
+        "attend",
+        "katılmak"
+      ],
+      [
+        "organiser",
+        "organizatör"
+      ],
+      [
+        "session",
+        "oturum"
+      ],
+      [
+        "following month",
+        "sonraki ay"
+      ]
+    ],
+    "focus": "Second Conditional · hypothetical situations",
+    "questions": [
+      {
+        "q": "Why did both friends want the course?",
+        "a": [
+          "A famous photographer taught it.",
+          "It was free.",
+          "It was near their homes."
+        ],
+        "c": 0,
+        "why": "Kursu tanınmış bir fotoğrafçı veriyordu."
+      },
+      {
+        "q": "What did they ask the organiser?",
+        "a": [
+          "For a refund",
+          "If another session was possible",
+          "To cancel the course"
+        ],
+        "c": 1,
+        "why": "Başka bir oturum olup olmadığını sordular."
+      },
+      {
+        "q": "What solution did they choose?",
+        "a": [
+          "They stopped learning.",
+          "They joined the same full group.",
+          "They chose different sessions."
+        ],
+        "c": 2,
+        "why": "Farklı oturumları seçtiler."
+      }
+    ],
+    "prompt": "İki seçenek arasında kaldığında nasıl karar verdiğini anlat."
+  },
+  {
+    "level": "B1",
+    "unit": "Travel · Best holiday",
+    "type": "Hikâye",
+    "title": "The Best Holiday",
+    "text": "At the end of the year, a magazine asked readers to describe their best holiday. For Julia, it was not the most expensive trip or the one with the best hotel. She remembered a week spent in a small village where she stayed with a local family. They invited her to cook, showed her walking paths and explained their traditions. Julia had travelled to many famous places, but that simple holiday had taught her more about everyday life and hospitality than any guidebook.",
+    "tr": "Yıl sonunda bir dergi okuyuculardan en güzel tatillerini anlatmalarını istedi. Julia için bu, en pahalı gezi ya da en iyi otelde kaldığı tatil değildi. Yerel bir aileyle kaldığı küçük bir köyde geçirdiği haftayı hatırlıyordu. Aile onu yemek yapmaya davet etti, yürüyüş yollarını gösterdi ve geleneklerini anlattı. Julia birçok ünlü yere seyahat etmişti ama bu sade tatil ona günlük yaşam ve misafirperverlik hakkında herhangi bir rehber kitaptan daha fazlasını öğretmişti.",
+    "words": [
+      [
+        "reader",
+        "okuyucu"
+      ],
+      [
+        "local family",
+        "yerel aile"
+      ],
+      [
+        "tradition",
+        "gelenek"
+      ],
+      [
+        "hospitality",
+        "misafirperverlik"
+      ],
+      [
+        "guidebook",
+        "rehber kitap"
+      ]
+    ],
+    "focus": "Present Perfect · superlatives and reflection",
+    "questions": [
+      {
+        "q": "What made Julia's holiday special?",
+        "a": [
+          "A luxury hotel",
+          "Staying with a local family",
+          "A long shopping trip"
+        ],
+        "c": 1,
+        "why": "Yerel bir aileyle kalması tatili özel yaptı."
+      },
+      {
+        "q": "What did the family show her?",
+        "a": [
+          "Walking paths",
+          "A shopping centre",
+          "A sports stadium"
+        ],
+        "c": 0,
+        "why": "Yürüyüş yollarını gösterdiler."
+      },
+      {
+        "q": "What did the holiday teach her?",
+        "a": [
+          "How to spend more money",
+          "How to travel faster",
+          "About everyday life and hospitality"
+        ],
+        "c": 2,
+        "why": "Günlük yaşam ve misafirperverlik hakkında çok şey öğrendi."
+      }
+    ],
+    "prompt": "Senin için en güzel tatili özel yapan şeyleri anlat."
+  },
+  {
+    "level": "B1",
+    "unit": "Life · New chapter",
+    "type": "Hikâye",
+    "title": "A New Chapter in Life",
+    "text": "On her sixtieth birthday, Margaret wrote a letter to her future self. She described the things she was grateful for and the experiences she still hoped to have. She wanted to learn a language, visit a country she had never seen and spend more time with friends. She did not know exactly what the next years would bring, but she promised to stay curious and open to change. Writing the letter helped her see the future as an opportunity rather than a worry.",
+    "tr": "Margaret altmışıncı doğum gününde gelecekteki kendisine bir mektup yazdı. Minnettar olduğu şeyleri ve hâlâ yaşamak istediği deneyimleri anlattı. Bir dil öğrenmek, hiç görmediği bir ülkeyi ziyaret etmek ve arkadaşlarıyla daha fazla zaman geçirmek istiyordu. Sonraki yılların tam olarak ne getireceğini bilmiyordu ama meraklı kalmaya ve değişime açık olmaya söz verdi. Mektubu yazmak geleceği bir endişe değil fırsat olarak görmesine yardımcı oldu.",
+    "words": [
+      [
+        "future self",
+        "gelecekteki benliği"
+      ],
+      [
+        "grateful",
+        "minnettar"
+      ],
+      [
+        "experience",
+        "deneyim"
+      ],
+      [
+        "curious",
+        "meraklı"
+      ],
+      [
+        "opportunity",
+        "fırsat"
+      ]
+    ],
+    "focus": "Future forms · hopes and plans",
+    "questions": [
+      {
+        "q": "When did Margaret write the letter?",
+        "a": [
+          "On her sixtieth birthday",
+          "On New Year's Day",
+          "After a holiday"
+        ],
+        "c": 0,
+        "why": "Altmışıncı doğum gününde yazdı."
+      },
+      {
+        "q": "Which was one of her goals?",
+        "a": [
+          "Buy a bigger house",
+          "Learn a language",
+          "Change her job"
+        ],
+        "c": 1,
+        "why": "Bir dil öğrenmek istiyordu."
+      },
+      {
+        "q": "How did the letter change her view of the future?",
+        "a": [
+          "It made her worried.",
+          "It made her angry.",
+          "She saw it as an opportunity."
+        ],
+        "c": 2,
+        "why": "Geleceği fırsat olarak görmesine yardım etti."
+      }
+    ],
+    "prompt": "Gelecek yıl yapmak istediğin üç şeyi İngilizce anlat."
   }
 ];
