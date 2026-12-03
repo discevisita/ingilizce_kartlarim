@@ -1,1 +1,770 @@
-window.A2_STORIES = [{"level":"A2","title":"Anna At the Market 1","text":"On Monday, Anna went to the market. Anna wanted to buy fresh apples. She checked the prices and chose the red apples. The seller smiled and gave her a small bag. She was happy with her shopping.","tr":"Pazartesi, Anna pazara gitti. Anna, taze elma almak istedi. Elmaların fiyatlarını kontrol etti ve kırmızı olanları seçti. Satıcı gülümsedi ve ona küçük bir poşet verdi. Alışverişinden memnun kaldı.","words":[["market","pazar"],["price","fiyat"],["seller","satıcı"],["fresh","taze"],["choose","seçmek"]]},{"level":"A2","title":"Anna A Rainy Afternoon 1","text":"On Monday, Anna went to the library. Anna wanted to borrow a book. She walked slowly because the streets were wet. Inside, she found an interesting story. She read the first pages on the bus home.","tr":"Pazartesi, Anna kütüphaneye gitti. Anna, bir kitap ödünç almak istedi. Sokaklar ıslak olduğu için yavaş yürüdü. İçeride ilginç bir hikâye buldu. Eve dönerken otobüste kitabın ilk sayfalarını okudu.","words":[["rainy","yağmurlu"],["borrow","ödünç almak"],["wet","ıslak"],["inside","içeride"],["page","sayfa"]]},{"level":"A2","title":"Anna A New Recipe 1","text":"On Monday, Anna went to the kitchen. Anna wanted to cook a new meal. She followed the recipe step by step. Her brother helped her cut the vegetables. The meal tasted better than they expected.","tr":"Pazartesi, Anna mutfağa gitti. Anna, yeni bir yemek pişirmek istedi. Tarifi adım adım uyguladı. Erkek kardeşi sebzeleri doğramasına yardım etti. Yemek, beklediklerinden daha lezzetli oldu.","words":[["recipe","tarif"],["meal","yemek"],["step","adım"],["vegetable","sebze"],["taste","tadı olmak"]]},{"level":"A2","title":"Anna The Missing Key 1","text":"On Monday, Anna went to the garden. Anna wanted to look for her key. She checked her bag and her coat pockets. Then she saw the key near a flower pot. She was glad because she could go out.","tr":"Pazartesi, Anna bahçeye gitti. Anna, anahtarını aramak istedi. Çantasını ve montunun ceplerini kontrol etti. Sonra anahtarı bir saksının yanında gördü. Dışarı çıkabileceği için sevindi.","words":[["missing","kayıp"],["key","anahtar"],["pocket","cep"],["near","yanında"],["glad","memnun"]]},{"level":"A2","title":"Anna A Visit to Grandma 1","text":"On Monday, Anna went to the grandmother's house. Anna wanted to visit her grandmother. They talked about school and family news. She made tea and brought homemade cake. She promised to visit again soon.","tr":"Pazartesi, Anna büyükannesinin evine gitti. Anna, büyükannesini ziyaret etmek istedi. Okul ve ailedeki gelişmeler hakkında konuştular. Büyükannesi çay hazırladı ve ev yapımı kek getirdi. Yakında tekrar ziyaret edeceğine söz verdi.","words":[["visit","ziyaret etmek"],["news","haber"],["homemade","ev yapımı"],["promise","söz vermek"],["again","tekrar"]]},{"level":"A2","title":"Anna The Bus Journey 1","text":"On Monday, Anna went to the bus stop. Anna wanted to take the bus to town. The bus arrived a few minutes late. She found a seat next to the window. She enjoyed looking at the shops outside.","tr":"Pazartesi, Anna otobüs durağına gitti. Anna, kasabaya otobüsle gitmek istedi. Otobüs birkaç dakika gecikti. Pencerenin yanında bir koltuk buldu. Dışarıdaki dükkânlara bakmaktan keyif aldı.","words":[["journey","yolculuk"],["arrive","varmak"],["late","geç"],["seat","koltuk"],["outside","dışarıda"]]},{"level":"A2","title":"Anna A Helpful Neighbour 1","text":"On Monday, Anna went to the neighbour's home. Anna wanted to help with a heavy box. The box was full of books. They carried it carefully upstairs. The neighbour thanked her with a warm smile.","tr":"Pazartesi, Anna komşusunun evine gitti. Anna, ağır bir kutuyu taşımaya yardım etmek istedi. Kutu kitaplarla doluydu. Kutuyu dikkatlice üst kata taşıdılar. Komşusu ona içten bir gülümsemeyle teşekkür etti.","words":[["neighbour","komşu"],["heavy","ağır"],["full","dolu"],["carefully","dikkatlice"],["thank","teşekkür etmek"]]},{"level":"A2","title":"Anna At the Park 1","text":"On Monday, Anna went to the park. Anna wanted to take a long walk. The weather was cool but sunny. She watched children play near the trees. She returned home feeling relaxed.","tr":"Pazartesi, Anna parka gitti. Anna, uzun bir yürüyüş yapmak istedi. Hava serin ama güneşliydi. Ağaçların yakınında oynayan çocukları izledi. Rahatlamış hissederek eve döndü.","words":[["park","park"],["weather","hava"],["sunny","güneşli"],["watch","izlemek"],["relaxed","rahatlamış"]]},{"level":"A2","title":"Anna A Small Birthday Party 1","text":"On Monday, Anna went to the friend's house. Anna wanted to go to a birthday party. There were colourful balloons in the room. Everyone sang and shared a large cake. It was a lovely evening.","tr":"Pazartesi, Anna arkadaşının evine gitti. Anna, doğum günü partisine gitmek istedi. Odada rengârenk balonlar vardı. Herkes şarkı söyledi ve büyük pastayı paylaştı. Çok güzel bir akşam geçirdiler.","words":[["birthday","doğum günü"],["party","parti"],["balloon","balon"],["share","paylaşmak"],["lovely","hoş"]]},{"level":"A2","title":"Anna The Early Train 1","text":"On Monday, Anna went to the train station. Anna wanted to catch an early train. She left home before sunrise. She bought a ticket and waited on the platform. The train journey was quiet and comfortable.","tr":"Pazartesi, Anna tren istasyonuna gitti. Anna, erken trene yetişmek istedi. Güneş doğmadan evden çıktı. Bir bilet aldı ve peronda bekledi. Tren yolculuğu sakin ve rahattı.","words":[["early","erken"],["sunrise","gün doğumu"],["ticket","bilet"],["platform","peron"],["comfortable","rahat"]]},{"level":"A2","title":"Anna A Day at the Beach 1","text":"On Monday, Anna went to the beach. Anna wanted to spend the day by the sea. They took sandwiches and cold water. The children built a sandcastle. They watched the sunset before going home.","tr":"Pazartesi, Anna sahile gitti. Anna, günü deniz kenarında geçirmek istedi. Yanlarına sandviç ve soğuk su aldılar. Çocuklar kumdan kale yaptı. Eve gitmeden önce gün batımını izlediler.","words":[["beach","sahil"],["sea","deniz"],["sandwich","sandviç"],["sandcastle","kumdan kale"],["sunset","gün batımı"]]},{"level":"A2","title":"Anna The New Student 1","text":"On Monday, Anna went to the classroom. Anna wanted to meet a new student. The new student looked a little nervous. She showed her the classroom and introduced her friends. Soon they were talking like old friends.","tr":"Pazartesi, Anna sınıfa gitti. Anna, yeni bir öğrenciyle tanışmak istedi. Yeni öğrenci biraz gergin görünüyordu. Ona sınıfı gösterdi ve arkadaşlarıyla tanıştırdı. Kısa süre sonra eski arkadaşlar gibi sohbet ediyorlardı.","words":[["student","öğrenci"],["nervous","gergin"],["introduce","tanıştırmak"],["soon","yakında"],["friend","arkadaş"]]},{"level":"A2","title":"Anna A Broken Bicycle 1","text":"On Monday, Anna went to the garage. Anna wanted to repair her bicycle. The front wheel was making a strange noise. His father showed her how to fix it. After that, the bicycle worked well again.","tr":"Pazartesi, Anna garaja gitti. Anna, bisikletini tamir etmek istedi. Ön tekerlek garip bir ses çıkarıyordu. Babası ona bisikleti nasıl tamir edeceğini gösterdi. Bundan sonra bisiklet yeniden düzgün çalıştı.","words":[["broken","bozuk"],["bicycle","bisiklet"],["wheel","tekerlek"],["repair","tamir etmek"],["fix","onarmak"]]},{"level":"A2","title":"Anna A Quiet Café 1","text":"On Monday, Anna went to the café. Anna wanted to meet a friend for coffee. They chose a table by the window. They talked about a film they both liked. They agreed to watch another film together.","tr":"Pazartesi, Anna kafeye gitti. Anna, kahve içmek için bir arkadaşıyla buluşmak istedi. Pencerenin yanındaki bir masayı seçtiler. İkisinin de beğendiği bir film hakkında konuştular. Birlikte başka bir film izlemeye karar verdiler.","words":[["quiet","sessiz"],["café","kafe"],["choose","seçmek"],["both","ikisi de"],["agree","aynı fikirde olmak"]]},{"level":"A2","title":"Anna The Lost Dog 1","text":"On Monday, Anna went to the street. Anna wanted to help a lost dog. The dog had no name tag. A kind woman called the local animal centre. The owner came and took the dog home.","tr":"Pazartesi, Anna sokağa gitti. Anna, kaybolmuş bir köpeğe yardım etmek istedi. Köpeğin üzerinde isim etiketi yoktu. Nazik bir kadın yerel hayvan merkezini aradı. Sahibi geldi ve köpeği eve götürdü.","words":[["lost","kayıp"],["dog","köpek"],["tag","etiket"],["local","yerel"],["owner","sahip"]]},{"level":"A2","title":"Anna A Clean Room 1","text":"On Monday, Anna went to the bedroom. Anna wanted to clean her room. She put her clothes in the wardrobe. Then she cleaned the desk and opened the window. The room looked bright and tidy.","tr":"Pazartesi, Anna yatak odasına gitti. Anna, odasını temizlemek istedi. Kıyafetlerini gardıroba yerleştirdi. Sonra masayı temizledi ve pencereyi açtı. Oda aydınlık ve düzenli görünüyordu.","words":[["clean","temizlemek"],["clothes","kıyafetler"],["wardrobe","gardırop"],["window","pencere"],["tidy","düzenli"]]},{"level":"A2","title":"Anna A Football Match 1","text":"On Monday, Anna went to the sports ground. Anna wanted to watch a football match. His favourite team played against a strong team. The match was exciting until the last minute. His team scored and won the game.","tr":"Pazartesi, Anna spor sahasına gitti. Anna, bir futbol maçı izlemek istedi. En sevdiği takım güçlü bir takımla karşılaştı. Maç son dakikaya kadar heyecanlı geçti. Takımı gol attı ve maçı kazandı.","words":[["match","maç"],["team","takım"],["against","karşı"],["exciting","heyecanlı"],["score","gol atmak"]]},{"level":"A2","title":"Anna A Useful Map 1","text":"On Monday, Anna went to the city centre. Anna wanted to find a museum. She looked at the map on her phone. A man gave her clear directions. She arrived at the museum without trouble.","tr":"Pazartesi, Anna şehir merkezine gitti. Anna, bir müze bulmak istedi. Telefonundaki haritaya baktı. Bir adam ona açık bir yol tarifi verdi. Müzeye sorunsuz bir şekilde ulaştı.","words":[["map","harita"],["museum","müze"],["direction","yol tarifi"],["arrive","varmak"],["trouble","sorun"]]},{"level":"A2","title":"Anna The Garden Flowers 1","text":"On Monday, Anna went to the garden. Anna wanted to plant some flowers. She chose yellow and purple flowers. She watered them every evening. After a few weeks, the garden looked beautiful.","tr":"Pazartesi, Anna bahçeye gitti. Anna, birkaç çiçek dikmek istedi. Sarı ve mor çiçekler seçti. Onları her akşam suladı. Birkaç hafta sonra bahçe çok güzel görünüyordu.","words":[["plant","dikmek"],["flower","çiçek"],["purple","mor"],["water","sulamak"],["beautiful","güzel"]]},{"level":"A2","title":"Anna A Weekend Plan 1","text":"On Monday, Anna went to the town centre. Anna wanted to make plans for the weekend. They wrote three ideas on a piece of paper. They chose a picnic if the weather was good. Everyone was excited about the plan.","tr":"Pazartesi, Anna şehir merkezine gitti. Anna, hafta sonu için plan yapmak istedi. Bir kâğıda üç fikir yazdılar. Hava güzel olursa pikniğe gitmeye karar verdiler. Herkes bu plan için heyecanlıydı.","words":[["weekend","hafta sonu"],["plan","plan"],["idea","fikir"],["picnic","piknik"],["excited","heyecanlı"]]},{"level":"A2","title":"David At the Market 2","text":"On Tuesday, David went to the market. David wanted to buy fresh apples. He checked the prices and chose the red apples. The seller smiled and gave him a small bag. He was happy with him shopping.","tr":"Salı, David pazara gitti. David, taze elma almak istedi. Elmaların fiyatlarını kontrol etti ve kırmızı olanları seçti. Satıcı gülümsedi ve ona küçük bir poşet verdi. Alışverişinden memnun kaldı.","words":[["market","pazar"],["price","fiyat"],["seller","satıcı"],["fresh","taze"],["choose","seçmek"]]},{"level":"A2","title":"David A Rainy Afternoon 2","text":"On Tuesday, David went to the library. David wanted to borrow a book. He walked slowly because the streets were wet. Inside, he found an interesting story. He read the first pages on the bus home.","tr":"Salı, David kütüphaneye gitti. David, bir kitap ödünç almak istedi. Sokaklar ıslak olduğu için yavaş yürüdü. İçeride ilginç bir hikâye buldu. Eve dönerken otobüste kitabın ilk sayfalarını okudu.","words":[["rainy","yağmurlu"],["borrow","ödünç almak"],["wet","ıslak"],["inside","içeride"],["page","sayfa"]]},{"level":"A2","title":"David A New Recipe 2","text":"On Tuesday, David went to the kitchen. David wanted to cook a new meal. He followed the recipe step by step. Her brother helped him cut the vegetables. The meal tasted better than they expected.","tr":"Salı, David mutfağa gitti. David, yeni bir yemek pişirmek istedi. Tarifi adım adım uyguladı. Erkek kardeşi sebzeleri doğramasına yardım etti. Yemek, beklediklerinden daha lezzetli oldu.","words":[["recipe","tarif"],["meal","yemek"],["step","adım"],["vegetable","sebze"],["taste","tadı olmak"]]},{"level":"A2","title":"David The Missing Key 2","text":"On Tuesday, David went to the garden. David wanted to look for his key. He checked his bag and his coat pockets. Then he saw the key near a flower pot. He was glad because he could go out.","tr":"Salı, David bahçeye gitti. David, anahtarını aramak istedi. Çantasını ve montunun ceplerini kontrol etti. Sonra anahtarı bir saksının yanında gördü. Dışarı çıkabileceği için sevindi.","words":[["missing","kayıp"],["key","anahtar"],["pocket","cep"],["near","yanında"],["glad","memnun"]]},{"level":"A2","title":"David A Visit to Grandma 2","text":"On Tuesday, David went to the grandmother's house. David wanted to visit his grandmother. They talked about school and family news. He made tea and brought homemade cake. He promised to visit again soon.","tr":"Salı, David büyükannesinin evine gitti. David, büyükannesini ziyaret etmek istedi. Okul ve ailedeki gelişmeler hakkında konuştular. Büyükannesi çay hazırladı ve ev yapımı kek getirdi. Yakında tekrar ziyaret edeceğine söz verdi.","words":[["visit","ziyaret etmek"],["news","haber"],["homemade","ev yapımı"],["promise","söz vermek"],["again","tekrar"]]},{"level":"A2","title":"David The Bus Journey 2","text":"On Tuesday, David went to the bus stop. David wanted to take the bus to town. The bus arrived a few minutes late. He found a seat next to the window. He enjoyed looking at the shops outside.","tr":"Salı, David otobüs durağına gitti. David, kasabaya otobüsle gitmek istedi. Otobüs birkaç dakika gecikti. Pencerenin yanında bir koltuk buldu. Dışarıdaki dükkânlara bakmaktan keyif aldı.","words":[["journey","yolculuk"],["arrive","varmak"],["late","geç"],["seat","koltuk"],["outside","dışarıda"]]},{"level":"A2","title":"David A Helpful Neighbour 2","text":"On Tuesday, David went to the neighbour's home. David wanted to help with a heavy box. The box was full of books. They carried it carefully upstairs. The neighbour thanked him with a warm smile.","tr":"Salı, David komşusunun evine gitti. David, ağır bir kutuyu taşımaya yardım etmek istedi. Kutu kitaplarla doluydu. Kutuyu dikkatlice üst kata taşıdılar. Komşusu ona içten bir gülümsemeyle teşekkür etti.","words":[["neighbour","komşu"],["heavy","ağır"],["full","dolu"],["carefully","dikkatlice"],["thank","teşekkür etmek"]]},{"level":"A2","title":"David At the Park 2","text":"On Tuesday, David went to the park. David wanted to take a long walk. The weather was cool but sunny. He watched children play near the trees. He returned home feeling relaxed.","tr":"Salı, David parka gitti. David, uzun bir yürüyüş yapmak istedi. Hava serin ama güneşliydi. Ağaçların yakınında oynayan çocukları izledi. Rahatlamış hissederek eve döndü.","words":[["park","park"],["weather","hava"],["sunny","güneşli"],["watch","izlemek"],["relaxed","rahatlamış"]]},{"level":"A2","title":"David A Small Birthday Party 2","text":"On Tuesday, David went to the friend's house. David wanted to go to a birthday party. There were colourful balloons in the room. Everyone sang and shared a large cake. It was a lovely evening.","tr":"Salı, David arkadaşının evine gitti. David, doğum günü partisine gitmek istedi. Odada rengârenk balonlar vardı. Herkes şarkı söyledi ve büyük pastayı paylaştı. Çok güzel bir akşam geçirdiler.","words":[["birthday","doğum günü"],["party","parti"],["balloon","balon"],["share","paylaşmak"],["lovely","hoş"]]},{"level":"A2","title":"David The Early Train 2","text":"On Tuesday, David went to the train station. David wanted to catch an early train. He left home before sunrise. He bought a ticket and waited on the platform. The train journey was quiet and comfortable.","tr":"Salı, David tren istasyonuna gitti. David, erken trene yetişmek istedi. Güneş doğmadan evden çıktı. Bir bilet aldı ve peronda bekledi. Tren yolculuğu sakin ve rahattı.","words":[["early","erken"],["sunrise","gün doğumu"],["ticket","bilet"],["platform","peron"],["comfortable","rahat"]]},{"level":"A2","title":"David A Day at the Beach 2","text":"On Tuesday, David went to the beach. David wanted to spend the day by the sea. They took sandwiches and cold water. The children built a sandcastle. They watched the sunset before going home.","tr":"Salı, David sahile gitti. David, günü deniz kenarında geçirmek istedi. Yanlarına sandviç ve soğuk su aldılar. Çocuklar kumdan kale yaptı. Eve gitmeden önce gün batımını izlediler.","words":[["beach","sahil"],["sea","deniz"],["sandwich","sandviç"],["sandcastle","kumdan kale"],["sunset","gün batımı"]]},{"level":"A2","title":"David The New Student 2","text":"On Tuesday, David went to the classroom. David wanted to meet a new student. The new student looked a little nervous. He showed him the classroom and introduced him friends. Soon they were talking like old friends.","tr":"Salı, David sınıfa gitti. David, yeni bir öğrenciyle tanışmak istedi. Yeni öğrenci biraz gergin görünüyordu. Ona sınıfı gösterdi ve arkadaşlarıyla tanıştırdı. Kısa süre sonra eski arkadaşlar gibi sohbet ediyorlardı.","words":[["student","öğrenci"],["nervous","gergin"],["introduce","tanıştırmak"],["soon","yakında"],["friend","arkadaş"]]},{"level":"A2","title":"David A Broken Bicycle 2","text":"On Tuesday, David went to the garage. David wanted to repair his bicycle. The front wheel was making a strange noise. His father showed him how to fix it. After that, the bicycle worked well again.","tr":"Salı, David garaja gitti. David, bisikletini tamir etmek istedi. Ön tekerlek garip bir ses çıkarıyordu. Babası ona bisikleti nasıl tamir edeceğini gösterdi. Bundan sonra bisiklet yeniden düzgün çalıştı.","words":[["broken","bozuk"],["bicycle","bisiklet"],["wheel","tekerlek"],["repair","tamir etmek"],["fix","onarmak"]]},{"level":"A2","title":"David A Quiet Café 2","text":"On Tuesday, David went to the café. David wanted to meet a friend for coffee. They chose a table by the window. They talked about a film they both liked. They agreed to watch another film together.","tr":"Salı, David kafeye gitti. David, kahve içmek için bir arkadaşıyla buluşmak istedi. Pencerenin yanındaki bir masayı seçtiler. İkisinin de beğendiği bir film hakkında konuştular. Birlikte başka bir film izlemeye karar verdiler.","words":[["quiet","sessiz"],["café","kafe"],["choose","seçmek"],["both","ikisi de"],["agree","aynı fikirde olmak"]]},{"level":"A2","title":"David The Lost Dog 2","text":"On Tuesday, David went to the street. David wanted to help a lost dog. The dog had no name tag. A kind woman called the local animal centre. The owner came and took the dog home.","tr":"Salı, David sokağa gitti. David, kaybolmuş bir köpeğe yardım etmek istedi. Köpeğin üzerinde isim etiketi yoktu. Nazik bir kadın yerel hayvan merkezini aradı. Sahibi geldi ve köpeği eve götürdü.","words":[["lost","kayıp"],["dog","köpek"],["tag","etiket"],["local","yerel"],["owner","sahip"]]},{"level":"A2","title":"David A Clean Room 2","text":"On Tuesday, David went to the bedroom. David wanted to clean his room. He put him clothes in the wardrobe. Then he cleaned the desk and opened the window. The room looked bright and tidy.","tr":"Salı, David yatak odasına gitti. David, odasını temizlemek istedi. Kıyafetlerini gardıroba yerleştirdi. Sonra masayı temizledi ve pencereyi açtı. Oda aydınlık ve düzenli görünüyordu.","words":[["clean","temizlemek"],["clothes","kıyafetler"],["wardrobe","gardırop"],["window","pencere"],["tidy","düzenli"]]},{"level":"A2","title":"David A Football Match 2","text":"On Tuesday, David went to the sports ground. David wanted to watch a football match. His favourite team played against a strong team. The match was exciting until the last minute. His team scored and won the game.","tr":"Salı, David spor sahasına gitti. David, bir futbol maçı izlemek istedi. En sevdiği takım güçlü bir takımla karşılaştı. Maç son dakikaya kadar heyecanlı geçti. Takımı gol attı ve maçı kazandı.","words":[["match","maç"],["team","takım"],["against","karşı"],["exciting","heyecanlı"],["score","gol atmak"]]},{"level":"A2","title":"David A Useful Map 2","text":"On Tuesday, David went to the city centre. David wanted to find a museum. He looked at the map on him phone. A man gave him clear directions. He arrived at the museum without trouble.","tr":"Salı, David şehir merkezine gitti. David, bir müze bulmak istedi. Telefonundaki haritaya baktı. Bir adam ona açık bir yol tarifi verdi. Müzeye sorunsuz bir şekilde ulaştı.","words":[["map","harita"],["museum","müze"],["direction","yol tarifi"],["arrive","varmak"],["trouble","sorun"]]},{"level":"A2","title":"David The Garden Flowers 2","text":"On Tuesday, David went to the garden. David wanted to plant some flowers. He chose yellow and purple flowers. He watered them every evening. After a few weeks, the garden looked beautiful.","tr":"Salı, David bahçeye gitti. David, birkaç çiçek dikmek istedi. Sarı ve mor çiçekler seçti. Onları her akşam suladı. Birkaç hafta sonra bahçe çok güzel görünüyordu.","words":[["plant","dikmek"],["flower","çiçek"],["purple","mor"],["water","sulamak"],["beautiful","güzel"]]},{"level":"A2","title":"David A Weekend Plan 2","text":"On Tuesday, David went to the town centre. David wanted to make plans for the weekend. They wrote three ideas on a piece of paper. They chose a picnic if the weather was good. Everyone was excited about the plan.","tr":"Salı, David şehir merkezine gitti. David, hafta sonu için plan yapmak istedi. Bir kâğıda üç fikir yazdılar. Hava güzel olursa pikniğe gitmeye karar verdiler. Herkes bu plan için heyecanlıydı.","words":[["weekend","hafta sonu"],["plan","plan"],["idea","fikir"],["picnic","piknik"],["excited","heyecanlı"]]},{"level":"A2","title":"Mia At the Market 3","text":"On Wednesday, Mia went to the market. Mia wanted to buy fresh apples. She checked the prices and chose the red apples. The seller smiled and gave her a small bag. She was happy with her shopping.","tr":"Çarşamba, Mia pazara gitti. Mia, taze elma almak istedi. Elmaların fiyatlarını kontrol etti ve kırmızı olanları seçti. Satıcı gülümsedi ve ona küçük bir poşet verdi. Alışverişinden memnun kaldı.","words":[["market","pazar"],["price","fiyat"],["seller","satıcı"],["fresh","taze"],["choose","seçmek"]]},{"level":"A2","title":"Mia A Rainy Afternoon 3","text":"On Wednesday, Mia went to the library. Mia wanted to borrow a book. She walked slowly because the streets were wet. Inside, she found an interesting story. She read the first pages on the bus home.","tr":"Çarşamba, Mia kütüphaneye gitti. Mia, bir kitap ödünç almak istedi. Sokaklar ıslak olduğu için yavaş yürüdü. İçeride ilginç bir hikâye buldu. Eve dönerken otobüste kitabın ilk sayfalarını okudu.","words":[["rainy","yağmurlu"],["borrow","ödünç almak"],["wet","ıslak"],["inside","içeride"],["page","sayfa"]]},{"level":"A2","title":"Mia A New Recipe 3","text":"On Wednesday, Mia went to the kitchen. Mia wanted to cook a new meal. She followed the recipe step by step. Her brother helped her cut the vegetables. The meal tasted better than they expected.","tr":"Çarşamba, Mia mutfağa gitti. Mia, yeni bir yemek pişirmek istedi. Tarifi adım adım uyguladı. Erkek kardeşi sebzeleri doğramasına yardım etti. Yemek, beklediklerinden daha lezzetli oldu.","words":[["recipe","tarif"],["meal","yemek"],["step","adım"],["vegetable","sebze"],["taste","tadı olmak"]]},{"level":"A2","title":"Mia The Missing Key 3","text":"On Wednesday, Mia went to the garden. Mia wanted to look for her key. She checked her bag and her coat pockets. Then she saw the key near a flower pot. She was glad because she could go out.","tr":"Çarşamba, Mia bahçeye gitti. Mia, anahtarını aramak istedi. Çantasını ve montunun ceplerini kontrol etti. Sonra anahtarı bir saksının yanında gördü. Dışarı çıkabileceği için sevindi.","words":[["missing","kayıp"],["key","anahtar"],["pocket","cep"],["near","yanında"],["glad","memnun"]]},{"level":"A2","title":"Mia A Visit to Grandma 3","text":"On Wednesday, Mia went to the grandmother's house. Mia wanted to visit her grandmother. They talked about school and family news. She made tea and brought homemade cake. She promised to visit again soon.","tr":"Çarşamba, Mia büyükannesinin evine gitti. Mia, büyükannesini ziyaret etmek istedi. Okul ve ailedeki gelişmeler hakkında konuştular. Büyükannesi çay hazırladı ve ev yapımı kek getirdi. Yakında tekrar ziyaret edeceğine söz verdi.","words":[["visit","ziyaret etmek"],["news","haber"],["homemade","ev yapımı"],["promise","söz vermek"],["again","tekrar"]]},{"level":"A2","title":"Mia The Bus Journey 3","text":"On Wednesday, Mia went to the bus stop. Mia wanted to take the bus to town. The bus arrived a few minutes late. She found a seat next to the window. She enjoyed looking at the shops outside.","tr":"Çarşamba, Mia otobüs durağına gitti. Mia, kasabaya otobüsle gitmek istedi. Otobüs birkaç dakika gecikti. Pencerenin yanında bir koltuk buldu. Dışarıdaki dükkânlara bakmaktan keyif aldı.","words":[["journey","yolculuk"],["arrive","varmak"],["late","geç"],["seat","koltuk"],["outside","dışarıda"]]},{"level":"A2","title":"Mia A Helpful Neighbour 3","text":"On Wednesday, Mia went to the neighbour's home. Mia wanted to help with a heavy box. The box was full of books. They carried it carefully upstairs. The neighbour thanked her with a warm smile.","tr":"Çarşamba, Mia komşusunun evine gitti. Mia, ağır bir kutuyu taşımaya yardım etmek istedi. Kutu kitaplarla doluydu. Kutuyu dikkatlice üst kata taşıdılar. Komşusu ona içten bir gülümsemeyle teşekkür etti.","words":[["neighbour","komşu"],["heavy","ağır"],["full","dolu"],["carefully","dikkatlice"],["thank","teşekkür etmek"]]},{"level":"A2","title":"Mia At the Park 3","text":"On Wednesday, Mia went to the park. Mia wanted to take a long walk. The weather was cool but sunny. She watched children play near the trees. She returned home feeling relaxed.","tr":"Çarşamba, Mia parka gitti. Mia, uzun bir yürüyüş yapmak istedi. Hava serin ama güneşliydi. Ağaçların yakınında oynayan çocukları izledi. Rahatlamış hissederek eve döndü.","words":[["park","park"],["weather","hava"],["sunny","güneşli"],["watch","izlemek"],["relaxed","rahatlamış"]]},{"level":"A2","title":"Mia A Small Birthday Party 3","text":"On Wednesday, Mia went to the friend's house. Mia wanted to go to a birthday party. There were colourful balloons in the room. Everyone sang and shared a large cake. It was a lovely evening.","tr":"Çarşamba, Mia arkadaşının evine gitti. Mia, doğum günü partisine gitmek istedi. Odada rengârenk balonlar vardı. Herkes şarkı söyledi ve büyük pastayı paylaştı. Çok güzel bir akşam geçirdiler.","words":[["birthday","doğum günü"],["party","parti"],["balloon","balon"],["share","paylaşmak"],["lovely","hoş"]]},{"level":"A2","title":"Mia The Early Train 3","text":"On Wednesday, Mia went to the train station. Mia wanted to catch an early train. She left home before sunrise. She bought a ticket and waited on the platform. The train journey was quiet and comfortable.","tr":"Çarşamba, Mia tren istasyonuna gitti. Mia, erken trene yetişmek istedi. Güneş doğmadan evden çıktı. Bir bilet aldı ve peronda bekledi. Tren yolculuğu sakin ve rahattı.","words":[["early","erken"],["sunrise","gün doğumu"],["ticket","bilet"],["platform","peron"],["comfortable","rahat"]]},{"level":"A2","title":"Mia A Day at the Beach 3","text":"On Wednesday, Mia went to the beach. Mia wanted to spend the day by the sea. They took sandwiches and cold water. The children built a sandcastle. They watched the sunset before going home.","tr":"Çarşamba, Mia sahile gitti. Mia, günü deniz kenarında geçirmek istedi. Yanlarına sandviç ve soğuk su aldılar. Çocuklar kumdan kale yaptı. Eve gitmeden önce gün batımını izlediler.","words":[["beach","sahil"],["sea","deniz"],["sandwich","sandviç"],["sandcastle","kumdan kale"],["sunset","gün batımı"]]},{"level":"A2","title":"Mia The New Student 3","text":"On Wednesday, Mia went to the classroom. Mia wanted to meet a new student. The new student looked a little nervous. She showed her the classroom and introduced her friends. Soon they were talking like old friends.","tr":"Çarşamba, Mia sınıfa gitti. Mia, yeni bir öğrenciyle tanışmak istedi. Yeni öğrenci biraz gergin görünüyordu. Ona sınıfı gösterdi ve arkadaşlarıyla tanıştırdı. Kısa süre sonra eski arkadaşlar gibi sohbet ediyorlardı.","words":[["student","öğrenci"],["nervous","gergin"],["introduce","tanıştırmak"],["soon","yakında"],["friend","arkadaş"]]},{"level":"A2","title":"Mia A Broken Bicycle 3","text":"On Wednesday, Mia went to the garage. Mia wanted to repair her bicycle. The front wheel was making a strange noise. His father showed her how to fix it. After that, the bicycle worked well again.","tr":"Çarşamba, Mia garaja gitti. Mia, bisikletini tamir etmek istedi. Ön tekerlek garip bir ses çıkarıyordu. Babası ona bisikleti nasıl tamir edeceğini gösterdi. Bundan sonra bisiklet yeniden düzgün çalıştı.","words":[["broken","bozuk"],["bicycle","bisiklet"],["wheel","tekerlek"],["repair","tamir etmek"],["fix","onarmak"]]},{"level":"A2","title":"Mia A Quiet Café 3","text":"On Wednesday, Mia went to the café. Mia wanted to meet a friend for coffee. They chose a table by the window. They talked about a film they both liked. They agreed to watch another film together.","tr":"Çarşamba, Mia kafeye gitti. Mia, kahve içmek için bir arkadaşıyla buluşmak istedi. Pencerenin yanındaki bir masayı seçtiler. İkisinin de beğendiği bir film hakkında konuştular. Birlikte başka bir film izlemeye karar verdiler.","words":[["quiet","sessiz"],["café","kafe"],["choose","seçmek"],["both","ikisi de"],["agree","aynı fikirde olmak"]]},{"level":"A2","title":"Mia The Lost Dog 3","text":"On Wednesday, Mia went to the street. Mia wanted to help a lost dog. The dog had no name tag. A kind woman called the local animal centre. The owner came and took the dog home.","tr":"Çarşamba, Mia sokağa gitti. Mia, kaybolmuş bir köpeğe yardım etmek istedi. Köpeğin üzerinde isim etiketi yoktu. Nazik bir kadın yerel hayvan merkezini aradı. Sahibi geldi ve köpeği eve götürdü.","words":[["lost","kayıp"],["dog","köpek"],["tag","etiket"],["local","yerel"],["owner","sahip"]]},{"level":"A2","title":"Mia A Clean Room 3","text":"On Wednesday, Mia went to the bedroom. Mia wanted to clean her room. She put her clothes in the wardrobe. Then she cleaned the desk and opened the window. The room looked bright and tidy.","tr":"Çarşamba, Mia yatak odasına gitti. Mia, odasını temizlemek istedi. Kıyafetlerini gardıroba yerleştirdi. Sonra masayı temizledi ve pencereyi açtı. Oda aydınlık ve düzenli görünüyordu.","words":[["clean","temizlemek"],["clothes","kıyafetler"],["wardrobe","gardırop"],["window","pencere"],["tidy","düzenli"]]},{"level":"A2","title":"Mia A Football Match 3","text":"On Wednesday, Mia went to the sports ground. Mia wanted to watch a football match. His favourite team played against a strong team. The match was exciting until the last minute. His team scored and won the game.","tr":"Çarşamba, Mia spor sahasına gitti. Mia, bir futbol maçı izlemek istedi. En sevdiği takım güçlü bir takımla karşılaştı. Maç son dakikaya kadar heyecanlı geçti. Takımı gol attı ve maçı kazandı.","words":[["match","maç"],["team","takım"],["against","karşı"],["exciting","heyecanlı"],["score","gol atmak"]]},{"level":"A2","title":"Mia A Useful Map 3","text":"On Wednesday, Mia went to the city centre. Mia wanted to find a museum. She looked at the map on her phone. A man gave her clear directions. She arrived at the museum without trouble.","tr":"Çarşamba, Mia şehir merkezine gitti. Mia, bir müze bulmak istedi. Telefonundaki haritaya baktı. Bir adam ona açık bir yol tarifi verdi. Müzeye sorunsuz bir şekilde ulaştı.","words":[["map","harita"],["museum","müze"],["direction","yol tarifi"],["arrive","varmak"],["trouble","sorun"]]},{"level":"A2","title":"Mia The Garden Flowers 3","text":"On Wednesday, Mia went to the garden. Mia wanted to plant some flowers. She chose yellow and purple flowers. She watered them every evening. After a few weeks, the garden looked beautiful.","tr":"Çarşamba, Mia bahçeye gitti. Mia, birkaç çiçek dikmek istedi. Sarı ve mor çiçekler seçti. Onları her akşam suladı. Birkaç hafta sonra bahçe çok güzel görünüyordu.","words":[["plant","dikmek"],["flower","çiçek"],["purple","mor"],["water","sulamak"],["beautiful","güzel"]]},{"level":"A2","title":"Mia A Weekend Plan 3","text":"On Wednesday, Mia went to the town centre. Mia wanted to make plans for the weekend. They wrote three ideas on a piece of paper. They chose a picnic if the weather was good. Everyone was excited about the plan.","tr":"Çarşamba, Mia şehir merkezine gitti. Mia, hafta sonu için plan yapmak istedi. Bir kâğıda üç fikir yazdılar. Hava güzel olursa pikniğe gitmeye karar verdiler. Herkes bu plan için heyecanlıydı.","words":[["weekend","hafta sonu"],["plan","plan"],["idea","fikir"],["picnic","piknik"],["excited","heyecanlı"]]},{"level":"A2","title":"Leo At the Market 4","text":"On Thursday, Leo went to the market. Leo wanted to buy fresh apples. He checked the prices and chose the red apples. The seller smiled and gave him a small bag. He was happy with him shopping.","tr":"Perşembe, Leo pazara gitti. Leo, taze elma almak istedi. Elmaların fiyatlarını kontrol etti ve kırmızı olanları seçti. Satıcı gülümsedi ve ona küçük bir poşet verdi. Alışverişinden memnun kaldı.","words":[["market","pazar"],["price","fiyat"],["seller","satıcı"],["fresh","taze"],["choose","seçmek"]]},{"level":"A2","title":"Leo A Rainy Afternoon 4","text":"On Thursday, Leo went to the library. Leo wanted to borrow a book. He walked slowly because the streets were wet. Inside, he found an interesting story. He read the first pages on the bus home.","tr":"Perşembe, Leo kütüphaneye gitti. Leo, bir kitap ödünç almak istedi. Sokaklar ıslak olduğu için yavaş yürüdü. İçeride ilginç bir hikâye buldu. Eve dönerken otobüste kitabın ilk sayfalarını okudu.","words":[["rainy","yağmurlu"],["borrow","ödünç almak"],["wet","ıslak"],["inside","içeride"],["page","sayfa"]]},{"level":"A2","title":"Leo A New Recipe 4","text":"On Thursday, Leo went to the kitchen. Leo wanted to cook a new meal. He followed the recipe step by step. Her brother helped him cut the vegetables. The meal tasted better than they expected.","tr":"Perşembe, Leo mutfağa gitti. Leo, yeni bir yemek pişirmek istedi. Tarifi adım adım uyguladı. Erkek kardeşi sebzeleri doğramasına yardım etti. Yemek, beklediklerinden daha lezzetli oldu.","words":[["recipe","tarif"],["meal","yemek"],["step","adım"],["vegetable","sebze"],["taste","tadı olmak"]]},{"level":"A2","title":"Leo The Missing Key 4","text":"On Thursday, Leo went to the garden. Leo wanted to look for his key. He checked his bag and his coat pockets. Then he saw the key near a flower pot. He was glad because he could go out.","tr":"Perşembe, Leo bahçeye gitti. Leo, anahtarını aramak istedi. Çantasını ve montunun ceplerini kontrol etti. Sonra anahtarı bir saksının yanında gördü. Dışarı çıkabileceği için sevindi.","words":[["missing","kayıp"],["key","anahtar"],["pocket","cep"],["near","yanında"],["glad","memnun"]]},{"level":"A2","title":"Leo A Visit to Grandma 4","text":"On Thursday, Leo went to the grandmother's house. Leo wanted to visit his grandmother. They talked about school and family news. He made tea and brought homemade cake. He promised to visit again soon.","tr":"Perşembe, Leo büyükannesinin evine gitti. Leo, büyükannesini ziyaret etmek istedi. Okul ve ailedeki gelişmeler hakkında konuştular. Büyükannesi çay hazırladı ve ev yapımı kek getirdi. Yakında tekrar ziyaret edeceğine söz verdi.","words":[["visit","ziyaret etmek"],["news","haber"],["homemade","ev yapımı"],["promise","söz vermek"],["again","tekrar"]]},{"level":"A2","title":"Leo The Bus Journey 4","text":"On Thursday, Leo went to the bus stop. Leo wanted to take the bus to town. The bus arrived a few minutes late. He found a seat next to the window. He enjoyed looking at the shops outside.","tr":"Perşembe, Leo otobüs durağına gitti. Leo, kasabaya otobüsle gitmek istedi. Otobüs birkaç dakika gecikti. Pencerenin yanında bir koltuk buldu. Dışarıdaki dükkânlara bakmaktan keyif aldı.","words":[["journey","yolculuk"],["arrive","varmak"],["late","geç"],["seat","koltuk"],["outside","dışarıda"]]},{"level":"A2","title":"Leo A Helpful Neighbour 4","text":"On Thursday, Leo went to the neighbour's home. Leo wanted to help with a heavy box. The box was full of books. They carried it carefully upstairs. The neighbour thanked him with a warm smile.","tr":"Perşembe, Leo komşusunun evine gitti. Leo, ağır bir kutuyu taşımaya yardım etmek istedi. Kutu kitaplarla doluydu. Kutuyu dikkatlice üst kata taşıdılar. Komşusu ona içten bir gülümsemeyle teşekkür etti.","words":[["neighbour","komşu"],["heavy","ağır"],["full","dolu"],["carefully","dikkatlice"],["thank","teşekkür etmek"]]},{"level":"A2","title":"Leo At the Park 4","text":"On Thursday, Leo went to the park. Leo wanted to take a long walk. The weather was cool but sunny. He watched children play near the trees. He returned home feeling relaxed.","tr":"Perşembe, Leo parka gitti. Leo, uzun bir yürüyüş yapmak istedi. Hava serin ama güneşliydi. Ağaçların yakınında oynayan çocukları izledi. Rahatlamış hissederek eve döndü.","words":[["park","park"],["weather","hava"],["sunny","güneşli"],["watch","izlemek"],["relaxed","rahatlamış"]]},{"level":"A2","title":"Leo A Small Birthday Party 4","text":"On Thursday, Leo went to the friend's house. Leo wanted to go to a birthday party. There were colourful balloons in the room. Everyone sang and shared a large cake. It was a lovely evening.","tr":"Perşembe, Leo arkadaşının evine gitti. Leo, doğum günü partisine gitmek istedi. Odada rengârenk balonlar vardı. Herkes şarkı söyledi ve büyük pastayı paylaştı. Çok güzel bir akşam geçirdiler.","words":[["birthday","doğum günü"],["party","parti"],["balloon","balon"],["share","paylaşmak"],["lovely","hoş"]]},{"level":"A2","title":"Leo The Early Train 4","text":"On Thursday, Leo went to the train station. Leo wanted to catch an early train. He left home before sunrise. He bought a ticket and waited on the platform. The train journey was quiet and comfortable.","tr":"Perşembe, Leo tren istasyonuna gitti. Leo, erken trene yetişmek istedi. Güneş doğmadan evden çıktı. Bir bilet aldı ve peronda bekledi. Tren yolculuğu sakin ve rahattı.","words":[["early","erken"],["sunrise","gün doğumu"],["ticket","bilet"],["platform","peron"],["comfortable","rahat"]]},{"level":"A2","title":"Leo A Day at the Beach 4","text":"On Thursday, Leo went to the beach. Leo wanted to spend the day by the sea. They took sandwiches and cold water. The children built a sandcastle. They watched the sunset before going home.","tr":"Perşembe, Leo sahile gitti. Leo, günü deniz kenarında geçirmek istedi. Yanlarına sandviç ve soğuk su aldılar. Çocuklar kumdan kale yaptı. Eve gitmeden önce gün batımını izlediler.","words":[["beach","sahil"],["sea","deniz"],["sandwich","sandviç"],["sandcastle","kumdan kale"],["sunset","gün batımı"]]},{"level":"A2","title":"Leo The New Student 4","text":"On Thursday, Leo went to the classroom. Leo wanted to meet a new student. The new student looked a little nervous. He showed him the classroom and introduced him friends. Soon they were talking like old friends.","tr":"Perşembe, Leo sınıfa gitti. Leo, yeni bir öğrenciyle tanışmak istedi. Yeni öğrenci biraz gergin görünüyordu. Ona sınıfı gösterdi ve arkadaşlarıyla tanıştırdı. Kısa süre sonra eski arkadaşlar gibi sohbet ediyorlardı.","words":[["student","öğrenci"],["nervous","gergin"],["introduce","tanıştırmak"],["soon","yakında"],["friend","arkadaş"]]},{"level":"A2","title":"Leo A Broken Bicycle 4","text":"On Thursday, Leo went to the garage. Leo wanted to repair his bicycle. The front wheel was making a strange noise. His father showed him how to fix it. After that, the bicycle worked well again.","tr":"Perşembe, Leo garaja gitti. Leo, bisikletini tamir etmek istedi. Ön tekerlek garip bir ses çıkarıyordu. Babası ona bisikleti nasıl tamir edeceğini gösterdi. Bundan sonra bisiklet yeniden düzgün çalıştı.","words":[["broken","bozuk"],["bicycle","bisiklet"],["wheel","tekerlek"],["repair","tamir etmek"],["fix","onarmak"]]},{"level":"A2","title":"Leo A Quiet Café 4","text":"On Thursday, Leo went to the café. Leo wanted to meet a friend for coffee. They chose a table by the window. They talked about a film they both liked. They agreed to watch another film together.","tr":"Perşembe, Leo kafeye gitti. Leo, kahve içmek için bir arkadaşıyla buluşmak istedi. Pencerenin yanındaki bir masayı seçtiler. İkisinin de beğendiği bir film hakkında konuştular. Birlikte başka bir film izlemeye karar verdiler.","words":[["quiet","sessiz"],["café","kafe"],["choose","seçmek"],["both","ikisi de"],["agree","aynı fikirde olmak"]]},{"level":"A2","title":"Leo The Lost Dog 4","text":"On Thursday, Leo went to the street. Leo wanted to help a lost dog. The dog had no name tag. A kind woman called the local animal centre. The owner came and took the dog home.","tr":"Perşembe, Leo sokağa gitti. Leo, kaybolmuş bir köpeğe yardım etmek istedi. Köpeğin üzerinde isim etiketi yoktu. Nazik bir kadın yerel hayvan merkezini aradı. Sahibi geldi ve köpeği eve götürdü.","words":[["lost","kayıp"],["dog","köpek"],["tag","etiket"],["local","yerel"],["owner","sahip"]]},{"level":"A2","title":"Leo A Clean Room 4","text":"On Thursday, Leo went to the bedroom. Leo wanted to clean his room. He put him clothes in the wardrobe. Then he cleaned the desk and opened the window. The room looked bright and tidy.","tr":"Perşembe, Leo yatak odasına gitti. Leo, odasını temizlemek istedi. Kıyafetlerini gardıroba yerleştirdi. Sonra masayı temizledi ve pencereyi açtı. Oda aydınlık ve düzenli görünüyordu.","words":[["clean","temizlemek"],["clothes","kıyafetler"],["wardrobe","gardırop"],["window","pencere"],["tidy","düzenli"]]},{"level":"A2","title":"Leo A Football Match 4","text":"On Thursday, Leo went to the sports ground. Leo wanted to watch a football match. His favourite team played against a strong team. The match was exciting until the last minute. His team scored and won the game.","tr":"Perşembe, Leo spor sahasına gitti. Leo, bir futbol maçı izlemek istedi. En sevdiği takım güçlü bir takımla karşılaştı. Maç son dakikaya kadar heyecanlı geçti. Takımı gol attı ve maçı kazandı.","words":[["match","maç"],["team","takım"],["against","karşı"],["exciting","heyecanlı"],["score","gol atmak"]]},{"level":"A2","title":"Leo A Useful Map 4","text":"On Thursday, Leo went to the city centre. Leo wanted to find a museum. He looked at the map on him phone. A man gave him clear directions. He arrived at the museum without trouble.","tr":"Perşembe, Leo şehir merkezine gitti. Leo, bir müze bulmak istedi. Telefonundaki haritaya baktı. Bir adam ona açık bir yol tarifi verdi. Müzeye sorunsuz bir şekilde ulaştı.","words":[["map","harita"],["museum","müze"],["direction","yol tarifi"],["arrive","varmak"],["trouble","sorun"]]},{"level":"A2","title":"Leo The Garden Flowers 4","text":"On Thursday, Leo went to the garden. Leo wanted to plant some flowers. He chose yellow and purple flowers. He watered them every evening. After a few weeks, the garden looked beautiful.","tr":"Perşembe, Leo bahçeye gitti. Leo, birkaç çiçek dikmek istedi. Sarı ve mor çiçekler seçti. Onları her akşam suladı. Birkaç hafta sonra bahçe çok güzel görünüyordu.","words":[["plant","dikmek"],["flower","çiçek"],["purple","mor"],["water","sulamak"],["beautiful","güzel"]]},{"level":"A2","title":"Leo A Weekend Plan 4","text":"On Thursday, Leo went to the town centre. Leo wanted to make plans for the weekend. They wrote three ideas on a piece of paper. They chose a picnic if the weather was good. Everyone was excited about the plan.","tr":"Perşembe, Leo şehir merkezine gitti. Leo, hafta sonu için plan yapmak istedi. Bir kâğıda üç fikir yazdılar. Hava güzel olursa pikniğe gitmeye karar verdiler. Herkes bu plan için heyecanlıydı.","words":[["weekend","hafta sonu"],["plan","plan"],["idea","fikir"],["picnic","piknik"],["excited","heyecanlı"]]},{"level":"A2","title":"Sara At the Market 5","text":"On Friday, Sara went to the market. Sara wanted to buy fresh apples. She checked the prices and chose the red apples. The seller smiled and gave her a small bag. She was happy with her shopping.","tr":"Cuma, Sara pazara gitti. Sara, taze elma almak istedi. Elmaların fiyatlarını kontrol etti ve kırmızı olanları seçti. Satıcı gülümsedi ve ona küçük bir poşet verdi. Alışverişinden memnun kaldı.","words":[["market","pazar"],["price","fiyat"],["seller","satıcı"],["fresh","taze"],["choose","seçmek"]]},{"level":"A2","title":"Sara A Rainy Afternoon 5","text":"On Friday, Sara went to the library. Sara wanted to borrow a book. She walked slowly because the streets were wet. Inside, she found an interesting story. She read the first pages on the bus home.","tr":"Cuma, Sara kütüphaneye gitti. Sara, bir kitap ödünç almak istedi. Sokaklar ıslak olduğu için yavaş yürüdü. İçeride ilginç bir hikâye buldu. Eve dönerken otobüste kitabın ilk sayfalarını okudu.","words":[["rainy","yağmurlu"],["borrow","ödünç almak"],["wet","ıslak"],["inside","içeride"],["page","sayfa"]]},{"level":"A2","title":"Sara A New Recipe 5","text":"On Friday, Sara went to the kitchen. Sara wanted to cook a new meal. She followed the recipe step by step. Her brother helped her cut the vegetables. The meal tasted better than they expected.","tr":"Cuma, Sara mutfağa gitti. Sara, yeni bir yemek pişirmek istedi. Tarifi adım adım uyguladı. Erkek kardeşi sebzeleri doğramasına yardım etti. Yemek, beklediklerinden daha lezzetli oldu.","words":[["recipe","tarif"],["meal","yemek"],["step","adım"],["vegetable","sebze"],["taste","tadı olmak"]]},{"level":"A2","title":"Sara The Missing Key 5","text":"On Friday, Sara went to the garden. Sara wanted to look for her key. She checked her bag and her coat pockets. Then she saw the key near a flower pot. She was glad because she could go out.","tr":"Cuma, Sara bahçeye gitti. Sara, anahtarını aramak istedi. Çantasını ve montunun ceplerini kontrol etti. Sonra anahtarı bir saksının yanında gördü. Dışarı çıkabileceği için sevindi.","words":[["missing","kayıp"],["key","anahtar"],["pocket","cep"],["near","yanında"],["glad","memnun"]]},{"level":"A2","title":"Sara A Visit to Grandma 5","text":"On Friday, Sara went to the grandmother's house. Sara wanted to visit her grandmother. They talked about school and family news. She made tea and brought homemade cake. She promised to visit again soon.","tr":"Cuma, Sara büyükannesinin evine gitti. Sara, büyükannesini ziyaret etmek istedi. Okul ve ailedeki gelişmeler hakkında konuştular. Büyükannesi çay hazırladı ve ev yapımı kek getirdi. Yakında tekrar ziyaret edeceğine söz verdi.","words":[["visit","ziyaret etmek"],["news","haber"],["homemade","ev yapımı"],["promise","söz vermek"],["again","tekrar"]]},{"level":"A2","title":"Sara The Bus Journey 5","text":"On Friday, Sara went to the bus stop. Sara wanted to take the bus to town. The bus arrived a few minutes late. She found a seat next to the window. She enjoyed looking at the shops outside.","tr":"Cuma, Sara otobüs durağına gitti. Sara, kasabaya otobüsle gitmek istedi. Otobüs birkaç dakika gecikti. Pencerenin yanında bir koltuk buldu. Dışarıdaki dükkânlara bakmaktan keyif aldı.","words":[["journey","yolculuk"],["arrive","varmak"],["late","geç"],["seat","koltuk"],["outside","dışarıda"]]},{"level":"A2","title":"Sara A Helpful Neighbour 5","text":"On Friday, Sara went to the neighbour's home. Sara wanted to help with a heavy box. The box was full of books. They carried it carefully upstairs. The neighbour thanked her with a warm smile.","tr":"Cuma, Sara komşusunun evine gitti. Sara, ağır bir kutuyu taşımaya yardım etmek istedi. Kutu kitaplarla doluydu. Kutuyu dikkatlice üst kata taşıdılar. Komşusu ona içten bir gülümsemeyle teşekkür etti.","words":[["neighbour","komşu"],["heavy","ağır"],["full","dolu"],["carefully","dikkatlice"],["thank","teşekkür etmek"]]},{"level":"A2","title":"Sara At the Park 5","text":"On Friday, Sara went to the park. Sara wanted to take a long walk. The weather was cool but sunny. She watched children play near the trees. She returned home feeling relaxed.","tr":"Cuma, Sara parka gitti. Sara, uzun bir yürüyüş yapmak istedi. Hava serin ama güneşliydi. Ağaçların yakınında oynayan çocukları izledi. Rahatlamış hissederek eve döndü.","words":[["park","park"],["weather","hava"],["sunny","güneşli"],["watch","izlemek"],["relaxed","rahatlamış"]]},{"level":"A2","title":"Sara A Small Birthday Party 5","text":"On Friday, Sara went to the friend's house. Sara wanted to go to a birthday party. There were colourful balloons in the room. Everyone sang and shared a large cake. It was a lovely evening.","tr":"Cuma, Sara arkadaşının evine gitti. Sara, doğum günü partisine gitmek istedi. Odada rengârenk balonlar vardı. Herkes şarkı söyledi ve büyük pastayı paylaştı. Çok güzel bir akşam geçirdiler.","words":[["birthday","doğum günü"],["party","parti"],["balloon","balon"],["share","paylaşmak"],["lovely","hoş"]]},{"level":"A2","title":"Sara The Early Train 5","text":"On Friday, Sara went to the train station. Sara wanted to catch an early train. She left home before sunrise. She bought a ticket and waited on the platform. The train journey was quiet and comfortable.","tr":"Cuma, Sara tren istasyonuna gitti. Sara, erken trene yetişmek istedi. Güneş doğmadan evden çıktı. Bir bilet aldı ve peronda bekledi. Tren yolculuğu sakin ve rahattı.","words":[["early","erken"],["sunrise","gün doğumu"],["ticket","bilet"],["platform","peron"],["comfortable","rahat"]]},{"level":"A2","title":"Sara A Day at the Beach 5","text":"On Friday, Sara went to the beach. Sara wanted to spend the day by the sea. They took sandwiches and cold water. The children built a sandcastle. They watched the sunset before going home.","tr":"Cuma, Sara sahile gitti. Sara, günü deniz kenarında geçirmek istedi. Yanlarına sandviç ve soğuk su aldılar. Çocuklar kumdan kale yaptı. Eve gitmeden önce gün batımını izlediler.","words":[["beach","sahil"],["sea","deniz"],["sandwich","sandviç"],["sandcastle","kumdan kale"],["sunset","gün batımı"]]},{"level":"A2","title":"Sara The New Student 5","text":"On Friday, Sara went to the classroom. Sara wanted to meet a new student. The new student looked a little nervous. She showed her the classroom and introduced her friends. Soon they were talking like old friends.","tr":"Cuma, Sara sınıfa gitti. Sara, yeni bir öğrenciyle tanışmak istedi. Yeni öğrenci biraz gergin görünüyordu. Ona sınıfı gösterdi ve arkadaşlarıyla tanıştırdı. Kısa süre sonra eski arkadaşlar gibi sohbet ediyorlardı.","words":[["student","öğrenci"],["nervous","gergin"],["introduce","tanıştırmak"],["soon","yakında"],["friend","arkadaş"]]},{"level":"A2","title":"Sara A Broken Bicycle 5","text":"On Friday, Sara went to the garage. Sara wanted to repair her bicycle. The front wheel was making a strange noise. His father showed her how to fix it. After that, the bicycle worked well again.","tr":"Cuma, Sara garaja gitti. Sara, bisikletini tamir etmek istedi. Ön tekerlek garip bir ses çıkarıyordu. Babası ona bisikleti nasıl tamir edeceğini gösterdi. Bundan sonra bisiklet yeniden düzgün çalıştı.","words":[["broken","bozuk"],["bicycle","bisiklet"],["wheel","tekerlek"],["repair","tamir etmek"],["fix","onarmak"]]},{"level":"A2","title":"Sara A Quiet Café 5","text":"On Friday, Sara went to the café. Sara wanted to meet a friend for coffee. They chose a table by the window. They talked about a film they both liked. They agreed to watch another film together.","tr":"Cuma, Sara kafeye gitti. Sara, kahve içmek için bir arkadaşıyla buluşmak istedi. Pencerenin yanındaki bir masayı seçtiler. İkisinin de beğendiği bir film hakkında konuştular. Birlikte başka bir film izlemeye karar verdiler.","words":[["quiet","sessiz"],["café","kafe"],["choose","seçmek"],["both","ikisi de"],["agree","aynı fikirde olmak"]]},{"level":"A2","title":"Sara The Lost Dog 5","text":"On Friday, Sara went to the street. Sara wanted to help a lost dog. The dog had no name tag. A kind woman called the local animal centre. The owner came and took the dog home.","tr":"Cuma, Sara sokağa gitti. Sara, kaybolmuş bir köpeğe yardım etmek istedi. Köpeğin üzerinde isim etiketi yoktu. Nazik bir kadın yerel hayvan merkezini aradı. Sahibi geldi ve köpeği eve götürdü.","words":[["lost","kayıp"],["dog","köpek"],["tag","etiket"],["local","yerel"],["owner","sahip"]]},{"level":"A2","title":"Sara A Clean Room 5","text":"On Friday, Sara went to the bedroom. Sara wanted to clean her room. She put her clothes in the wardrobe. Then she cleaned the desk and opened the window. The room looked bright and tidy.","tr":"Cuma, Sara yatak odasına gitti. Sara, odasını temizlemek istedi. Kıyafetlerini gardıroba yerleştirdi. Sonra masayı temizledi ve pencereyi açtı. Oda aydınlık ve düzenli görünüyordu.","words":[["clean","temizlemek"],["clothes","kıyafetler"],["wardrobe","gardırop"],["window","pencere"],["tidy","düzenli"]]},{"level":"A2","title":"Sara A Football Match 5","text":"On Friday, Sara went to the sports ground. Sara wanted to watch a football match. His favourite team played against a strong team. The match was exciting until the last minute. His team scored and won the game.","tr":"Cuma, Sara spor sahasına gitti. Sara, bir futbol maçı izlemek istedi. En sevdiği takım güçlü bir takımla karşılaştı. Maç son dakikaya kadar heyecanlı geçti. Takımı gol attı ve maçı kazandı.","words":[["match","maç"],["team","takım"],["against","karşı"],["exciting","heyecanlı"],["score","gol atmak"]]},{"level":"A2","title":"Sara A Useful Map 5","text":"On Friday, Sara went to the city centre. Sara wanted to find a museum. She looked at the map on her phone. A man gave her clear directions. She arrived at the museum without trouble.","tr":"Cuma, Sara şehir merkezine gitti. Sara, bir müze bulmak istedi. Telefonundaki haritaya baktı. Bir adam ona açık bir yol tarifi verdi. Müzeye sorunsuz bir şekilde ulaştı.","words":[["map","harita"],["museum","müze"],["direction","yol tarifi"],["arrive","varmak"],["trouble","sorun"]]},{"level":"A2","title":"Sara The Garden Flowers 5","text":"On Friday, Sara went to the garden. Sara wanted to plant some flowers. She chose yellow and purple flowers. She watered them every evening. After a few weeks, the garden looked beautiful.","tr":"Cuma, Sara bahçeye gitti. Sara, birkaç çiçek dikmek istedi. Sarı ve mor çiçekler seçti. Onları her akşam suladı. Birkaç hafta sonra bahçe çok güzel görünüyordu.","words":[["plant","dikmek"],["flower","çiçek"],["purple","mor"],["water","sulamak"],["beautiful","güzel"]]},{"level":"A2","title":"Sara A Weekend Plan 5","text":"On Friday, Sara went to the town centre. Sara wanted to make plans for the weekend. They wrote three ideas on a piece of paper. They chose a picnic if the weather was good. Everyone was excited about the plan.","tr":"Cuma, Sara şehir merkezine gitti. Sara, hafta sonu için plan yapmak istedi. Bir kâğıda üç fikir yazdılar. Hava güzel olursa pikniğe gitmeye karar verdiler. Herkes bu plan için heyecanlıydı.","words":[["weekend","hafta sonu"],["plan","plan"],["idea","fikir"],["picnic","piknik"],["excited","heyecanlı"]]},{"level":"A2","title":"Tom At the Market 6","text":"On Saturday, Tom went to the market. Tom wanted to buy fresh apples. He checked the prices and chose the red apples. The seller smiled and gave him a small bag. He was happy with him shopping.","tr":"Cumartesi, Tom pazara gitti. Tom, taze elma almak istedi. Elmaların fiyatlarını kontrol etti ve kırmızı olanları seçti. Satıcı gülümsedi ve ona küçük bir poşet verdi. Alışverişinden memnun kaldı.","words":[["market","pazar"],["price","fiyat"],["seller","satıcı"],["fresh","taze"],["choose","seçmek"]]},{"level":"A2","title":"Tom A Rainy Afternoon 6","text":"On Saturday, Tom went to the library. Tom wanted to borrow a book. He walked slowly because the streets were wet. Inside, he found an interesting story. He read the first pages on the bus home.","tr":"Cumartesi, Tom kütüphaneye gitti. Tom, bir kitap ödünç almak istedi. Sokaklar ıslak olduğu için yavaş yürüdü. İçeride ilginç bir hikâye buldu. Eve dönerken otobüste kitabın ilk sayfalarını okudu.","words":[["rainy","yağmurlu"],["borrow","ödünç almak"],["wet","ıslak"],["inside","içeride"],["page","sayfa"]]},{"level":"A2","title":"Tom A New Recipe 6","text":"On Saturday, Tom went to the kitchen. Tom wanted to cook a new meal. He followed the recipe step by step. Her brother helped him cut the vegetables. The meal tasted better than they expected.","tr":"Cumartesi, Tom mutfağa gitti. Tom, yeni bir yemek pişirmek istedi. Tarifi adım adım uyguladı. Erkek kardeşi sebzeleri doğramasına yardım etti. Yemek, beklediklerinden daha lezzetli oldu.","words":[["recipe","tarif"],["meal","yemek"],["step","adım"],["vegetable","sebze"],["taste","tadı olmak"]]},{"level":"A2","title":"Tom The Missing Key 6","text":"On Saturday, Tom went to the garden. Tom wanted to look for his key. He checked his bag and his coat pockets. Then he saw the key near a flower pot. He was glad because he could go out.","tr":"Cumartesi, Tom bahçeye gitti. Tom, anahtarını aramak istedi. Çantasını ve montunun ceplerini kontrol etti. Sonra anahtarı bir saksının yanında gördü. Dışarı çıkabileceği için sevindi.","words":[["missing","kayıp"],["key","anahtar"],["pocket","cep"],["near","yanında"],["glad","memnun"]]},{"level":"A2","title":"Tom A Visit to Grandma 6","text":"On Saturday, Tom went to the grandmother's house. Tom wanted to visit his grandmother. They talked about school and family news. He made tea and brought homemade cake. He promised to visit again soon.","tr":"Cumartesi, Tom büyükannesinin evine gitti. Tom, büyükannesini ziyaret etmek istedi. Okul ve ailedeki gelişmeler hakkında konuştular. Büyükannesi çay hazırladı ve ev yapımı kek getirdi. Yakında tekrar ziyaret edeceğine söz verdi.","words":[["visit","ziyaret etmek"],["news","haber"],["homemade","ev yapımı"],["promise","söz vermek"],["again","tekrar"]]},{"level":"A2","title":"Tom The Bus Journey 6","text":"On Saturday, Tom went to the bus stop. Tom wanted to take the bus to town. The bus arrived a few minutes late. He found a seat next to the window. He enjoyed looking at the shops outside.","tr":"Cumartesi, Tom otobüs durağına gitti. Tom, kasabaya otobüsle gitmek istedi. Otobüs birkaç dakika gecikti. Pencerenin yanında bir koltuk buldu. Dışarıdaki dükkânlara bakmaktan keyif aldı.","words":[["journey","yolculuk"],["arrive","varmak"],["late","geç"],["seat","koltuk"],["outside","dışarıda"]]},{"level":"A2","title":"Tom A Helpful Neighbour 6","text":"On Saturday, Tom went to the neighbour's home. Tom wanted to help with a heavy box. The box was full of books. They carried it carefully upstairs. The neighbour thanked him with a warm smile.","tr":"Cumartesi, Tom komşusunun evine gitti. Tom, ağır bir kutuyu taşımaya yardım etmek istedi. Kutu kitaplarla doluydu. Kutuyu dikkatlice üst kata taşıdılar. Komşusu ona içten bir gülümsemeyle teşekkür etti.","words":[["neighbour","komşu"],["heavy","ağır"],["full","dolu"],["carefully","dikkatlice"],["thank","teşekkür etmek"]]},{"level":"A2","title":"Tom At the Park 6","text":"On Saturday, Tom went to the park. Tom wanted to take a long walk. The weather was cool but sunny. He watched children play near the trees. He returned home feeling relaxed.","tr":"Cumartesi, Tom parka gitti. Tom, uzun bir yürüyüş yapmak istedi. Hava serin ama güneşliydi. Ağaçların yakınında oynayan çocukları izledi. Rahatlamış hissederek eve döndü.","words":[["park","park"],["weather","hava"],["sunny","güneşli"],["watch","izlemek"],["relaxed","rahatlamış"]]},{"level":"A2","title":"Tom A Small Birthday Party 6","text":"On Saturday, Tom went to the friend's house. Tom wanted to go to a birthday party. There were colourful balloons in the room. Everyone sang and shared a large cake. It was a lovely evening.","tr":"Cumartesi, Tom arkadaşının evine gitti. Tom, doğum günü partisine gitmek istedi. Odada rengârenk balonlar vardı. Herkes şarkı söyledi ve büyük pastayı paylaştı. Çok güzel bir akşam geçirdiler.","words":[["birthday","doğum günü"],["party","parti"],["balloon","balon"],["share","paylaşmak"],["lovely","hoş"]]},{"level":"A2","title":"Tom The Early Train 6","text":"On Saturday, Tom went to the train station. Tom wanted to catch an early train. He left home before sunrise. He bought a ticket and waited on the platform. The train journey was quiet and comfortable.","tr":"Cumartesi, Tom tren istasyonuna gitti. Tom, erken trene yetişmek istedi. Güneş doğmadan evden çıktı. Bir bilet aldı ve peronda bekledi. Tren yolculuğu sakin ve rahattı.","words":[["early","erken"],["sunrise","gün doğumu"],["ticket","bilet"],["platform","peron"],["comfortable","rahat"]]},{"level":"A2","title":"Tom A Day at the Beach 6","text":"On Saturday, Tom went to the beach. Tom wanted to spend the day by the sea. They took sandwiches and cold water. The children built a sandcastle. They watched the sunset before going home.","tr":"Cumartesi, Tom sahile gitti. Tom, günü deniz kenarında geçirmek istedi. Yanlarına sandviç ve soğuk su aldılar. Çocuklar kumdan kale yaptı. Eve gitmeden önce gün batımını izlediler.","words":[["beach","sahil"],["sea","deniz"],["sandwich","sandviç"],["sandcastle","kumdan kale"],["sunset","gün batımı"]]},{"level":"A2","title":"Tom The New Student 6","text":"On Saturday, Tom went to the classroom. Tom wanted to meet a new student. The new student looked a little nervous. He showed him the classroom and introduced him friends. Soon they were talking like old friends.","tr":"Cumartesi, Tom sınıfa gitti. Tom, yeni bir öğrenciyle tanışmak istedi. Yeni öğrenci biraz gergin görünüyordu. Ona sınıfı gösterdi ve arkadaşlarıyla tanıştırdı. Kısa süre sonra eski arkadaşlar gibi sohbet ediyorlardı.","words":[["student","öğrenci"],["nervous","gergin"],["introduce","tanıştırmak"],["soon","yakında"],["friend","arkadaş"]]},{"level":"A2","title":"Tom A Broken Bicycle 6","text":"On Saturday, Tom went to the garage. Tom wanted to repair his bicycle. The front wheel was making a strange noise. His father showed him how to fix it. After that, the bicycle worked well again.","tr":"Cumartesi, Tom garaja gitti. Tom, bisikletini tamir etmek istedi. Ön tekerlek garip bir ses çıkarıyordu. Babası ona bisikleti nasıl tamir edeceğini gösterdi. Bundan sonra bisiklet yeniden düzgün çalıştı.","words":[["broken","bozuk"],["bicycle","bisiklet"],["wheel","tekerlek"],["repair","tamir etmek"],["fix","onarmak"]]},{"level":"A2","title":"Tom A Quiet Café 6","text":"On Saturday, Tom went to the café. Tom wanted to meet a friend for coffee. They chose a table by the window. They talked about a film they both liked. They agreed to watch another film together.","tr":"Cumartesi, Tom kafeye gitti. Tom, kahve içmek için bir arkadaşıyla buluşmak istedi. Pencerenin yanındaki bir masayı seçtiler. İkisinin de beğendiği bir film hakkında konuştular. Birlikte başka bir film izlemeye karar verdiler.","words":[["quiet","sessiz"],["café","kafe"],["choose","seçmek"],["both","ikisi de"],["agree","aynı fikirde olmak"]]},{"level":"A2","title":"Tom The Lost Dog 6","text":"On Saturday, Tom went to the street. Tom wanted to help a lost dog. The dog had no name tag. A kind woman called the local animal centre. The owner came and took the dog home.","tr":"Cumartesi, Tom sokağa gitti. Tom, kaybolmuş bir köpeğe yardım etmek istedi. Köpeğin üzerinde isim etiketi yoktu. Nazik bir kadın yerel hayvan merkezini aradı. Sahibi geldi ve köpeği eve götürdü.","words":[["lost","kayıp"],["dog","köpek"],["tag","etiket"],["local","yerel"],["owner","sahip"]]},{"level":"A2","title":"Tom A Clean Room 6","text":"On Saturday, Tom went to the bedroom. Tom wanted to clean his room. He put him clothes in the wardrobe. Then he cleaned the desk and opened the window. The room looked bright and tidy.","tr":"Cumartesi, Tom yatak odasına gitti. Tom, odasını temizlemek istedi. Kıyafetlerini gardıroba yerleştirdi. Sonra masayı temizledi ve pencereyi açtı. Oda aydınlık ve düzenli görünüyordu.","words":[["clean","temizlemek"],["clothes","kıyafetler"],["wardrobe","gardırop"],["window","pencere"],["tidy","düzenli"]]},{"level":"A2","title":"Tom A Football Match 6","text":"On Saturday, Tom went to the sports ground. Tom wanted to watch a football match. His favourite team played against a strong team. The match was exciting until the last minute. His team scored and won the game.","tr":"Cumartesi, Tom spor sahasına gitti. Tom, bir futbol maçı izlemek istedi. En sevdiği takım güçlü bir takımla karşılaştı. Maç son dakikaya kadar heyecanlı geçti. Takımı gol attı ve maçı kazandı.","words":[["match","maç"],["team","takım"],["against","karşı"],["exciting","heyecanlı"],["score","gol atmak"]]},{"level":"A2","title":"Tom A Useful Map 6","text":"On Saturday, Tom went to the city centre. Tom wanted to find a museum. He looked at the map on him phone. A man gave him clear directions. He arrived at the museum without trouble.","tr":"Cumartesi, Tom şehir merkezine gitti. Tom, bir müze bulmak istedi. Telefonundaki haritaya baktı. Bir adam ona açık bir yol tarifi verdi. Müzeye sorunsuz bir şekilde ulaştı.","words":[["map","harita"],["museum","müze"],["direction","yol tarifi"],["arrive","varmak"],["trouble","sorun"]]},{"level":"A2","title":"Tom The Garden Flowers 6","text":"On Saturday, Tom went to the garden. Tom wanted to plant some flowers. He chose yellow and purple flowers. He watered them every evening. After a few weeks, the garden looked beautiful.","tr":"Cumartesi, Tom bahçeye gitti. Tom, birkaç çiçek dikmek istedi. Sarı ve mor çiçekler seçti. Onları her akşam suladı. Birkaç hafta sonra bahçe çok güzel görünüyordu.","words":[["plant","dikmek"],["flower","çiçek"],["purple","mor"],["water","sulamak"],["beautiful","güzel"]]},{"level":"A2","title":"Tom A Weekend Plan 6","text":"On Saturday, Tom went to the town centre. Tom wanted to make plans for the weekend. They wrote three ideas on a piece of paper. They chose a picnic if the weather was good. Everyone was excited about the plan.","tr":"Cumartesi, Tom şehir merkezine gitti. Tom, hafta sonu için plan yapmak istedi. Bir kâğıda üç fikir yazdılar. Hava güzel olursa pikniğe gitmeye karar verdiler. Herkes bu plan için heyecanlıydı.","words":[["weekend","hafta sonu"],["plan","plan"],["idea","fikir"],["picnic","piknik"],["excited","heyecanlı"]]},{"level":"A2","title":"Lily At the Market 7","text":"On Sunday, Lily went to the market. Lily wanted to buy fresh apples. She checked the prices and chose the red apples. The seller smiled and gave her a small bag. She was happy with her shopping.","tr":"Pazar, Lily pazara gitti. Lily, taze elma almak istedi. Elmaların fiyatlarını kontrol etti ve kırmızı olanları seçti. Satıcı gülümsedi ve ona küçük bir poşet verdi. Alışverişinden memnun kaldı.","words":[["market","pazar"],["price","fiyat"],["seller","satıcı"],["fresh","taze"],["choose","seçmek"]]},{"level":"A2","title":"Lily A Rainy Afternoon 7","text":"On Sunday, Lily went to the library. Lily wanted to borrow a book. She walked slowly because the streets were wet. Inside, she found an interesting story. She read the first pages on the bus home.","tr":"Pazar, Lily kütüphaneye gitti. Lily, bir kitap ödünç almak istedi. Sokaklar ıslak olduğu için yavaş yürüdü. İçeride ilginç bir hikâye buldu. Eve dönerken otobüste kitabın ilk sayfalarını okudu.","words":[["rainy","yağmurlu"],["borrow","ödünç almak"],["wet","ıslak"],["inside","içeride"],["page","sayfa"]]},{"level":"A2","title":"Lily A New Recipe 7","text":"On Sunday, Lily went to the kitchen. Lily wanted to cook a new meal. She followed the recipe step by step. Her brother helped her cut the vegetables. The meal tasted better than they expected.","tr":"Pazar, Lily mutfağa gitti. Lily, yeni bir yemek pişirmek istedi. Tarifi adım adım uyguladı. Erkek kardeşi sebzeleri doğramasına yardım etti. Yemek, beklediklerinden daha lezzetli oldu.","words":[["recipe","tarif"],["meal","yemek"],["step","adım"],["vegetable","sebze"],["taste","tadı olmak"]]},{"level":"A2","title":"Lily The Missing Key 7","text":"On Sunday, Lily went to the garden. Lily wanted to look for her key. She checked her bag and her coat pockets. Then she saw the key near a flower pot. She was glad because she could go out.","tr":"Pazar, Lily bahçeye gitti. Lily, anahtarını aramak istedi. Çantasını ve montunun ceplerini kontrol etti. Sonra anahtarı bir saksının yanında gördü. Dışarı çıkabileceği için sevindi.","words":[["missing","kayıp"],["key","anahtar"],["pocket","cep"],["near","yanında"],["glad","memnun"]]},{"level":"A2","title":"Lily A Visit to Grandma 7","text":"On Sunday, Lily went to the grandmother's house. Lily wanted to visit her grandmother. They talked about school and family news. She made tea and brought homemade cake. She promised to visit again soon.","tr":"Pazar, Lily büyükannesinin evine gitti. Lily, büyükannesini ziyaret etmek istedi. Okul ve ailedeki gelişmeler hakkında konuştular. Büyükannesi çay hazırladı ve ev yapımı kek getirdi. Yakında tekrar ziyaret edeceğine söz verdi.","words":[["visit","ziyaret etmek"],["news","haber"],["homemade","ev yapımı"],["promise","söz vermek"],["again","tekrar"]]},{"level":"A2","title":"Lily The Bus Journey 7","text":"On Sunday, Lily went to the bus stop. Lily wanted to take the bus to town. The bus arrived a few minutes late. She found a seat next to the window. She enjoyed looking at the shops outside.","tr":"Pazar, Lily otobüs durağına gitti. Lily, kasabaya otobüsle gitmek istedi. Otobüs birkaç dakika gecikti. Pencerenin yanında bir koltuk buldu. Dışarıdaki dükkânlara bakmaktan keyif aldı.","words":[["journey","yolculuk"],["arrive","varmak"],["late","geç"],["seat","koltuk"],["outside","dışarıda"]]},{"level":"A2","title":"Lily A Helpful Neighbour 7","text":"On Sunday, Lily went to the neighbour's home. Lily wanted to help with a heavy box. The box was full of books. They carried it carefully upstairs. The neighbour thanked her with a warm smile.","tr":"Pazar, Lily komşusunun evine gitti. Lily, ağır bir kutuyu taşımaya yardım etmek istedi. Kutu kitaplarla doluydu. Kutuyu dikkatlice üst kata taşıdılar. Komşusu ona içten bir gülümsemeyle teşekkür etti.","words":[["neighbour","komşu"],["heavy","ağır"],["full","dolu"],["carefully","dikkatlice"],["thank","teşekkür etmek"]]},{"level":"A2","title":"Lily At the Park 7","text":"On Sunday, Lily went to the park. Lily wanted to take a long walk. The weather was cool but sunny. She watched children play near the trees. She returned home feeling relaxed.","tr":"Pazar, Lily parka gitti. Lily, uzun bir yürüyüş yapmak istedi. Hava serin ama güneşliydi. Ağaçların yakınında oynayan çocukları izledi. Rahatlamış hissederek eve döndü.","words":[["park","park"],["weather","hava"],["sunny","güneşli"],["watch","izlemek"],["relaxed","rahatlamış"]]},{"level":"A2","title":"Lily A Small Birthday Party 7","text":"On Sunday, Lily went to the friend's house. Lily wanted to go to a birthday party. There were colourful balloons in the room. Everyone sang and shared a large cake. It was a lovely evening.","tr":"Pazar, Lily arkadaşının evine gitti. Lily, doğum günü partisine gitmek istedi. Odada rengârenk balonlar vardı. Herkes şarkı söyledi ve büyük pastayı paylaştı. Çok güzel bir akşam geçirdiler.","words":[["birthday","doğum günü"],["party","parti"],["balloon","balon"],["share","paylaşmak"],["lovely","hoş"]]},{"level":"A2","title":"Lily The Early Train 7","text":"On Sunday, Lily went to the train station. Lily wanted to catch an early train. She left home before sunrise. She bought a ticket and waited on the platform. The train journey was quiet and comfortable.","tr":"Pazar, Lily tren istasyonuna gitti. Lily, erken trene yetişmek istedi. Güneş doğmadan evden çıktı. Bir bilet aldı ve peronda bekledi. Tren yolculuğu sakin ve rahattı.","words":[["early","erken"],["sunrise","gün doğumu"],["ticket","bilet"],["platform","peron"],["comfortable","rahat"]]},{"level":"A2","title":"Lily A Day at the Beach 7","text":"On Sunday, Lily went to the beach. Lily wanted to spend the day by the sea. They took sandwiches and cold water. The children built a sandcastle. They watched the sunset before going home.","tr":"Pazar, Lily sahile gitti. Lily, günü deniz kenarında geçirmek istedi. Yanlarına sandviç ve soğuk su aldılar. Çocuklar kumdan kale yaptı. Eve gitmeden önce gün batımını izlediler.","words":[["beach","sahil"],["sea","deniz"],["sandwich","sandviç"],["sandcastle","kumdan kale"],["sunset","gün batımı"]]},{"level":"A2","title":"Lily The New Student 7","text":"On Sunday, Lily went to the classroom. Lily wanted to meet a new student. The new student looked a little nervous. She showed her the classroom and introduced her friends. Soon they were talking like old friends.","tr":"Pazar, Lily sınıfa gitti. Lily, yeni bir öğrenciyle tanışmak istedi. Yeni öğrenci biraz gergin görünüyordu. Ona sınıfı gösterdi ve arkadaşlarıyla tanıştırdı. Kısa süre sonra eski arkadaşlar gibi sohbet ediyorlardı.","words":[["student","öğrenci"],["nervous","gergin"],["introduce","tanıştırmak"],["soon","yakında"],["friend","arkadaş"]]},{"level":"A2","title":"Lily A Broken Bicycle 7","text":"On Sunday, Lily went to the garage. Lily wanted to repair her bicycle. The front wheel was making a strange noise. His father showed her how to fix it. After that, the bicycle worked well again.","tr":"Pazar, Lily garaja gitti. Lily, bisikletini tamir etmek istedi. Ön tekerlek garip bir ses çıkarıyordu. Babası ona bisikleti nasıl tamir edeceğini gösterdi. Bundan sonra bisiklet yeniden düzgün çalıştı.","words":[["broken","bozuk"],["bicycle","bisiklet"],["wheel","tekerlek"],["repair","tamir etmek"],["fix","onarmak"]]},{"level":"A2","title":"Lily A Quiet Café 7","text":"On Sunday, Lily went to the café. Lily wanted to meet a friend for coffee. They chose a table by the window. They talked about a film they both liked. They agreed to watch another film together.","tr":"Pazar, Lily kafeye gitti. Lily, kahve içmek için bir arkadaşıyla buluşmak istedi. Pencerenin yanındaki bir masayı seçtiler. İkisinin de beğendiği bir film hakkında konuştular. Birlikte başka bir film izlemeye karar verdiler.","words":[["quiet","sessiz"],["café","kafe"],["choose","seçmek"],["both","ikisi de"],["agree","aynı fikirde olmak"]]},{"level":"A2","title":"Lily The Lost Dog 7","text":"On Sunday, Lily went to the street. Lily wanted to help a lost dog. The dog had no name tag. A kind woman called the local animal centre. The owner came and took the dog home.","tr":"Pazar, Lily sokağa gitti. Lily, kaybolmuş bir köpeğe yardım etmek istedi. Köpeğin üzerinde isim etiketi yoktu. Nazik bir kadın yerel hayvan merkezini aradı. Sahibi geldi ve köpeği eve götürdü.","words":[["lost","kayıp"],["dog","köpek"],["tag","etiket"],["local","yerel"],["owner","sahip"]]},{"level":"A2","title":"Lily A Clean Room 7","text":"On Sunday, Lily went to the bedroom. Lily wanted to clean her room. She put her clothes in the wardrobe. Then she cleaned the desk and opened the window. The room looked bright and tidy.","tr":"Pazar, Lily yatak odasına gitti. Lily, odasını temizlemek istedi. Kıyafetlerini gardıroba yerleştirdi. Sonra masayı temizledi ve pencereyi açtı. Oda aydınlık ve düzenli görünüyordu.","words":[["clean","temizlemek"],["clothes","kıyafetler"],["wardrobe","gardırop"],["window","pencere"],["tidy","düzenli"]]},{"level":"A2","title":"Lily A Football Match 7","text":"On Sunday, Lily went to the sports ground. Lily wanted to watch a football match. His favourite team played against a strong team. The match was exciting until the last minute. His team scored and won the game.","tr":"Pazar, Lily spor sahasına gitti. Lily, bir futbol maçı izlemek istedi. En sevdiği takım güçlü bir takımla karşılaştı. Maç son dakikaya kadar heyecanlı geçti. Takımı gol attı ve maçı kazandı.","words":[["match","maç"],["team","takım"],["against","karşı"],["exciting","heyecanlı"],["score","gol atmak"]]},{"level":"A2","title":"Lily A Useful Map 7","text":"On Sunday, Lily went to the city centre. Lily wanted to find a museum. She looked at the map on her phone. A man gave her clear directions. She arrived at the museum without trouble.","tr":"Pazar, Lily şehir merkezine gitti. Lily, bir müze bulmak istedi. Telefonundaki haritaya baktı. Bir adam ona açık bir yol tarifi verdi. Müzeye sorunsuz bir şekilde ulaştı.","words":[["map","harita"],["museum","müze"],["direction","yol tarifi"],["arrive","varmak"],["trouble","sorun"]]},{"level":"A2","title":"Lily The Garden Flowers 7","text":"On Sunday, Lily went to the garden. Lily wanted to plant some flowers. She chose yellow and purple flowers. She watered them every evening. After a few weeks, the garden looked beautiful.","tr":"Pazar, Lily bahçeye gitti. Lily, birkaç çiçek dikmek istedi. Sarı ve mor çiçekler seçti. Onları her akşam suladı. Birkaç hafta sonra bahçe çok güzel görünüyordu.","words":[["plant","dikmek"],["flower","çiçek"],["purple","mor"],["water","sulamak"],["beautiful","güzel"]]},{"level":"A2","title":"Lily A Weekend Plan 7","text":"On Sunday, Lily went to the town centre. Lily wanted to make plans for the weekend. They wrote three ideas on a piece of paper. They chose a picnic if the weather was good. Everyone was excited about the plan.","tr":"Pazar, Lily şehir merkezine gitti. Lily, hafta sonu için plan yapmak istedi. Bir kâğıda üç fikir yazdılar. Hava güzel olursa pikniğe gitmeye karar verdiler. Herkes bu plan için heyecanlıydı.","words":[["weekend","hafta sonu"],["plan","plan"],["idea","fikir"],["picnic","piknik"],["excited","heyecanlı"]]},{"level":"A2","title":"Jack At the Market 8","text":"One morning, Jack went to the market. Jack wanted to buy fresh apples. He checked the prices and chose the red apples. The seller smiled and gave him a small bag. He was happy with him shopping.","tr":"Bir sabah, Jack pazara gitti. Jack, taze elma almak istedi. Elmaların fiyatlarını kontrol etti ve kırmızı olanları seçti. Satıcı gülümsedi ve ona küçük bir poşet verdi. Alışverişinden memnun kaldı.","words":[["market","pazar"],["price","fiyat"],["seller","satıcı"],["fresh","taze"],["choose","seçmek"]]},{"level":"A2","title":"Jack A Rainy Afternoon 8","text":"One morning, Jack went to the library. Jack wanted to borrow a book. He walked slowly because the streets were wet. Inside, he found an interesting story. He read the first pages on the bus home.","tr":"Bir sabah, Jack kütüphaneye gitti. Jack, bir kitap ödünç almak istedi. Sokaklar ıslak olduğu için yavaş yürüdü. İçeride ilginç bir hikâye buldu. Eve dönerken otobüste kitabın ilk sayfalarını okudu.","words":[["rainy","yağmurlu"],["borrow","ödünç almak"],["wet","ıslak"],["inside","içeride"],["page","sayfa"]]},{"level":"A2","title":"Jack A New Recipe 8","text":"One morning, Jack went to the kitchen. Jack wanted to cook a new meal. He followed the recipe step by step. Her brother helped him cut the vegetables. The meal tasted better than they expected.","tr":"Bir sabah, Jack mutfağa gitti. Jack, yeni bir yemek pişirmek istedi. Tarifi adım adım uyguladı. Erkek kardeşi sebzeleri doğramasına yardım etti. Yemek, beklediklerinden daha lezzetli oldu.","words":[["recipe","tarif"],["meal","yemek"],["step","adım"],["vegetable","sebze"],["taste","tadı olmak"]]},{"level":"A2","title":"Jack The Missing Key 8","text":"One morning, Jack went to the garden. Jack wanted to look for his key. He checked his bag and his coat pockets. Then he saw the key near a flower pot. He was glad because he could go out.","tr":"Bir sabah, Jack bahçeye gitti. Jack, anahtarını aramak istedi. Çantasını ve montunun ceplerini kontrol etti. Sonra anahtarı bir saksının yanında gördü. Dışarı çıkabileceği için sevindi.","words":[["missing","kayıp"],["key","anahtar"],["pocket","cep"],["near","yanında"],["glad","memnun"]]},{"level":"A2","title":"Jack A Visit to Grandma 8","text":"One morning, Jack went to the grandmother's house. Jack wanted to visit his grandmother. They talked about school and family news. He made tea and brought homemade cake. He promised to visit again soon.","tr":"Bir sabah, Jack büyükannesinin evine gitti. Jack, büyükannesini ziyaret etmek istedi. Okul ve ailedeki gelişmeler hakkında konuştular. Büyükannesi çay hazırladı ve ev yapımı kek getirdi. Yakında tekrar ziyaret edeceğine söz verdi.","words":[["visit","ziyaret etmek"],["news","haber"],["homemade","ev yapımı"],["promise","söz vermek"],["again","tekrar"]]},{"level":"A2","title":"Jack The Bus Journey 8","text":"One morning, Jack went to the bus stop. Jack wanted to take the bus to town. The bus arrived a few minutes late. He found a seat next to the window. He enjoyed looking at the shops outside.","tr":"Bir sabah, Jack otobüs durağına gitti. Jack, kasabaya otobüsle gitmek istedi. Otobüs birkaç dakika gecikti. Pencerenin yanında bir koltuk buldu. Dışarıdaki dükkânlara bakmaktan keyif aldı.","words":[["journey","yolculuk"],["arrive","varmak"],["late","geç"],["seat","koltuk"],["outside","dışarıda"]]},{"level":"A2","title":"Jack A Helpful Neighbour 8","text":"One morning, Jack went to the neighbour's home. Jack wanted to help with a heavy box. The box was full of books. They carried it carefully upstairs. The neighbour thanked him with a warm smile.","tr":"Bir sabah, Jack komşusunun evine gitti. Jack, ağır bir kutuyu taşımaya yardım etmek istedi. Kutu kitaplarla doluydu. Kutuyu dikkatlice üst kata taşıdılar. Komşusu ona içten bir gülümsemeyle teşekkür etti.","words":[["neighbour","komşu"],["heavy","ağır"],["full","dolu"],["carefully","dikkatlice"],["thank","teşekkür etmek"]]},{"level":"A2","title":"Jack At the Park 8","text":"One morning, Jack went to the park. Jack wanted to take a long walk. The weather was cool but sunny. He watched children play near the trees. He returned home feeling relaxed.","tr":"Bir sabah, Jack parka gitti. Jack, uzun bir yürüyüş yapmak istedi. Hava serin ama güneşliydi. Ağaçların yakınında oynayan çocukları izledi. Rahatlamış hissederek eve döndü.","words":[["park","park"],["weather","hava"],["sunny","güneşli"],["watch","izlemek"],["relaxed","rahatlamış"]]},{"level":"A2","title":"Jack A Small Birthday Party 8","text":"One morning, Jack went to the friend's house. Jack wanted to go to a birthday party. There were colourful balloons in the room. Everyone sang and shared a large cake. It was a lovely evening.","tr":"Bir sabah, Jack arkadaşının evine gitti. Jack, doğum günü partisine gitmek istedi. Odada rengârenk balonlar vardı. Herkes şarkı söyledi ve büyük pastayı paylaştı. Çok güzel bir akşam geçirdiler.","words":[["birthday","doğum günü"],["party","parti"],["balloon","balon"],["share","paylaşmak"],["lovely","hoş"]]},{"level":"A2","title":"Jack The Early Train 8","text":"One morning, Jack went to the train station. Jack wanted to catch an early train. He left home before sunrise. He bought a ticket and waited on the platform. The train journey was quiet and comfortable.","tr":"Bir sabah, Jack tren istasyonuna gitti. Jack, erken trene yetişmek istedi. Güneş doğmadan evden çıktı. Bir bilet aldı ve peronda bekledi. Tren yolculuğu sakin ve rahattı.","words":[["early","erken"],["sunrise","gün doğumu"],["ticket","bilet"],["platform","peron"],["comfortable","rahat"]]},{"level":"A2","title":"Jack A Day at the Beach 8","text":"One morning, Jack went to the beach. Jack wanted to spend the day by the sea. They took sandwiches and cold water. The children built a sandcastle. They watched the sunset before going home.","tr":"Bir sabah, Jack sahile gitti. Jack, günü deniz kenarında geçirmek istedi. Yanlarına sandviç ve soğuk su aldılar. Çocuklar kumdan kale yaptı. Eve gitmeden önce gün batımını izlediler.","words":[["beach","sahil"],["sea","deniz"],["sandwich","sandviç"],["sandcastle","kumdan kale"],["sunset","gün batımı"]]},{"level":"A2","title":"Jack The New Student 8","text":"One morning, Jack went to the classroom. Jack wanted to meet a new student. The new student looked a little nervous. He showed him the classroom and introduced him friends. Soon they were talking like old friends.","tr":"Bir sabah, Jack sınıfa gitti. Jack, yeni bir öğrenciyle tanışmak istedi. Yeni öğrenci biraz gergin görünüyordu. Ona sınıfı gösterdi ve arkadaşlarıyla tanıştırdı. Kısa süre sonra eski arkadaşlar gibi sohbet ediyorlardı.","words":[["student","öğrenci"],["nervous","gergin"],["introduce","tanıştırmak"],["soon","yakında"],["friend","arkadaş"]]},{"level":"A2","title":"Jack A Broken Bicycle 8","text":"One morning, Jack went to the garage. Jack wanted to repair his bicycle. The front wheel was making a strange noise. His father showed him how to fix it. After that, the bicycle worked well again.","tr":"Bir sabah, Jack garaja gitti. Jack, bisikletini tamir etmek istedi. Ön tekerlek garip bir ses çıkarıyordu. Babası ona bisikleti nasıl tamir edeceğini gösterdi. Bundan sonra bisiklet yeniden düzgün çalıştı.","words":[["broken","bozuk"],["bicycle","bisiklet"],["wheel","tekerlek"],["repair","tamir etmek"],["fix","onarmak"]]},{"level":"A2","title":"Jack A Quiet Café 8","text":"One morning, Jack went to the café. Jack wanted to meet a friend for coffee. They chose a table by the window. They talked about a film they both liked. They agreed to watch another film together.","tr":"Bir sabah, Jack kafeye gitti. Jack, kahve içmek için bir arkadaşıyla buluşmak istedi. Pencerenin yanındaki bir masayı seçtiler. İkisinin de beğendiği bir film hakkında konuştular. Birlikte başka bir film izlemeye karar verdiler.","words":[["quiet","sessiz"],["café","kafe"],["choose","seçmek"],["both","ikisi de"],["agree","aynı fikirde olmak"]]},{"level":"A2","title":"Jack The Lost Dog 8","text":"One morning, Jack went to the street. Jack wanted to help a lost dog. The dog had no name tag. A kind woman called the local animal centre. The owner came and took the dog home.","tr":"Bir sabah, Jack sokağa gitti. Jack, kaybolmuş bir köpeğe yardım etmek istedi. Köpeğin üzerinde isim etiketi yoktu. Nazik bir kadın yerel hayvan merkezini aradı. Sahibi geldi ve köpeği eve götürdü.","words":[["lost","kayıp"],["dog","köpek"],["tag","etiket"],["local","yerel"],["owner","sahip"]]},{"level":"A2","title":"Jack A Clean Room 8","text":"One morning, Jack went to the bedroom. Jack wanted to clean his room. He put him clothes in the wardrobe. Then he cleaned the desk and opened the window. The room looked bright and tidy.","tr":"Bir sabah, Jack yatak odasına gitti. Jack, odasını temizlemek istedi. Kıyafetlerini gardıroba yerleştirdi. Sonra masayı temizledi ve pencereyi açtı. Oda aydınlık ve düzenli görünüyordu.","words":[["clean","temizlemek"],["clothes","kıyafetler"],["wardrobe","gardırop"],["window","pencere"],["tidy","düzenli"]]},{"level":"A2","title":"Jack A Football Match 8","text":"One morning, Jack went to the sports ground. Jack wanted to watch a football match. His favourite team played against a strong team. The match was exciting until the last minute. His team scored and won the game.","tr":"Bir sabah, Jack spor sahasına gitti. Jack, bir futbol maçı izlemek istedi. En sevdiği takım güçlü bir takımla karşılaştı. Maç son dakikaya kadar heyecanlı geçti. Takımı gol attı ve maçı kazandı.","words":[["match","maç"],["team","takım"],["against","karşı"],["exciting","heyecanlı"],["score","gol atmak"]]},{"level":"A2","title":"Jack A Useful Map 8","text":"One morning, Jack went to the city centre. Jack wanted to find a museum. He looked at the map on him phone. A man gave him clear directions. He arrived at the museum without trouble.","tr":"Bir sabah, Jack şehir merkezine gitti. Jack, bir müze bulmak istedi. Telefonundaki haritaya baktı. Bir adam ona açık bir yol tarifi verdi. Müzeye sorunsuz bir şekilde ulaştı.","words":[["map","harita"],["museum","müze"],["direction","yol tarifi"],["arrive","varmak"],["trouble","sorun"]]},{"level":"A2","title":"Jack The Garden Flowers 8","text":"One morning, Jack went to the garden. Jack wanted to plant some flowers. He chose yellow and purple flowers. He watered them every evening. After a few weeks, the garden looked beautiful.","tr":"Bir sabah, Jack bahçeye gitti. Jack, birkaç çiçek dikmek istedi. Sarı ve mor çiçekler seçti. Onları her akşam suladı. Birkaç hafta sonra bahçe çok güzel görünüyordu.","words":[["plant","dikmek"],["flower","çiçek"],["purple","mor"],["water","sulamak"],["beautiful","güzel"]]},{"level":"A2","title":"Jack A Weekend Plan 8","text":"One morning, Jack went to the town centre. Jack wanted to make plans for the weekend. They wrote three ideas on a piece of paper. They chose a picnic if the weather was good. Everyone was excited about the plan.","tr":"Bir sabah, Jack şehir merkezine gitti. Jack, hafta sonu için plan yapmak istedi. Bir kâğıda üç fikir yazdılar. Hava güzel olursa pikniğe gitmeye karar verdiler. Herkes bu plan için heyecanlıydı.","words":[["weekend","hafta sonu"],["plan","plan"],["idea","fikir"],["picnic","piknik"],["excited","heyecanlı"]]},{"level":"A2","title":"Emma At the Market 9","text":"One afternoon, Emma went to the market. Emma wanted to buy fresh apples. She checked the prices and chose the red apples. The seller smiled and gave her a small bag. She was happy with her shopping.","tr":"Bir öğleden sonra, Emma pazara gitti. Emma, taze elma almak istedi. Elmaların fiyatlarını kontrol etti ve kırmızı olanları seçti. Satıcı gülümsedi ve ona küçük bir poşet verdi. Alışverişinden memnun kaldı.","words":[["market","pazar"],["price","fiyat"],["seller","satıcı"],["fresh","taze"],["choose","seçmek"]]},{"level":"A2","title":"Emma A Rainy Afternoon 9","text":"One afternoon, Emma went to the library. Emma wanted to borrow a book. She walked slowly because the streets were wet. Inside, she found an interesting story. She read the first pages on the bus home.","tr":"Bir öğleden sonra, Emma kütüphaneye gitti. Emma, bir kitap ödünç almak istedi. Sokaklar ıslak olduğu için yavaş yürüdü. İçeride ilginç bir hikâye buldu. Eve dönerken otobüste kitabın ilk sayfalarını okudu.","words":[["rainy","yağmurlu"],["borrow","ödünç almak"],["wet","ıslak"],["inside","içeride"],["page","sayfa"]]},{"level":"A2","title":"Emma A New Recipe 9","text":"One afternoon, Emma went to the kitchen. Emma wanted to cook a new meal. She followed the recipe step by step. Her brother helped her cut the vegetables. The meal tasted better than they expected.","tr":"Bir öğleden sonra, Emma mutfağa gitti. Emma, yeni bir yemek pişirmek istedi. Tarifi adım adım uyguladı. Erkek kardeşi sebzeleri doğramasına yardım etti. Yemek, beklediklerinden daha lezzetli oldu.","words":[["recipe","tarif"],["meal","yemek"],["step","adım"],["vegetable","sebze"],["taste","tadı olmak"]]},{"level":"A2","title":"Emma The Missing Key 9","text":"One afternoon, Emma went to the garden. Emma wanted to look for her key. She checked her bag and her coat pockets. Then she saw the key near a flower pot. She was glad because she could go out.","tr":"Bir öğleden sonra, Emma bahçeye gitti. Emma, anahtarını aramak istedi. Çantasını ve montunun ceplerini kontrol etti. Sonra anahtarı bir saksının yanında gördü. Dışarı çıkabileceği için sevindi.","words":[["missing","kayıp"],["key","anahtar"],["pocket","cep"],["near","yanında"],["glad","memnun"]]},{"level":"A2","title":"Emma A Visit to Grandma 9","text":"One afternoon, Emma went to the grandmother's house. Emma wanted to visit her grandmother. They talked about school and family news. She made tea and brought homemade cake. She promised to visit again soon.","tr":"Bir öğleden sonra, Emma büyükannesinin evine gitti. Emma, büyükannesini ziyaret etmek istedi. Okul ve ailedeki gelişmeler hakkında konuştular. Büyükannesi çay hazırladı ve ev yapımı kek getirdi. Yakında tekrar ziyaret edeceğine söz verdi.","words":[["visit","ziyaret etmek"],["news","haber"],["homemade","ev yapımı"],["promise","söz vermek"],["again","tekrar"]]},{"level":"A2","title":"Emma The Bus Journey 9","text":"One afternoon, Emma went to the bus stop. Emma wanted to take the bus to town. The bus arrived a few minutes late. She found a seat next to the window. She enjoyed looking at the shops outside.","tr":"Bir öğleden sonra, Emma otobüs durağına gitti. Emma, kasabaya otobüsle gitmek istedi. Otobüs birkaç dakika gecikti. Pencerenin yanında bir koltuk buldu. Dışarıdaki dükkânlara bakmaktan keyif aldı.","words":[["journey","yolculuk"],["arrive","varmak"],["late","geç"],["seat","koltuk"],["outside","dışarıda"]]},{"level":"A2","title":"Emma A Helpful Neighbour 9","text":"One afternoon, Emma went to the neighbour's home. Emma wanted to help with a heavy box. The box was full of books. They carried it carefully upstairs. The neighbour thanked her with a warm smile.","tr":"Bir öğleden sonra, Emma komşusunun evine gitti. Emma, ağır bir kutuyu taşımaya yardım etmek istedi. Kutu kitaplarla doluydu. Kutuyu dikkatlice üst kata taşıdılar. Komşusu ona içten bir gülümsemeyle teşekkür etti.","words":[["neighbour","komşu"],["heavy","ağır"],["full","dolu"],["carefully","dikkatlice"],["thank","teşekkür etmek"]]},{"level":"A2","title":"Emma At the Park 9","text":"One afternoon, Emma went to the park. Emma wanted to take a long walk. The weather was cool but sunny. She watched children play near the trees. She returned home feeling relaxed.","tr":"Bir öğleden sonra, Emma parka gitti. Emma, uzun bir yürüyüş yapmak istedi. Hava serin ama güneşliydi. Ağaçların yakınında oynayan çocukları izledi. Rahatlamış hissederek eve döndü.","words":[["park","park"],["weather","hava"],["sunny","güneşli"],["watch","izlemek"],["relaxed","rahatlamış"]]},{"level":"A2","title":"Emma A Small Birthday Party 9","text":"One afternoon, Emma went to the friend's house. Emma wanted to go to a birthday party. There were colourful balloons in the room. Everyone sang and shared a large cake. It was a lovely evening.","tr":"Bir öğleden sonra, Emma arkadaşının evine gitti. Emma, doğum günü partisine gitmek istedi. Odada rengârenk balonlar vardı. Herkes şarkı söyledi ve büyük pastayı paylaştı. Çok güzel bir akşam geçirdiler.","words":[["birthday","doğum günü"],["party","parti"],["balloon","balon"],["share","paylaşmak"],["lovely","hoş"]]},{"level":"A2","title":"Emma The Early Train 9","text":"One afternoon, Emma went to the train station. Emma wanted to catch an early train. She left home before sunrise. She bought a ticket and waited on the platform. The train journey was quiet and comfortable.","tr":"Bir öğleden sonra, Emma tren istasyonuna gitti. Emma, erken trene yetişmek istedi. Güneş doğmadan evden çıktı. Bir bilet aldı ve peronda bekledi. Tren yolculuğu sakin ve rahattı.","words":[["early","erken"],["sunrise","gün doğumu"],["ticket","bilet"],["platform","peron"],["comfortable","rahat"]]},{"level":"A2","title":"Emma A Day at the Beach 9","text":"One afternoon, Emma went to the beach. Emma wanted to spend the day by the sea. They took sandwiches and cold water. The children built a sandcastle. They watched the sunset before going home.","tr":"Bir öğleden sonra, Emma sahile gitti. Emma, günü deniz kenarında geçirmek istedi. Yanlarına sandviç ve soğuk su aldılar. Çocuklar kumdan kale yaptı. Eve gitmeden önce gün batımını izlediler.","words":[["beach","sahil"],["sea","deniz"],["sandwich","sandviç"],["sandcastle","kumdan kale"],["sunset","gün batımı"]]},{"level":"A2","title":"Emma The New Student 9","text":"One afternoon, Emma went to the classroom. Emma wanted to meet a new student. The new student looked a little nervous. She showed her the classroom and introduced her friends. Soon they were talking like old friends.","tr":"Bir öğleden sonra, Emma sınıfa gitti. Emma, yeni bir öğrenciyle tanışmak istedi. Yeni öğrenci biraz gergin görünüyordu. Ona sınıfı gösterdi ve arkadaşlarıyla tanıştırdı. Kısa süre sonra eski arkadaşlar gibi sohbet ediyorlardı.","words":[["student","öğrenci"],["nervous","gergin"],["introduce","tanıştırmak"],["soon","yakında"],["friend","arkadaş"]]},{"level":"A2","title":"Emma A Broken Bicycle 9","text":"One afternoon, Emma went to the garage. Emma wanted to repair her bicycle. The front wheel was making a strange noise. His father showed her how to fix it. After that, the bicycle worked well again.","tr":"Bir öğleden sonra, Emma garaja gitti. Emma, bisikletini tamir etmek istedi. Ön tekerlek garip bir ses çıkarıyordu. Babası ona bisikleti nasıl tamir edeceğini gösterdi. Bundan sonra bisiklet yeniden düzgün çalıştı.","words":[["broken","bozuk"],["bicycle","bisiklet"],["wheel","tekerlek"],["repair","tamir etmek"],["fix","onarmak"]]},{"level":"A2","title":"Emma A Quiet Café 9","text":"One afternoon, Emma went to the café. Emma wanted to meet a friend for coffee. They chose a table by the window. They talked about a film they both liked. They agreed to watch another film together.","tr":"Bir öğleden sonra, Emma kafeye gitti. Emma, kahve içmek için bir arkadaşıyla buluşmak istedi. Pencerenin yanındaki bir masayı seçtiler. İkisinin de beğendiği bir film hakkında konuştular. Birlikte başka bir film izlemeye karar verdiler.","words":[["quiet","sessiz"],["café","kafe"],["choose","seçmek"],["both","ikisi de"],["agree","aynı fikirde olmak"]]},{"level":"A2","title":"Emma The Lost Dog 9","text":"One afternoon, Emma went to the street. Emma wanted to help a lost dog. The dog had no name tag. A kind woman called the local animal centre. The owner came and took the dog home.","tr":"Bir öğleden sonra, Emma sokağa gitti. Emma, kaybolmuş bir köpeğe yardım etmek istedi. Köpeğin üzerinde isim etiketi yoktu. Nazik bir kadın yerel hayvan merkezini aradı. Sahibi geldi ve köpeği eve götürdü.","words":[["lost","kayıp"],["dog","köpek"],["tag","etiket"],["local","yerel"],["owner","sahip"]]},{"level":"A2","title":"Emma A Clean Room 9","text":"One afternoon, Emma went to the bedroom. Emma wanted to clean her room. She put her clothes in the wardrobe. Then she cleaned the desk and opened the window. The room looked bright and tidy.","tr":"Bir öğleden sonra, Emma yatak odasına gitti. Emma, odasını temizlemek istedi. Kıyafetlerini gardıroba yerleştirdi. Sonra masayı temizledi ve pencereyi açtı. Oda aydınlık ve düzenli görünüyordu.","words":[["clean","temizlemek"],["clothes","kıyafetler"],["wardrobe","gardırop"],["window","pencere"],["tidy","düzenli"]]},{"level":"A2","title":"Emma A Football Match 9","text":"One afternoon, Emma went to the sports ground. Emma wanted to watch a football match. His favourite team played against a strong team. The match was exciting until the last minute. His team scored and won the game.","tr":"Bir öğleden sonra, Emma spor sahasına gitti. Emma, bir futbol maçı izlemek istedi. En sevdiği takım güçlü bir takımla karşılaştı. Maç son dakikaya kadar heyecanlı geçti. Takımı gol attı ve maçı kazandı.","words":[["match","maç"],["team","takım"],["against","karşı"],["exciting","heyecanlı"],["score","gol atmak"]]},{"level":"A2","title":"Emma A Useful Map 9","text":"One afternoon, Emma went to the city centre. Emma wanted to find a museum. She looked at the map on her phone. A man gave her clear directions. She arrived at the museum without trouble.","tr":"Bir öğleden sonra, Emma şehir merkezine gitti. Emma, bir müze bulmak istedi. Telefonundaki haritaya baktı. Bir adam ona açık bir yol tarifi verdi. Müzeye sorunsuz bir şekilde ulaştı.","words":[["map","harita"],["museum","müze"],["direction","yol tarifi"],["arrive","varmak"],["trouble","sorun"]]},{"level":"A2","title":"Emma The Garden Flowers 9","text":"One afternoon, Emma went to the garden. Emma wanted to plant some flowers. She chose yellow and purple flowers. She watered them every evening. After a few weeks, the garden looked beautiful.","tr":"Bir öğleden sonra, Emma bahçeye gitti. Emma, birkaç çiçek dikmek istedi. Sarı ve mor çiçekler seçti. Onları her akşam suladı. Birkaç hafta sonra bahçe çok güzel görünüyordu.","words":[["plant","dikmek"],["flower","çiçek"],["purple","mor"],["water","sulamak"],["beautiful","güzel"]]},{"level":"A2","title":"Emma A Weekend Plan 9","text":"One afternoon, Emma went to the town centre. Emma wanted to make plans for the weekend. They wrote three ideas on a piece of paper. They chose a picnic if the weather was good. Everyone was excited about the plan.","tr":"Bir öğleden sonra, Emma şehir merkezine gitti. Emma, hafta sonu için plan yapmak istedi. Bir kâğıda üç fikir yazdılar. Hava güzel olursa pikniğe gitmeye karar verdiler. Herkes bu plan için heyecanlıydı.","words":[["weekend","hafta sonu"],["plan","plan"],["idea","fikir"],["picnic","piknik"],["excited","heyecanlı"]]},{"level":"A2","title":"Noah At the Market 10","text":"Last weekend, Noah went to the market. Noah wanted to buy fresh apples. He checked the prices and chose the red apples. The seller smiled and gave him a small bag. He was happy with him shopping.","tr":"Geçen hafta sonu, Noah pazara gitti. Noah, taze elma almak istedi. Elmaların fiyatlarını kontrol etti ve kırmızı olanları seçti. Satıcı gülümsedi ve ona küçük bir poşet verdi. Alışverişinden memnun kaldı.","words":[["market","pazar"],["price","fiyat"],["seller","satıcı"],["fresh","taze"],["choose","seçmek"]]},{"level":"A2","title":"Noah A Rainy Afternoon 10","text":"Last weekend, Noah went to the library. Noah wanted to borrow a book. He walked slowly because the streets were wet. Inside, he found an interesting story. He read the first pages on the bus home.","tr":"Geçen hafta sonu, Noah kütüphaneye gitti. Noah, bir kitap ödünç almak istedi. Sokaklar ıslak olduğu için yavaş yürüdü. İçeride ilginç bir hikâye buldu. Eve dönerken otobüste kitabın ilk sayfalarını okudu.","words":[["rainy","yağmurlu"],["borrow","ödünç almak"],["wet","ıslak"],["inside","içeride"],["page","sayfa"]]},{"level":"A2","title":"Noah A New Recipe 10","text":"Last weekend, Noah went to the kitchen. Noah wanted to cook a new meal. He followed the recipe step by step. Her brother helped him cut the vegetables. The meal tasted better than they expected.","tr":"Geçen hafta sonu, Noah mutfağa gitti. Noah, yeni bir yemek pişirmek istedi. Tarifi adım adım uyguladı. Erkek kardeşi sebzeleri doğramasına yardım etti. Yemek, beklediklerinden daha lezzetli oldu.","words":[["recipe","tarif"],["meal","yemek"],["step","adım"],["vegetable","sebze"],["taste","tadı olmak"]]},{"level":"A2","title":"Noah The Missing Key 10","text":"Last weekend, Noah went to the garden. Noah wanted to look for his key. He checked his bag and his coat pockets. Then he saw the key near a flower pot. He was glad because he could go out.","tr":"Geçen hafta sonu, Noah bahçeye gitti. Noah, anahtarını aramak istedi. Çantasını ve montunun ceplerini kontrol etti. Sonra anahtarı bir saksının yanında gördü. Dışarı çıkabileceği için sevindi.","words":[["missing","kayıp"],["key","anahtar"],["pocket","cep"],["near","yanında"],["glad","memnun"]]},{"level":"A2","title":"Noah A Visit to Grandma 10","text":"Last weekend, Noah went to the grandmother's house. Noah wanted to visit his grandmother. They talked about school and family news. He made tea and brought homemade cake. He promised to visit again soon.","tr":"Geçen hafta sonu, Noah büyükannesinin evine gitti. Noah, büyükannesini ziyaret etmek istedi. Okul ve ailedeki gelişmeler hakkında konuştular. Büyükannesi çay hazırladı ve ev yapımı kek getirdi. Yakında tekrar ziyaret edeceğine söz verdi.","words":[["visit","ziyaret etmek"],["news","haber"],["homemade","ev yapımı"],["promise","söz vermek"],["again","tekrar"]]},{"level":"A2","title":"Noah The Bus Journey 10","text":"Last weekend, Noah went to the bus stop. Noah wanted to take the bus to town. The bus arrived a few minutes late. He found a seat next to the window. He enjoyed looking at the shops outside.","tr":"Geçen hafta sonu, Noah otobüs durağına gitti. Noah, kasabaya otobüsle gitmek istedi. Otobüs birkaç dakika gecikti. Pencerenin yanında bir koltuk buldu. Dışarıdaki dükkânlara bakmaktan keyif aldı.","words":[["journey","yolculuk"],["arrive","varmak"],["late","geç"],["seat","koltuk"],["outside","dışarıda"]]},{"level":"A2","title":"Noah A Helpful Neighbour 10","text":"Last weekend, Noah went to the neighbour's home. Noah wanted to help with a heavy box. The box was full of books. They carried it carefully upstairs. The neighbour thanked him with a warm smile.","tr":"Geçen hafta sonu, Noah komşusunun evine gitti. Noah, ağır bir kutuyu taşımaya yardım etmek istedi. Kutu kitaplarla doluydu. Kutuyu dikkatlice üst kata taşıdılar. Komşusu ona içten bir gülümsemeyle teşekkür etti.","words":[["neighbour","komşu"],["heavy","ağır"],["full","dolu"],["carefully","dikkatlice"],["thank","teşekkür etmek"]]},{"level":"A2","title":"Noah At the Park 10","text":"Last weekend, Noah went to the park. Noah wanted to take a long walk. The weather was cool but sunny. He watched children play near the trees. He returned home feeling relaxed.","tr":"Geçen hafta sonu, Noah parka gitti. Noah, uzun bir yürüyüş yapmak istedi. Hava serin ama güneşliydi. Ağaçların yakınında oynayan çocukları izledi. Rahatlamış hissederek eve döndü.","words":[["park","park"],["weather","hava"],["sunny","güneşli"],["watch","izlemek"],["relaxed","rahatlamış"]]},{"level":"A2","title":"Noah A Small Birthday Party 10","text":"Last weekend, Noah went to the friend's house. Noah wanted to go to a birthday party. There were colourful balloons in the room. Everyone sang and shared a large cake. It was a lovely evening.","tr":"Geçen hafta sonu, Noah arkadaşının evine gitti. Noah, doğum günü partisine gitmek istedi. Odada rengârenk balonlar vardı. Herkes şarkı söyledi ve büyük pastayı paylaştı. Çok güzel bir akşam geçirdiler.","words":[["birthday","doğum günü"],["party","parti"],["balloon","balon"],["share","paylaşmak"],["lovely","hoş"]]},{"level":"A2","title":"Noah The Early Train 10","text":"Last weekend, Noah went to the train station. Noah wanted to catch an early train. He left home before sunrise. He bought a ticket and waited on the platform. The train journey was quiet and comfortable.","tr":"Geçen hafta sonu, Noah tren istasyonuna gitti. Noah, erken trene yetişmek istedi. Güneş doğmadan evden çıktı. Bir bilet aldı ve peronda bekledi. Tren yolculuğu sakin ve rahattı.","words":[["early","erken"],["sunrise","gün doğumu"],["ticket","bilet"],["platform","peron"],["comfortable","rahat"]]},{"level":"A2","title":"Noah A Day at the Beach 10","text":"Last weekend, Noah went to the beach. Noah wanted to spend the day by the sea. They took sandwiches and cold water. The children built a sandcastle. They watched the sunset before going home.","tr":"Geçen hafta sonu, Noah sahile gitti. Noah, günü deniz kenarında geçirmek istedi. Yanlarına sandviç ve soğuk su aldılar. Çocuklar kumdan kale yaptı. Eve gitmeden önce gün batımını izlediler.","words":[["beach","sahil"],["sea","deniz"],["sandwich","sandviç"],["sandcastle","kumdan kale"],["sunset","gün batımı"]]},{"level":"A2","title":"Noah The New Student 10","text":"Last weekend, Noah went to the classroom. Noah wanted to meet a new student. The new student looked a little nervous. He showed him the classroom and introduced him friends. Soon they were talking like old friends.","tr":"Geçen hafta sonu, Noah sınıfa gitti. Noah, yeni bir öğrenciyle tanışmak istedi. Yeni öğrenci biraz gergin görünüyordu. Ona sınıfı gösterdi ve arkadaşlarıyla tanıştırdı. Kısa süre sonra eski arkadaşlar gibi sohbet ediyorlardı.","words":[["student","öğrenci"],["nervous","gergin"],["introduce","tanıştırmak"],["soon","yakında"],["friend","arkadaş"]]},{"level":"A2","title":"Noah A Broken Bicycle 10","text":"Last weekend, Noah went to the garage. Noah wanted to repair his bicycle. The front wheel was making a strange noise. His father showed him how to fix it. After that, the bicycle worked well again.","tr":"Geçen hafta sonu, Noah garaja gitti. Noah, bisikletini tamir etmek istedi. Ön tekerlek garip bir ses çıkarıyordu. Babası ona bisikleti nasıl tamir edeceğini gösterdi. Bundan sonra bisiklet yeniden düzgün çalıştı.","words":[["broken","bozuk"],["bicycle","bisiklet"],["wheel","tekerlek"],["repair","tamir etmek"],["fix","onarmak"]]},{"level":"A2","title":"Noah A Quiet Café 10","text":"Last weekend, Noah went to the café. Noah wanted to meet a friend for coffee. They chose a table by the window. They talked about a film they both liked. They agreed to watch another film together.","tr":"Geçen hafta sonu, Noah kafeye gitti. Noah, kahve içmek için bir arkadaşıyla buluşmak istedi. Pencerenin yanındaki bir masayı seçtiler. İkisinin de beğendiği bir film hakkında konuştular. Birlikte başka bir film izlemeye karar verdiler.","words":[["quiet","sessiz"],["café","kafe"],["choose","seçmek"],["both","ikisi de"],["agree","aynı fikirde olmak"]]},{"level":"A2","title":"Noah The Lost Dog 10","text":"Last weekend, Noah went to the street. Noah wanted to help a lost dog. The dog had no name tag. A kind woman called the local animal centre. The owner came and took the dog home.","tr":"Geçen hafta sonu, Noah sokağa gitti. Noah, kaybolmuş bir köpeğe yardım etmek istedi. Köpeğin üzerinde isim etiketi yoktu. Nazik bir kadın yerel hayvan merkezini aradı. Sahibi geldi ve köpeği eve götürdü.","words":[["lost","kayıp"],["dog","köpek"],["tag","etiket"],["local","yerel"],["owner","sahip"]]},{"level":"A2","title":"Noah A Clean Room 10","text":"Last weekend, Noah went to the bedroom. Noah wanted to clean his room. He put him clothes in the wardrobe. Then he cleaned the desk and opened the window. The room looked bright and tidy.","tr":"Geçen hafta sonu, Noah yatak odasına gitti. Noah, odasını temizlemek istedi. Kıyafetlerini gardıroba yerleştirdi. Sonra masayı temizledi ve pencereyi açtı. Oda aydınlık ve düzenli görünüyordu.","words":[["clean","temizlemek"],["clothes","kıyafetler"],["wardrobe","gardırop"],["window","pencere"],["tidy","düzenli"]]},{"level":"A2","title":"Noah A Football Match 10","text":"Last weekend, Noah went to the sports ground. Noah wanted to watch a football match. His favourite team played against a strong team. The match was exciting until the last minute. His team scored and won the game.","tr":"Geçen hafta sonu, Noah spor sahasına gitti. Noah, bir futbol maçı izlemek istedi. En sevdiği takım güçlü bir takımla karşılaştı. Maç son dakikaya kadar heyecanlı geçti. Takımı gol attı ve maçı kazandı.","words":[["match","maç"],["team","takım"],["against","karşı"],["exciting","heyecanlı"],["score","gol atmak"]]},{"level":"A2","title":"Noah A Useful Map 10","text":"Last weekend, Noah went to the city centre. Noah wanted to find a museum. He looked at the map on him phone. A man gave him clear directions. He arrived at the museum without trouble.","tr":"Geçen hafta sonu, Noah şehir merkezine gitti. Noah, bir müze bulmak istedi. Telefonundaki haritaya baktı. Bir adam ona açık bir yol tarifi verdi. Müzeye sorunsuz bir şekilde ulaştı.","words":[["map","harita"],["museum","müze"],["direction","yol tarifi"],["arrive","varmak"],["trouble","sorun"]]},{"level":"A2","title":"Noah The Garden Flowers 10","text":"Last weekend, Noah went to the garden. Noah wanted to plant some flowers. He chose yellow and purple flowers. He watered them every evening. After a few weeks, the garden looked beautiful.","tr":"Geçen hafta sonu, Noah bahçeye gitti. Noah, birkaç çiçek dikmek istedi. Sarı ve mor çiçekler seçti. Onları her akşam suladı. Birkaç hafta sonra bahçe çok güzel görünüyordu.","words":[["plant","dikmek"],["flower","çiçek"],["purple","mor"],["water","sulamak"],["beautiful","güzel"]]},{"level":"A2","title":"Noah A Weekend Plan 10","text":"Last weekend, Noah went to the town centre. Noah wanted to make plans for the weekend. They wrote three ideas on a piece of paper. They chose a picnic if the weather was good. Everyone was excited about the plan.","tr":"Geçen hafta sonu, Noah şehir merkezine gitti. Noah, hafta sonu için plan yapmak istedi. Bir kâğıda üç fikir yazdılar. Hava güzel olursa pikniğe gitmeye karar verdiler. Herkes bu plan için heyecanlıydı.","words":[["weekend","hafta sonu"],["plan","plan"],["idea","fikir"],["picnic","piknik"],["excited","heyecanlı"]]}];
+window.A2_STORIES = [
+  {
+    "level": "A2",
+    "unit": "Daily life",
+    "type": "Hikâye",
+    "title": "The Wrong Bus",
+    "text": "Emma got on the number 16 bus on Saturday. She wanted to visit the city museum. After ten minutes, she noticed that the streets looked unfamiliar. The driver told her to take bus 18. A woman at the next stop helped her read the map. Emma arrived twenty minutes later.",
+    "tr": "Emma cumartesi günü 16 numaralı otobüse bindi. Şehir müzesini ziyaret etmek istiyordu. On dakika sonra sokakların tanıdık olmadığını fark etti. Şoför ona 18 numaralı otobüse binmesini söyledi. Bir kadın haritayı okumasına yardım etti. Emma yirmi dakika sonra vardı.",
+    "words": [
+      [
+        "notice",
+        "fark etmek"
+      ],
+      [
+        "unfamiliar",
+        "tanıdık olmayan"
+      ],
+      [
+        "driver",
+        "şoför"
+      ],
+      [
+        "next stop",
+        "sonraki durak"
+      ],
+      [
+        "arrive",
+        "varmak"
+      ]
+    ],
+    "focus": "Simple Past · yön sorma",
+    "questions": [
+      {
+        "q": "Why did Emma ask the driver?",
+        "a": [
+          "She was hungry.",
+          "The streets looked unfamiliar.",
+          "She lost her bag."
+        ],
+        "c": 1,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "Which bus did she need?",
+        "a": [
+          "16",
+          "18",
+          "20"
+        ],
+        "c": 1,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "Who helped her?",
+        "a": [
+          "A woman at the stop",
+          "The museum guide",
+          "Her friend"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      }
+    ],
+    "prompt": "Yanlış otobüse bindiğin bir durumu üç İngilizce cümleyle anlat."
+  },
+  {
+    "level": "A2",
+    "unit": "Social communication",
+    "type": "Günlük metin",
+    "title": "A Weekend Invitation",
+    "text": "Hi Alex, would you like to come to our house on Sunday? My parents are making lunch, and my cousin is visiting from Bristol. We are going to eat at one o’clock. After lunch, we can walk by the river if the weather is nice. Please bring a jacket because it may be cold. Let me know by Friday. Best, Sam.",
+    "tr": "Merhaba Alex, pazar günü evimize gelmek ister misin? Ailem öğle yemeği hazırlıyor ve kuzenim Bristol'dan geliyor. Saat birde yemek yiyeceğiz. Hava güzelse nehir kenarında yürüyebiliriz. Soğuk olabileceği için ceket getir. Cuma gününe kadar haber ver. Sevgiler, Sam.",
+    "words": [
+      [
+        "invitation",
+        "davet"
+      ],
+      [
+        "cousin",
+        "kuzen"
+      ],
+      [
+        "by Friday",
+        "cumaya kadar"
+      ],
+      [
+        "bring",
+        "getirmek"
+      ],
+      [
+        "let me know",
+        "bana haber ver"
+      ]
+    ],
+    "focus": "Be going to / can · davet",
+    "questions": [
+      {
+        "q": "When is the lunch?",
+        "a": [
+          "Saturday at one",
+          "Sunday at one",
+          "Sunday at two"
+        ],
+        "c": 1,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "Why should Alex bring a jacket?",
+        "a": [
+          "It may be cold.",
+          "They will swim.",
+          "It is raining now."
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "When should Alex reply?",
+        "a": [
+          "By Friday",
+          "On Sunday",
+          "Next week"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      }
+    ],
+    "prompt": "Bir arkadaşını hafta sonu için davet eden kısa bir İngilizce mesaj yaz."
+  },
+  {
+    "level": "A2",
+    "unit": "Travel",
+    "type": "Bilgilendirme",
+    "title": "A Notice at the Hotel",
+    "text": "Dear guests, breakfast is served from 7:00 to 10:00 in the dining room on the ground floor. Please leave your room key at reception when you go out. If you need a taxi, speak to the receptionist. Check-out is before 11:00 a.m. You can leave your bags in the luggage room after check-out. We hope you enjoy your stay.",
+    "tr": "Değerli misafirler, kahvaltı zemin kattaki yemek salonunda 07.00–10.00 arasında servis edilir. Dışarı çıkarken oda anahtarınızı resepsiyona bırakın. Taksi için resepsiyon görevlisiyle konuşun. Çıkış saati 11.00'den öncedir. Çıkıştan sonra çantalarınızı bagaj odasında bırakabilirsiniz.",
+    "words": [
+      [
+        "guest",
+        "misafir"
+      ],
+      [
+        "ground floor",
+        "zemin kat"
+      ],
+      [
+        "reception",
+        "resepsiyon"
+      ],
+      [
+        "check-out",
+        "çıkış işlemi"
+      ],
+      [
+        "luggage",
+        "bagaj"
+      ]
+    ],
+    "focus": "Yönergeler · saatler",
+    "questions": [
+      {
+        "q": "Where is breakfast served?",
+        "a": [
+          "At reception",
+          "On the ground floor",
+          "In the luggage room"
+        ],
+        "c": 1,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "What should guests do with the key?",
+        "a": [
+          "Leave it at reception",
+          "Take it home",
+          "Put it in a bag"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "Can guests leave bags after check-out?",
+        "a": [
+          "Yes, in the luggage room",
+          "No",
+          "Only in the dining room"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      }
+    ],
+    "prompt": "Bir otel için üç basit kuralı İngilizce yaz."
+  },
+  {
+    "level": "A2",
+    "unit": "Health",
+    "type": "Hikâye",
+    "title": "A Visit to the Pharmacy",
+    "text": "David woke up with a headache and a sore throat. He had an important meeting, but he did not feel well. On his way to work, he stopped at a pharmacy. The pharmacist asked if he had a fever. David said no, but he had a cough. The pharmacist advised him to drink water and rest. David bought some medicine and decided to work from home.",
+    "tr": "David baş ağrısı ve boğaz ağrısıyla uyandı. Önemli bir toplantısı vardı ama iyi hissetmiyordu. İşe giderken eczaneye uğradı. Eczacı ateşi olup olmadığını sordu. David ateşi olmadığını ama öksürdüğünü söyledi. Eczacı su içmesini ve dinlenmesini önerdi. David ilaç aldı ve evden çalışmaya karar verdi.",
+    "words": [
+      [
+        "headache",
+        "baş ağrısı"
+      ],
+      [
+        "sore throat",
+        "boğaz ağrısı"
+      ],
+      [
+        "pharmacist",
+        "eczacı"
+      ],
+      [
+        "fever",
+        "ateş"
+      ],
+      [
+        "rest",
+        "dinlenmek"
+      ]
+    ],
+    "focus": "Simple Past · sağlık kelimeleri",
+    "questions": [
+      {
+        "q": "What was wrong with David?",
+        "a": [
+          "A headache and sore throat",
+          "A broken arm",
+          "A stomach ache"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "What did the pharmacist advise?",
+        "a": [
+          "To run",
+          "To drink water and rest",
+          "To skip dinner"
+        ],
+        "c": 1,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "Where did David work?",
+        "a": [
+          "At home",
+          "At the pharmacy",
+          "At the office"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      }
+    ],
+    "prompt": "Kendini iyi hissetmediğinde ne yaptığını üç cümleyle anlat."
+  },
+  {
+    "level": "A2",
+    "unit": "Shopping",
+    "type": "Günlük metin",
+    "title": "Returning a Jacket",
+    "text": "Customer: Good afternoon. I bought this jacket yesterday, but it is too small. Assistant: Do you have the receipt? Customer: Yes, here it is. Can I change it for a larger size? Assistant: Of course. What size do you need? Customer: A large, please. Assistant: Let me check. Yes, we have one. Customer: Thank you for your help.",
+    "tr": "Müşteri: İyi günler. Bu ceketi dün aldım ama çok küçük. Görevli: Fişiniz var mı? Müşteri: Evet, burada. Daha büyük bedenle değiştirebilir miyim? Görevli: Elbette. Hangi bedene ihtiyacınız var? Müşteri: Large beden lütfen. Görevli: Kontrol edeyim. Evet, var. Müşteri: Yardımınız için teşekkür ederim.",
+    "words": [
+      [
+        "receipt",
+        "fiş"
+      ],
+      [
+        "too small",
+        "çok küçük"
+      ],
+      [
+        "change",
+        "değiştirmek"
+      ],
+      [
+        "larger",
+        "daha büyük"
+      ],
+      [
+        "of course",
+        "elbette"
+      ]
+    ],
+    "focus": "Can · mağazada rica",
+    "questions": [
+      {
+        "q": "Why does the customer want to change the jacket?",
+        "a": [
+          "It is too small.",
+          "It is expensive.",
+          "It is dirty."
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "What does the assistant ask for?",
+        "a": [
+          "A passport",
+          "The receipt",
+          "A phone number"
+        ],
+        "c": 1,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "Which size does the customer need?",
+        "a": [
+          "Small",
+          "Medium",
+          "Large"
+        ],
+        "c": 2,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      }
+    ],
+    "prompt": "Bir mağazada ürün değiştirmek için kullanacağın üç cümle yaz."
+  },
+  {
+    "level": "A2",
+    "unit": "Work",
+    "type": "Bilgilendirme",
+    "title": "Working from Home",
+    "text": "Hello Maria, I can't come to the office this morning because a heating engineer is visiting my flat. I will work from home until lunchtime. I have already finished the report, and I will send it before 12. If you need anything, please call me. I should be at the office by 1:30. Best wishes, Nina.",
+    "tr": "Merhaba Maria, ısıtma teknisyeni dairemi ziyaret edeceği için bu sabah ofise gelemiyorum. Öğle yemeğine kadar evden çalışacağım. Raporu çoktan bitirdim ve saat 12'den önce göndereceğim. Bir şeye ihtiyacın olursa beni ara. Saat 13.30'a kadar ofiste olmalıyım. Sevgiler, Nina.",
+    "words": [
+      [
+        "engineer",
+        "teknisyen"
+      ],
+      [
+        "flat",
+        "daire"
+      ],
+      [
+        "until",
+        "-e kadar"
+      ],
+      [
+        "already",
+        "çoktan"
+      ],
+      [
+        "by 12",
+        "12'ye kadar"
+      ]
+    ],
+    "focus": "Present Perfect ve will",
+    "questions": [
+      {
+        "q": "Why is Nina staying at home?",
+        "a": [
+          "An engineer is visiting her flat.",
+          "She is on holiday.",
+          "She is ill."
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "Has Nina finished the report?",
+        "a": [
+          "Yes, she has.",
+          "No, she hasn't.",
+          "We don't know."
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "When should she be at the office?",
+        "a": [
+          "At 12",
+          "By 1:30",
+          "At 3:30"
+        ],
+        "c": 1,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      }
+    ],
+    "prompt": "Evden çalışacağını açıklayan kısa bir İngilizce e-posta yaz."
+  },
+  {
+    "level": "A2",
+    "unit": "Neighbours",
+    "type": "Hikâye",
+    "title": "The New Neighbour",
+    "text": "A new family moved into the flat next door last week. Yesterday, I met their daughter Lily in the garden. She was carrying two heavy bags, so I offered to help. We talked while we walked upstairs. Lily said her family had moved from Spain and she was looking for a language course. I recommended the community centre near the library.",
+    "tr": "Geçen hafta yan daireye yeni bir aile taşındı. Dün bahçede kızları Lily ile tanıştım. İki ağır çanta taşıyordu, bu yüzden yardım etmeyi teklif ettim. Yukarı çıkarken sohbet ettik. Lily ailesinin İspanya'dan taşındığını ve dil kursu aradığını söyledi. Kütüphane yakınındaki toplum merkezini önerdim.",
+    "words": [
+      [
+        "next door",
+        "yan dairede"
+      ],
+      [
+        "heavy",
+        "ağır"
+      ],
+      [
+        "offer",
+        "teklif etmek"
+      ],
+      [
+        "recommend",
+        "önermek"
+      ],
+      [
+        "community centre",
+        "toplum merkezi"
+      ]
+    ],
+    "focus": "Past Continuous ve Simple Past",
+    "questions": [
+      {
+        "q": "Where did the narrator meet Lily?",
+        "a": [
+          "In the garden",
+          "At a café",
+          "At the library"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "Where did Lily move from?",
+        "a": [
+          "Spain",
+          "Italy",
+          "France"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "What did the narrator recommend?",
+        "a": [
+          "A community centre",
+          "A hotel",
+          "A restaurant"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      }
+    ],
+    "prompt": "Yeni tanıştığın bir komşuya nasıl yardım edebileceğini yaz."
+  },
+  {
+    "level": "A2",
+    "unit": "Food",
+    "type": "Günlük metin",
+    "title": "A Simple Vegetable Soup",
+    "text": "You need two carrots, one potato, an onion and a little oil. First, wash and cut the vegetables. Heat the oil in a large pan and cook the onion for two minutes. Add the carrots and potato. Pour in four cups of water and bring it to a boil. Cook for twenty minutes. Finally, add a little salt and serve the soup with bread.",
+    "tr": "İki havuç, bir patates, bir soğan ve biraz yağa ihtiyacınız var. Önce sebzeleri yıkayıp kesin. Büyük tencerede yağı ısıtın ve soğanı iki dakika pişirin. Havuç ve patatesi ekleyin. Dört bardak su koyup kaynatın. Yirmi dakika pişirin. Son olarak tuz ekleyip ekmekle servis edin.",
+    "words": [
+      [
+        "wash",
+        "yıkamak"
+      ],
+      [
+        "cut",
+        "kesmek"
+      ],
+      [
+        "heat",
+        "ısıtmak"
+      ],
+      [
+        "add",
+        "eklemek"
+      ],
+      [
+        "boil",
+        "kaynatmak"
+      ]
+    ],
+    "focus": "Emir cümleleri ve sıra ifadeleri",
+    "questions": [
+      {
+        "q": "What should you do first?",
+        "a": [
+          "Add salt",
+          "Wash and cut the vegetables",
+          "Serve the soup"
+        ],
+        "c": 1,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "How long should the soup cook?",
+        "a": [
+          "2 minutes",
+          "10 minutes",
+          "20 minutes"
+        ],
+        "c": 2,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "What do you add at the end?",
+        "a": [
+          "Salt",
+          "Milk",
+          "Sugar"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      }
+    ],
+    "prompt": "Sevdiğin bir yemeğin tarifini dört İngilizce emir cümlesiyle anlat."
+  },
+  {
+    "level": "A2",
+    "unit": "Travel",
+    "type": "Bilgilendirme",
+    "title": "A Day in Edinburgh",
+    "text": "Last spring, Jack spent a weekend in Edinburgh. He visited the old castle in the morning and took many photos. In the afternoon, he joined a walking tour. The guide told interesting stories about the city. Jack has travelled to several cities, but Edinburgh is one of his favourites. He wants to return one day.",
+    "tr": "Geçen ilkbahar Jack hafta sonunu Edinburgh'da geçirdi. Sabah eski kaleyi ziyaret etti ve fotoğraf çekti. Öğleden sonra yürüyüş turuna katıldı. Rehber şehir hakkında ilginç hikâyeler anlattı. Jack birkaç şehre seyahat etti ama Edinburgh en sevdiklerinden biri. Bir gün tekrar dönmek istiyor.",
+    "words": [
+      [
+        "castle",
+        "kale"
+      ],
+      [
+        "walking tour",
+        "yürüyüş turu"
+      ],
+      [
+        "guide",
+        "rehber"
+      ],
+      [
+        "favourite",
+        "favori"
+      ],
+      [
+        "return",
+        "geri dönmek"
+      ]
+    ],
+    "focus": "Simple Past ve Present Perfect",
+    "questions": [
+      {
+        "q": "When did Jack visit Edinburgh?",
+        "a": [
+          "Last spring",
+          "Last winter",
+          "Next summer"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "What did he do in the afternoon?",
+        "a": [
+          "Went shopping",
+          "Joined a walking tour",
+          "Visited a beach"
+        ],
+        "c": 1,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "Does Jack want to return?",
+        "a": [
+          "Yes, he does.",
+          "No, he doesn't.",
+          "It is not mentioned."
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      }
+    ],
+    "prompt": "Ziyaret ettiğin bir yeri üç İngilizce cümleyle anlat."
+  },
+  {
+    "level": "A2",
+    "unit": "Weather",
+    "type": "Hikâye",
+    "title": "A Picnic in the Rain",
+    "text": "Mia and her friends were planning a picnic for Sunday. They prepared sandwiches, fruit and cold drinks. On Sunday morning, the sky was dark and it started to rain. They did not want to cancel the day, so Mia suggested meeting at her house. Everyone arrived before noon. They played board games, listened to music and ate together. Everyone had a good time.",
+    "tr": "Mia ve arkadaşları pazar günü piknik planlıyordu. Sandviç, meyve ve soğuk içecekler hazırladılar. Pazar sabahı gökyüzü karardı ve yağmur başladı. Günü iptal etmek istemediler, bu yüzden Mia evinde buluşmayı önerdi. Herkes öğleden önce geldi. Kutu oyunları oynadılar, müzik dinlediler ve birlikte yemek yediler. Herkes güzel vakit geçirdi.",
+    "words": [
+      [
+        "prepare",
+        "hazırlamak"
+      ],
+      [
+        "cancel",
+        "iptal etmek"
+      ],
+      [
+        "suggest",
+        "önermek"
+      ],
+      [
+        "board game",
+        "kutu oyunu"
+      ],
+      [
+        "have a good time",
+        "iyi vakit geçirmek"
+      ]
+    ],
+    "focus": "Past Continuous ve Simple Past",
+    "questions": [
+      {
+        "q": "What happened on Sunday morning?",
+        "a": [
+          "It started to rain.",
+          "It snowed.",
+          "It became hot."
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "Where did they meet instead?",
+        "a": [
+          "At Mia's house",
+          "At the beach",
+          "At a café"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "Did they enjoy the day?",
+        "a": [
+          "Yes, they did.",
+          "No, they went home.",
+          "They cancelled everything."
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      }
+    ],
+    "prompt": "Hava planını değiştirdiğinde ne yaptığını üç cümleyle anlat."
+  },
+  {
+    "level": "A2",
+    "unit": "Healthy living",
+    "type": "Günlük metin",
+    "title": "Small Steps for Better Sleep",
+    "text": "Good sleep is important for your health. Try to go to bed at the same time every night. Avoid coffee late in the evening because it can keep you awake. Turn off your phone at least thirty minutes before bed. A short walk during the day can help you sleep better. If you cannot sleep, stay calm and give yourself time to relax.",
+    "tr": "İyi uyku sağlığınız için önemlidir. Her gece aynı saatte yatmaya çalışın. Akşam geç saatlerde kahveden kaçının çünkü sizi uyanık tutabilir. Yatmadan en az otuz dakika önce telefonunuzu kapatın. Gün içinde kısa yürüyüş daha iyi uyumanıza yardımcı olabilir. Uyuyamıyorsanız sakin kalın ve rahatlamak için kendinize zaman tanıyın.",
+    "words": [
+      [
+        "avoid",
+        "kaçınmak"
+      ],
+      [
+        "late in the evening",
+        "akşam geç saatlerde"
+      ],
+      [
+        "at least",
+        "en az"
+      ],
+      [
+        "awake",
+        "uyanık"
+      ],
+      [
+        "relax",
+        "rahatlamak"
+      ]
+    ],
+    "focus": "Should ve emir cümleleri",
+    "questions": [
+      {
+        "q": "Why should you avoid coffee late in the evening?",
+        "a": [
+          "It can keep you awake.",
+          "It is expensive.",
+          "It makes you hungry."
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "When should you turn off your phone?",
+        "a": [
+          "Before bed",
+          "After breakfast",
+          "At noon"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "What should you do if you cannot sleep?",
+        "a": [
+          "Stay calm",
+          "Drink more coffee",
+          "Watch a film"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      }
+    ],
+    "prompt": "Daha iyi bir günlük rutin için üç İngilizce tavsiye yaz."
+  },
+  {
+    "level": "A2",
+    "unit": "Communication",
+    "type": "Bilgilendirme",
+    "title": "A Lost Wallet",
+    "text": "Hi Ben, I think I left my wallet in your car yesterday. It is brown and has my bank card and driving licence inside. Could you please check under the passenger seat? I need it before my train tomorrow morning. If you find it, please send me a message. I can collect it from your house this evening. Thanks, Oliver.",
+    "tr": "Merhaba Ben, sanırım cüzdanımı dün arabanda unuttum. Kahverengi ve içinde banka kartım ile ehliyetim var. Yolcu koltuğunun altını kontrol edebilir misin? Yarın sabahki trenimden önce ona ihtiyacım var. Bulursan bana mesaj gönder. Bu akşam evinden alabilirim. Teşekkürler, Oliver.",
+    "words": [
+      [
+        "wallet",
+        "cüzdan"
+      ],
+      [
+        "leave",
+        "unutup bırakmak"
+      ],
+      [
+        "driving licence",
+        "ehliyet"
+      ],
+      [
+        "passenger seat",
+        "yolcu koltuğu"
+      ],
+      [
+        "collect",
+        "gidip almak"
+      ]
+    ],
+    "focus": "Could you please · rica",
+    "questions": [
+      {
+        "q": "Where might the wallet be?",
+        "a": [
+          "Under the passenger seat",
+          "At the station",
+          "In a shop"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "Why does Oliver need it soon?",
+        "a": [
+          "He has a train tomorrow morning.",
+          "He is buying a car.",
+          "He is going swimming."
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      },
+      {
+        "q": "When can Oliver collect it?",
+        "a": [
+          "This evening",
+          "Next month",
+          "Tomorrow afternoon"
+        ],
+        "c": 0,
+        "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
+      }
+    ],
+    "prompt": "Kayıp bir eşyan hakkında arkadaşına kısa bir İngilizce mesaj yaz."
+  }
+];
