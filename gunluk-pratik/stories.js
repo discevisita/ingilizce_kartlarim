@@ -6882,5 +6882,1277 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Gezi otobüsü için bilet al ve biletin neleri kapsadığını öğren."
+  },
+  {
+    "title": "At the Car Rental Desk",
+    "unit": "Airport · Car rental",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Customer: Hello. I have a reservation for a small car.\nAgent: Certainly. Could I see your driving licence and passport?\nCustomer: Of course. Here you are.\nAgent: Thank you. Would you like insurance?\nCustomer: Is basic insurance included in the price?\nAgent: Yes, but full cover costs extra.\nCustomer: How much is the extra cover?\nAgent: It's twelve pounds per day.\nCustomer: Does the car have a built-in navigation system?\nAgent: Yes. The keys are here, and the car is in space 24.\nCustomer: Great. What time should I return it?\nAgent: By six o'clock on Friday.\nCustomer: Thank you.",
+    "tr": "Müşteri: Merhaba. Küçük bir araba için rezervasyonum var.\nGörevli: Elbette. Ehliyetinizi ve pasaportunuzu görebilir miyim?\nMüşteri: Tabii. Buyurun.\nGörevli: Teşekkürler. Sigorta ister misiniz?\nMüşteri: Temel sigorta fiyata dâhil mi?\nGörevli: Evet ama tam kapsamlı sigorta ekstra ücrete tabi.\nMüşteri: Ek sigorta ne kadar?\nGörevli: Günlük on iki sterlin.\nMüşteri: Arabada yerleşik navigasyon sistemi var mı?\nGörevli: Evet. Anahtarlar burada ve araba 24 numaralı yerde.\nMüşteri: Harika. Arabayı saat kaçta iade etmeliyim?\nGörevli: Cuma günü saat altıya kadar.\nMüşteri: Teşekkür ederim.",
+    "focus": "Car hire · Have to / should · Insurance questions",
+    "words": [
+      [
+        "car rental",
+        "araba kiralama"
+      ],
+      [
+        "reservation",
+        "rezervasyon"
+      ],
+      [
+        "small car",
+        "küçük araba"
+      ],
+      [
+        "agent",
+        "görevli"
+      ],
+      [
+        "driving licence",
+        "ehliyet"
+      ],
+      [
+        "passport",
+        "pasaport"
+      ],
+      [
+        "insurance",
+        "sigorta"
+      ],
+      [
+        "basic",
+        "temel"
+      ],
+      [
+        "included",
+        "dâhil"
+      ],
+      [
+        "price",
+        "fiyat"
+      ],
+      [
+        "full cover",
+        "tam kapsamlı sigorta"
+      ],
+      [
+        "extra",
+        "ekstra"
+      ],
+      [
+        "cost",
+        "ücret tutmak"
+      ],
+      [
+        "per day",
+        "günlük"
+      ],
+      [
+        "built-in",
+        "yerleşik"
+      ],
+      [
+        "navigation system",
+        "navigasyon sistemi"
+      ],
+      [
+        "key",
+        "anahtar"
+      ],
+      [
+        "space",
+        "park yeri"
+      ],
+      [
+        "return",
+        "iade etmek"
+      ],
+      [
+        "by six o'clock",
+        "saat altıya kadar"
+      ],
+      [
+        "Would you like...?",
+        "İster misiniz?"
+      ],
+      [
+        "Could I see...?",
+        "Görebilir miyim?"
+      ],
+      [
+        "How much...?",
+        "Ne kadar?"
+      ],
+      [
+        "Here you are",
+        "Buyurun"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which documents does the agent ask to see?",
+        "a": [
+          "A driving licence and passport",
+          "A hotel booking and ticket",
+          "A bank statement"
+        ],
+        "c": "A bank statement",
+        "why": 0
+      },
+      {
+        "q": "How much is the extra insurance per day?",
+        "a": [
+          "£10",
+          "£12",
+          "£20"
+        ],
+        "c": "£20",
+        "why": 1
+      },
+      {
+        "q": "When must the car be returned?",
+        "a": [
+          "Friday by six",
+          "Saturday morning",
+          "Friday at noon"
+        ],
+        "c": "Friday at noon",
+        "why": 0
+      }
+    ],
+    "prompt": "Araba kiralarken sigorta, navigasyon ve iade saati hakkında soru sor."
+  },
+  {
+    "title": "Reporting Lost Luggage",
+    "unit": "Airport · Lost property",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Traveller: Excuse me. My suitcase hasn't arrived.\nStaff: I'm sorry about that. Could you describe it?\nTraveller: It's a medium-sized blue suitcase with a red tag.\nStaff: Do you have your baggage receipt?\nTraveller: Yes. Here is the number.\nStaff: Thank you. I'll make a report.\nTraveller: When will I hear from you?\nStaff: We will contact you as soon as we find it.\nTraveller: Can you deliver it to my hotel?\nStaff: Yes, if we locate it today.\nTraveller: Thank you. This is my hotel address.\nStaff: That's fine. Please keep this reference number.\nTraveller: I will.",
+    "tr": "Yolcu: Affedersiniz. Bavulum gelmedi.\nGörevli: Buna üzüldüm. Onu tarif edebilir misiniz?\nYolcu: Kırmızı etiketli, orta boy mavi bir bavul.\nGörevli: Bagaj fişiniz var mı?\nYolcu: Evet. Numarası burada.\nGörevli: Teşekkürler. Bir rapor oluşturacağım.\nYolcu: Sizden ne zaman haber alırım?\nGörevli: Onu bulur bulmaz sizinle iletişime geçeceğiz.\nYolcu: Otelime teslim edebilir misiniz?\nGörevli: Evet, bugün bulursak.\nYolcu: Teşekkürler. Otel adresim bu.\nGörevli: Tamam. Lütfen bu referans numarasını saklayın.\nYolcu: Saklayacağım.",
+    "focus": "Lost luggage · Present Perfect · will / as soon as",
+    "words": [
+      [
+        "suitcase",
+        "bavul"
+      ],
+      [
+        "arrive",
+        "varmak"
+      ],
+      [
+        "describe",
+        "tarif etmek"
+      ],
+      [
+        "medium-sized",
+        "orta boy"
+      ],
+      [
+        "blue",
+        "mavi"
+      ],
+      [
+        "red tag",
+        "kırmızı etiket"
+      ],
+      [
+        "baggage receipt",
+        "bagaj fişi"
+      ],
+      [
+        "number",
+        "numara"
+      ],
+      [
+        "make a report",
+        "rapor oluşturmak"
+      ],
+      [
+        "hear from",
+        "haber almak"
+      ],
+      [
+        "contact",
+        "iletişime geçmek"
+      ],
+      [
+        "as soon as",
+        "... olur olmaz"
+      ],
+      [
+        "find",
+        "bulmak"
+      ],
+      [
+        "deliver",
+        "teslim etmek"
+      ],
+      [
+        "locate",
+        "yerini tespit etmek"
+      ],
+      [
+        "today",
+        "bugün"
+      ],
+      [
+        "address",
+        "adres"
+      ],
+      [
+        "keep",
+        "saklamak"
+      ],
+      [
+        "reference number",
+        "referans numarası"
+      ],
+      [
+        "I'm sorry about that",
+        "Buna üzüldüm"
+      ],
+      [
+        "Could you describe...?",
+        "Tarif edebilir misiniz?"
+      ],
+      [
+        "Here is...",
+        "İşte ..."
+      ],
+      [
+        "When will I...?",
+        "Ne zaman ...?"
+      ],
+      [
+        "I will",
+        "Yapacağım"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What colour is the suitcase?",
+        "a": [
+          "Blue",
+          "Black",
+          "Brown"
+        ],
+        "c": "Brown",
+        "why": 0
+      },
+      {
+        "q": "What does the staff member make?",
+        "a": [
+          "A hotel booking",
+          "A report",
+          "A new suitcase"
+        ],
+        "c": "A new suitcase",
+        "why": 1
+      },
+      {
+        "q": "Where does the traveller want the suitcase delivered?",
+        "a": [
+          "To the airport",
+          "To the hotel",
+          "To the station"
+        ],
+        "c": "To the station",
+        "why": 1
+      }
+    ],
+    "prompt": "Kayıp bagajını tarif et ve otele teslim edilmesini rica et."
+  },
+  {
+    "title": "Asking for a Vegetarian Meal",
+    "unit": "Restaurant · Dietary needs",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Guest: Excuse me. Do you have any vegetarian dishes?\nWaiter: Yes. We have vegetable pasta and a mushroom risotto.\nGuest: Does the pasta contain cheese?\nWaiter: Yes, it comes with Parmesan.\nGuest: I'm afraid I don't eat cheese. Is the risotto suitable?\nWaiter: It is made with vegetable stock and no meat.\nGuest: Great. Does it contain nuts?\nWaiter: No, it doesn't.\nGuest: I'll have the risotto, please. Could I also have a side salad?\nWaiter: Certainly. Would you like dressing on the salad?\nGuest: No dressing, please. Thank you.",
+    "tr": "Müşteri: Affedersiniz. Vejetaryen yemekleriniz var mı?\nGarson: Evet. Sebzeli makarna ve mantarlı risottomuz var.\nMüşteri: Makarnada peynir var mı?\nGarson: Evet, Parmesan ile servis edilir.\nMüşteri: Korkarım peynir yemiyorum. Risotto uygun mu?\nGarson: Sebze suyuyla yapılır ve et içermez.\nMüşteri: Harika. İçinde kuruyemiş var mı?\nGarson: Hayır, yok.\nMüşteri: Risotto alayım lütfen. Yanında bir salata da alabilir miyim?\nGarson: Elbette. Salatanın üzerinde sos ister misiniz?\nMüşteri: Sos olmasın lütfen. Teşekkürler.",
+    "focus": "Food restrictions · contain · Does it have...?",
+    "words": [
+      [
+        "vegetarian",
+        "vejetaryen"
+      ],
+      [
+        "dish",
+        "yemek"
+      ],
+      [
+        "vegetable pasta",
+        "sebzeli makarna"
+      ],
+      [
+        "mushroom",
+        "mantar"
+      ],
+      [
+        "risotto",
+        "risotto"
+      ],
+      [
+        "contain",
+        "içermek"
+      ],
+      [
+        "cheese",
+        "peynir"
+      ],
+      [
+        "Parmesan",
+        "Parmesan peyniri"
+      ],
+      [
+        "I'm afraid",
+        "korkarım"
+      ],
+      [
+        "eat",
+        "yemek"
+      ],
+      [
+        "suitable",
+        "uygun"
+      ],
+      [
+        "made with",
+        "... ile yapılmış"
+      ],
+      [
+        "vegetable stock",
+        "sebze suyu"
+      ],
+      [
+        "meat",
+        "et"
+      ],
+      [
+        "nuts",
+        "kuruyemiş"
+      ],
+      [
+        "side salad",
+        "yan salata"
+      ],
+      [
+        "dressing",
+        "salata sosu"
+      ],
+      [
+        "on the salad",
+        "salatanın üzerinde"
+      ],
+      [
+        "I'll have",
+        "... alacağım"
+      ],
+      [
+        "Do you have...?",
+        "... var mı?"
+      ],
+      [
+        "Does it contain...?",
+        "İçeriyor mu?"
+      ],
+      [
+        "no meat",
+        "etsiz"
+      ],
+      [
+        "Certainly",
+        "Elbette"
+      ],
+      [
+        "Thank you",
+        "Teşekkür ederim"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which dishes are available?",
+        "a": [
+          "Vegetable pasta and mushroom risotto",
+          "Chicken and fish",
+          "Beef and rice"
+        ],
+        "c": "Beef and rice",
+        "why": 0
+      },
+      {
+        "q": "Why doesn't the guest choose the pasta?",
+        "a": [
+          "It contains cheese",
+          "It contains nuts",
+          "It has meat"
+        ],
+        "c": "It has meat",
+        "why": 0
+      },
+      {
+        "q": "What does the guest ask to leave off the salad?",
+        "a": [
+          "Tomatoes",
+          "Dressing",
+          "Olives"
+        ],
+        "c": "Olives",
+        "why": 1
+      }
+    ],
+    "prompt": "Restoranda yemediğin bir malzemeyi ve alerjini açıkça belirt."
+  },
+  {
+    "title": "The Room Is Not Ready",
+    "unit": "Hotel · Waiting for a room",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Guest: Hello. I've arrived, but my room isn't ready yet.\nReceptionist: I'm very sorry. Housekeeping needs another twenty minutes.\nGuest: I understand. Is there somewhere I can wait?\nReceptionist: Certainly. You can sit in the lounge.\nGuest: Could you look after my bags, please?\nReceptionist: Of course. We can store them behind the desk.\nGuest: Is breakfast included tomorrow?\nReceptionist: Yes, breakfast is served from seven.\nGuest: Thank you. Could you call me when the room is ready?\nReceptionist: Certainly. May I have your mobile number?\nGuest: Yes, it's 07700 123456.\nReceptionist: Thank you. Please enjoy a drink while you wait.",
+    "tr": "Misafir: Merhaba. Geldim ama odam henüz hazır değil.\nResepsiyonist: Çok özür dilerim. Kat hizmetlerinin yirmi dakikaya daha ihtiyacı var.\nMisafir: Anlıyorum. Bekleyebileceğim bir yer var mı?\nResepsiyonist: Elbette. Dinlenme salonunda oturabilirsiniz.\nMisafir: Çantalarıma bakabilir misiniz lütfen?\nResepsiyonist: Tabii. Onları bankonun arkasında saklayabiliriz.\nMisafir: Yarın kahvaltı dâhil mi?\nResepsiyonist: Evet, kahvaltı saat yediden itibaren servis edilir.\nMisafir: Teşekkürler. Oda hazır olduğunda beni arayabilir misiniz?\nResepsiyonist: Elbette. Cep telefonu numaranızı alabilir miyim?\nMisafir: Evet, 07700 123456.\nResepsiyonist: Teşekkürler. Beklerken bir içecek alabilirsiniz.",
+    "focus": "Hotel check-in delay · Present Perfect · when clauses",
+    "words": [
+      [
+        "arrive",
+        "varmak"
+      ],
+      [
+        "room",
+        "oda"
+      ],
+      [
+        "ready",
+        "hazır"
+      ],
+      [
+        "yet",
+        "henüz"
+      ],
+      [
+        "receptionist",
+        "resepsiyonist"
+      ],
+      [
+        "housekeeping",
+        "kat hizmetleri"
+      ],
+      [
+        "another",
+        "bir ... daha"
+      ],
+      [
+        "understand",
+        "anlamak"
+      ],
+      [
+        "somewhere",
+        "bir yer"
+      ],
+      [
+        "wait",
+        "beklemek"
+      ],
+      [
+        "lounge",
+        "dinlenme salonu"
+      ],
+      [
+        "look after",
+        "ilgilenmek"
+      ],
+      [
+        "bag",
+        "çanta"
+      ],
+      [
+        "store",
+        "saklamak"
+      ],
+      [
+        "behind",
+        "arkasında"
+      ],
+      [
+        "desk",
+        "banko"
+      ],
+      [
+        "breakfast",
+        "kahvaltı"
+      ],
+      [
+        "included",
+        "dâhil"
+      ],
+      [
+        "serve",
+        "servis etmek"
+      ],
+      [
+        "call",
+        "aramak"
+      ],
+      [
+        "mobile number",
+        "cep telefonu numarası"
+      ],
+      [
+        "while",
+        "... iken"
+      ],
+      [
+        "I've arrived",
+        "Geldim"
+      ],
+      [
+        "Could you...?",
+        "... yapabilir misiniz?"
+      ],
+      [
+        "when the room is ready",
+        "oda hazır olduğunda"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Why isn't the room ready?",
+        "a": [
+          "Housekeeping needs twenty more minutes",
+          "The hotel is closed",
+          "The guest has no booking"
+        ],
+        "c": "The guest has no booking",
+        "why": 0
+      },
+      {
+        "q": "Where can the guest wait?",
+        "a": [
+          "In the restaurant",
+          "In the lounge",
+          "Outside the hotel"
+        ],
+        "c": "Outside the hotel",
+        "why": 1
+      },
+      {
+        "q": "What does the guest ask the receptionist to do?",
+        "a": [
+          "Book a taxi",
+          "Call when the room is ready",
+          "Bring breakfast now"
+        ],
+        "c": "Bring breakfast now",
+        "why": 1
+      }
+    ],
+    "prompt": "Odan henüz hazır değilse resepsiyondan bekleme ve bagaj konusunda yardım iste."
+  },
+  {
+    "title": "Asking for the Wi-Fi Password",
+    "unit": "Hotel · Facilities",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Guest: Excuse me. Could you tell me the Wi-Fi password?\nReceptionist: Certainly. It's written on your room card.\nGuest: I can see it, but my phone won't connect.\nReceptionist: Are you using the hotel network?\nGuest: I think so. The network is called Riverside Guest.\nReceptionist: That's correct. Please turn Wi-Fi off and on again.\nGuest: All right. It works now. Thank you.\nReceptionist: You're welcome. Is there anything else I can help you with?\nGuest: Yes. What time does the gym open?\nReceptionist: It opens at six in the morning.\nGuest: Perfect. Thank you very much.",
+    "tr": "Misafir: Affedersiniz. Wi-Fi şifresini söyleyebilir misiniz?\nResepsiyonist: Elbette. Oda kartınızın üzerine yazılmış.\nMisafir: Görebiliyorum ama telefonum bağlanmıyor.\nResepsiyonist: Otel ağını mı kullanıyorsunuz?\nMisafir: Sanırım. Ağın adı Riverside Guest.\nResepsiyonist: Doğru. Lütfen Wi-Fi'yi kapatıp tekrar açın.\nMisafir: Tamam. Şimdi çalışıyor. Teşekkürler.\nResepsiyonist: Rica ederim. Yardımcı olabileceğim başka bir şey var mı?\nMisafir: Evet. Spor salonu saat kaçta açılıyor?\nResepsiyonist: Sabah altıda açılıyor.\nMisafir: Harika. Çok teşekkür ederim.",
+    "focus": "Hotel facilities · Can / won't · Present Simple opening hours",
+    "words": [
+      [
+        "Wi-Fi password",
+        "Wi-Fi şifresi"
+      ],
+      [
+        "written",
+        "yazılmış"
+      ],
+      [
+        "room card",
+        "oda kartı"
+      ],
+      [
+        "phone",
+        "telefon"
+      ],
+      [
+        "connect",
+        "bağlanmak"
+      ],
+      [
+        "network",
+        "ağ"
+      ],
+      [
+        "called",
+        "adı ... olan"
+      ],
+      [
+        "correct",
+        "doğru"
+      ],
+      [
+        "turn off",
+        "kapatmak"
+      ],
+      [
+        "turn on",
+        "açmak"
+      ],
+      [
+        "again",
+        "tekrar"
+      ],
+      [
+        "work",
+        "çalışmak"
+      ],
+      [
+        "anything else",
+        "başka bir şey"
+      ],
+      [
+        "help",
+        "yardım etmek"
+      ],
+      [
+        "gym",
+        "spor salonu"
+      ],
+      [
+        "open",
+        "açılmak"
+      ],
+      [
+        "morning",
+        "sabah"
+      ],
+      [
+        "certainly",
+        "elbette"
+      ],
+      [
+        "I can see it",
+        "Görebiliyorum"
+      ],
+      [
+        "won't connect",
+        "bağlanmıyor"
+      ],
+      [
+        "I think so",
+        "Sanırım öyle"
+      ],
+      [
+        "That's correct",
+        "Doğru"
+      ],
+      [
+        "You're welcome",
+        "Rica ederim"
+      ],
+      [
+        "What time...?",
+        "Saat kaçta?"
+      ],
+      [
+        "very much",
+        "çok"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Where is the Wi-Fi password written?",
+        "a": [
+          "On the room card",
+          "On the lift",
+          "On the menu"
+        ],
+        "c": "On the menu",
+        "why": 0
+      },
+      {
+        "q": "What is the hotel network called?",
+        "a": [
+          "Riverside Guest",
+          "Riverside Hotel",
+          "Guest Wi-Fi 2"
+        ],
+        "c": "Guest Wi-Fi 2",
+        "why": 0
+      },
+      {
+        "q": "When does the gym open?",
+        "a": [
+          "At five",
+          "At six",
+          "At seven"
+        ],
+        "c": "At seven",
+        "why": 1
+      }
+    ],
+    "prompt": "Otelde Wi-Fi'ye bağlanamadığını ve spor salonunun saatini sor."
+  },
+  {
+    "title": "Finding a Public Toilet",
+    "unit": "City tour · Facilities",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Tourist: Excuse me. Is there a public toilet nearby?\nLocal: Yes. There is one inside the shopping centre.\nTourist: Is it free to use?\nLocal: Yes, it is free on the ground floor.\nTourist: How do I get there?\nLocal: Cross the road and use the main entrance.\nTourist: Should I turn left or right inside?\nLocal: Turn right. The toilets are next to the information desk.\nTourist: Thank you. Are there accessible toilets as well?\nLocal: Yes, there are. They are clearly marked.\nTourist: That's good to know. Thanks for your help.",
+    "tr": "Turist: Affedersiniz. Yakınlarda umumi tuvalet var mı?\nYerel kişi: Evet. Alışveriş merkezinin içinde bir tane var.\nTurist: Kullanmak ücretsiz mi?\nYerel kişi: Evet, zemin katta ücretsiz.\nTurist: Oraya nasıl gidebilirim?\nYerel kişi: Yolu geçin ve ana girişi kullanın.\nTurist: İçeride sola mı sağa mı dönmeliyim?\nYerel kişi: Sağa dönün. Tuvaletler danışma masasının yanında.\nTurist: Teşekkürler. Engelli tuvaleti de var mı?\nYerel kişi: Evet, var. Açıkça işaretlenmişler.\nTurist: Bunu bilmek güzel. Yardımınız için teşekkürler.",
+    "focus": "City facilities · Is there...? · Directions",
+    "words": [
+      [
+        "public toilet",
+        "umumi tuvalet"
+      ],
+      [
+        "nearby",
+        "yakınlarda"
+      ],
+      [
+        "inside",
+        "içinde"
+      ],
+      [
+        "shopping centre",
+        "alışveriş merkezi"
+      ],
+      [
+        "free",
+        "ücretsiz"
+      ],
+      [
+        "ground floor",
+        "zemin kat"
+      ],
+      [
+        "get there",
+        "oraya gitmek"
+      ],
+      [
+        "cross the road",
+        "yolu geçmek"
+      ],
+      [
+        "main entrance",
+        "ana giriş"
+      ],
+      [
+        "turn left",
+        "sola dönmek"
+      ],
+      [
+        "turn right",
+        "sağa dönmek"
+      ],
+      [
+        "toilet",
+        "tuvalet"
+      ],
+      [
+        "next to",
+        "yanında"
+      ],
+      [
+        "information desk",
+        "danışma masası"
+      ],
+      [
+        "accessible",
+        "erişilebilir"
+      ],
+      [
+        "clearly",
+        "açıkça"
+      ],
+      [
+        "marked",
+        "işaretlenmiş"
+      ],
+      [
+        "good to know",
+        "bilmek güzel"
+      ],
+      [
+        "Is there...?",
+        "... var mı?"
+      ],
+      [
+        "How do I get...?",
+        "Nasıl giderim?"
+      ],
+      [
+        "Should I...?",
+        "... yapmalı mıyım?"
+      ],
+      [
+        "as well",
+        "de / da"
+      ],
+      [
+        "help",
+        "yardım"
+      ],
+      [
+        "thank you",
+        "teşekkür ederim"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Where is the public toilet?",
+        "a": [
+          "Inside the shopping centre",
+          "At the bus stop",
+          "In the museum"
+        ],
+        "c": "In the museum",
+        "why": 0
+      },
+      {
+        "q": "Is it free?",
+        "a": [
+          "Yes, on the ground floor",
+          "No, it costs one pound",
+          "Only for customers"
+        ],
+        "c": "Only for customers",
+        "why": 0
+      },
+      {
+        "q": "Where are the toilets inside?",
+        "a": [
+          "Next to the information desk",
+          "Near the café",
+          "Upstairs"
+        ],
+        "c": "Upstairs",
+        "why": 0
+      }
+    ],
+    "prompt": "Şehirde umumi tuvaletin yerini ve ücretsiz olup olmadığını sor."
+  },
+  {
+    "title": "At the Hotel Breakfast Buffet",
+    "unit": "Hotel · Breakfast",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Guest: Good morning. Is breakfast included in my room?\nWaiter: May I have your room number, please?\nGuest: Room 214.\nWaiter: Thank you. Yes, breakfast is included.\nGuest: Great. Is this the breakfast buffet?\nWaiter: Yes. You can help yourself to bread, fruit and eggs.\nGuest: Are there any vegetarian options?\nWaiter: Certainly. We have yoghurt, cheese and cooked vegetables.\nGuest: Could I have some tea as well?\nWaiter: Of course. Would you like milk?\nGuest: Yes, a little milk, please.\nWaiter: I'll bring it to your table. Enjoy your breakfast.",
+    "tr": "Misafir: Günaydın. Kahvaltı oda ücretime dâhil mi?\nGarson: Oda numaranızı alabilir miyim lütfen?\nMisafir: 214 numaralı oda.\nGarson: Teşekkürler. Evet, kahvaltı dâhil.\nMisafir: Harika. Bu kahvaltı büfesi mi?\nGarson: Evet. Ekmek, meyve ve yumurtadan kendiniz alabilirsiniz.\nMisafir: Vejetaryen seçenekler var mı?\nGarson: Elbette. Yoğurt, peynir ve pişmiş sebzelerimiz var.\nMisafir: Biraz çay da alabilir miyim?\nGarson: Elbette. Süt ister misiniz?\nMisafir: Evet, biraz süt lütfen.\nGarson: Masanıza getireceğim. Afiyet olsun.",
+    "focus": "Hotel breakfast · Is it included? · help yourself",
+    "words": [
+      [
+        "breakfast",
+        "kahvaltı"
+      ],
+      [
+        "included",
+        "dâhil"
+      ],
+      [
+        "room",
+        "oda"
+      ],
+      [
+        "waiter",
+        "garson"
+      ],
+      [
+        "room number",
+        "oda numarası"
+      ],
+      [
+        "buffet",
+        "açık büfe"
+      ],
+      [
+        "help yourself",
+        "kendin al"
+      ],
+      [
+        "bread",
+        "ekmek"
+      ],
+      [
+        "fruit",
+        "meyve"
+      ],
+      [
+        "egg",
+        "yumurta"
+      ],
+      [
+        "vegetarian",
+        "vejetaryen"
+      ],
+      [
+        "option",
+        "seçenek"
+      ],
+      [
+        "yoghurt",
+        "yoğurt"
+      ],
+      [
+        "cheese",
+        "peynir"
+      ],
+      [
+        "cooked",
+        "pişmiş"
+      ],
+      [
+        "vegetable",
+        "sebze"
+      ],
+      [
+        "tea",
+        "çay"
+      ],
+      [
+        "milk",
+        "süt"
+      ],
+      [
+        "a little",
+        "biraz"
+      ],
+      [
+        "bring",
+        "getirmek"
+      ],
+      [
+        "table",
+        "masa"
+      ],
+      [
+        "Enjoy your breakfast",
+        "Afiyet olsun"
+      ],
+      [
+        "May I have...?",
+        "Alabilir miyim?"
+      ],
+      [
+        "Could I have...?",
+        "Alabilir miyim?"
+      ],
+      [
+        "as well",
+        "ayrıca"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the guest's room number?",
+        "a": [
+          "124",
+          "214",
+          "241"
+        ],
+        "c": "241",
+        "why": 1
+      },
+      {
+        "q": "Which food can the guest take from the buffet?",
+        "a": [
+          "Bread, fruit and eggs",
+          "Only soup",
+          "Fish and chips"
+        ],
+        "c": "Fish and chips",
+        "why": 0
+      },
+      {
+        "q": "What does the guest want in the tea?",
+        "a": [
+          "Lemon",
+          "A lot of sugar",
+          "A little milk"
+        ],
+        "c": "A little milk",
+        "why": 2
+      }
+    ],
+    "prompt": "Otel kahvaltısında kahvaltının dâhil olup olmadığını ve yiyecek seçeneklerini sor."
+  },
+  {
+    "title": "Asking Someone to Take a Photo",
+    "unit": "City tour · Meeting people",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Tourist: Excuse me. Could you take a photo of us, please?\nVisitor: Of course. Would you like the whole building in the picture?\nTourist: Yes, please. Could you include the fountain too?\nVisitor: Certainly. Stand a little closer together.\nTourist: Is this okay?\nVisitor: Yes. Smile! One, two, three.\nTourist: Thank you very much. Could you take one more?\nVisitor: No problem. This time, look at the camera.\nTourist: Perfect. Thank you for your kindness.\nVisitor: You're welcome. Enjoy your trip.",
+    "tr": "Turist: Affedersiniz. Bizim fotoğrafımızı çekebilir misiniz lütfen?\nZiyaretçi: Elbette. Binanın tamamı fotoğrafta olsun mu?\nTurist: Evet lütfen. Çeşmeyi de ekleyebilir misiniz?\nZiyaretçi: Elbette. Biraz daha yakın durun.\nTurist: Böyle iyi mi?\nZiyaretçi: Evet. Gülümseyin! Bir, iki, üç.\nTurist: Çok teşekkür ederim. Bir tane daha çekebilir misiniz?\nZiyaretçi: Sorun değil. Bu kez kameraya bakın.\nTurist: Harika. Nezaketiniz için teşekkür ederim.\nZiyaretçi: Rica ederim. İyi gezmeler.",
+    "focus": "Polite requests · Could you...? · Imperatives",
+    "words": [
+      [
+        "take a photo",
+        "fotoğraf çekmek"
+      ],
+      [
+        "whole",
+        "tamamı"
+      ],
+      [
+        "building",
+        "bina"
+      ],
+      [
+        "picture",
+        "fotoğraf"
+      ],
+      [
+        "include",
+        "dâhil etmek"
+      ],
+      [
+        "fountain",
+        "çeşme"
+      ],
+      [
+        "stand",
+        "durmak"
+      ],
+      [
+        "closer",
+        "daha yakın"
+      ],
+      [
+        "together",
+        "birlikte"
+      ],
+      [
+        "okay",
+        "iyi / uygun"
+      ],
+      [
+        "smile",
+        "gülümsemek"
+      ],
+      [
+        "one more",
+        "bir tane daha"
+      ],
+      [
+        "this time",
+        "bu kez"
+      ],
+      [
+        "look at",
+        "... bakmak"
+      ],
+      [
+        "camera",
+        "kamera"
+      ],
+      [
+        "perfect",
+        "harika"
+      ],
+      [
+        "kindness",
+        "nezaket"
+      ],
+      [
+        "trip",
+        "gezi"
+      ],
+      [
+        "Could you...?",
+        "... yapabilir misiniz?"
+      ],
+      [
+        "Would you like...?",
+        "İster misiniz?"
+      ],
+      [
+        "Of course",
+        "Elbette"
+      ],
+      [
+        "No problem",
+        "Sorun değil"
+      ],
+      [
+        "You're welcome",
+        "Rica ederim"
+      ],
+      [
+        "Thank you very much",
+        "Çok teşekkür ederim"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What does the tourist want in the photo?",
+        "a": [
+          "The whole building and the fountain",
+          "Only the fountain",
+          "The street sign"
+        ],
+        "c": "The street sign",
+        "why": 0
+      },
+      {
+        "q": "What does the visitor ask them to do?",
+        "a": [
+          "Sit down",
+          "Stand closer together",
+          "Move away"
+        ],
+        "c": "Move away",
+        "why": 1
+      },
+      {
+        "q": "How many photos does the tourist ask for?",
+        "a": [
+          "One only",
+          "Two",
+          "Three"
+        ],
+        "c": "Three",
+        "why": 1
+      }
+    ],
+    "prompt": "Bir turistten fotoğrafını çekmesini nazikçe iste ve fotoğrafa bir yeri de eklet."
+  },
+  {
+    "title": "At the Hotel Laundry Service",
+    "unit": "Hotel · Laundry",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Guest: Hello. Do you have a laundry service?\nReceptionist: Yes. We can wash and iron your clothes.\nGuest: How long does it take?\nReceptionist: Normal service takes one day. Express service takes three hours.\nGuest: I need my shirt this afternoon. Is express service available?\nReceptionist: Yes, but it costs a little more.\nGuest: That's fine. How much is it?\nReceptionist: Eight pounds for one shirt.\nGuest: Could you collect it from my room?\nReceptionist: Certainly. Please put it in the laundry bag.\nGuest: Thank you. I'll leave it on the bed.\nReceptionist: No problem.",
+    "tr": "Misafir: Merhaba. Çamaşır yıkama hizmetiniz var mı?\nResepsiyonist: Evet. Giysilerinizi yıkayıp ütüleyebiliriz.\nMisafir: Ne kadar sürer?\nResepsiyonist: Normal hizmet bir gün sürer. Hızlı hizmet üç saat sürer.\nMisafir: Gömleğime bu öğleden sonra ihtiyacım var. Hızlı hizmet mevcut mu?\nResepsiyonist: Evet ama biraz daha pahalı.\nMisafir: Sorun değil. Ne kadar?\nResepsiyonist: Bir gömlek için sekiz sterlin.\nMisafir: Odamdan alabilir misiniz?\nResepsiyonist: Elbette. Lütfen çamaşır torbasına koyun.\nMisafir: Teşekkürler. Yatağın üzerine bırakacağım.\nResepsiyonist: Sorun değil.",
+    "focus": "Hotel services · How long does it take? · Need to",
+    "words": [
+      [
+        "laundry service",
+        "çamaşır hizmeti"
+      ],
+      [
+        "wash",
+        "yıkamak"
+      ],
+      [
+        "iron",
+        "ütülemek"
+      ],
+      [
+        "clothes",
+        "giysiler"
+      ],
+      [
+        "How long...?",
+        "Ne kadar sürer?"
+      ],
+      [
+        "normal service",
+        "normal hizmet"
+      ],
+      [
+        "one day",
+        "bir gün"
+      ],
+      [
+        "express service",
+        "hızlı hizmet"
+      ],
+      [
+        "three hours",
+        "üç saat"
+      ],
+      [
+        "shirt",
+        "gömlek"
+      ],
+      [
+        "this afternoon",
+        "bu öğleden sonra"
+      ],
+      [
+        "available",
+        "mevcut"
+      ],
+      [
+        "cost",
+        "tutmak"
+      ],
+      [
+        "a little more",
+        "biraz daha fazla"
+      ],
+      [
+        "eight pounds",
+        "sekiz sterlin"
+      ],
+      [
+        "collect",
+        "almak"
+      ],
+      [
+        "from my room",
+        "odamdan"
+      ],
+      [
+        "laundry bag",
+        "çamaşır torbası"
+      ],
+      [
+        "leave",
+        "bırakmak"
+      ],
+      [
+        "bed",
+        "yatak"
+      ],
+      [
+        "Could you...?",
+        "... yapabilir misiniz?"
+      ],
+      [
+        "That's fine",
+        "Sorun değil"
+      ],
+      [
+        "No problem",
+        "Sorun değil"
+      ],
+      [
+        "need",
+        "ihtiyaç duymak"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "How long does express service take?",
+        "a": [
+          "One hour",
+          "Three hours",
+          "One day"
+        ],
+        "c": "One day",
+        "why": 1
+      },
+      {
+        "q": "Why does the guest need express service?",
+        "a": [
+          "The guest needs the shirt this afternoon",
+          "The guest is leaving next week",
+          "The guest has no clothes"
+        ],
+        "c": "The guest has no clothes",
+        "why": 0
+      },
+      {
+        "q": "Where should the guest put the shirt?",
+        "a": [
+          "In the laundry bag",
+          "On the desk",
+          "Outside the room"
+        ],
+        "c": "Outside the room",
+        "why": 0
+      }
+    ],
+    "prompt": "Otelde bir giysiyi hızlı yıkatmak ve odadan alınmasını istemek için konuş."
   }
 ];
