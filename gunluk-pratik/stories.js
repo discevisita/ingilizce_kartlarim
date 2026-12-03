@@ -2197,6 +2197,10 @@ window.A2_STORIES = [
       [
         "the receptionist",
         "resepsiyon görevlisi"
+      ],
+      [
+        "sea was wide and silver",
+        "deniz geniş ve gümüş rengindeydi"
       ]
     ],
     "focus": "Past Perfect'e giriş · otel ve seyahat dili",
