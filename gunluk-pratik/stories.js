@@ -3500,318 +3500,703 @@ window.A2_STORIES = [
     "level": "A2"
   },
   {
-    "title": "The Letter Under the Floorboards",
-    "unit": "Secrets and memories",
-    "level": "A2+",
-    "text": "While repairing the floor of his new house, Ben found a small envelope beneath a loose board. The paper had turned yellow, and the letter inside was dated forty years earlier. It was addressed to a woman named Rose and began with an apology. Ben asked his neighbour, Mrs Green, if she knew the name. She grew quiet. Rose had been her closest friend before an argument separated them. Mrs Green had moved away soon afterwards, believing Rose never wanted to see her again. Ben read the letter aloud. It explained that Rose had tried to make peace, but the letter had never been sent. The next morning, Mrs Green asked Ben to help her find Rose. They discovered that she lived only two streets away. When the two women met, neither spoke at first. Then Rose held out her hand. Some friendships, it seemed, only needed the right words to begin again.",
-    "tr": "Ben yeni evinin zeminini onarırken gevşek bir tahtanın altında küçük bir zarf buldu. Kâğıt sararmıştı ve içindeki mektup kırk yıl öncesine tarihleniyordu. Rose adında bir kadına hitap edilmişti ve özürle başlıyordu. Ben komşusu Bayan Green'e bu ismi tanıyıp tanımadığını sordu. Kadın sessizleşti. Rose, aralarındaki bir tartışma onları ayırmadan önce en yakın arkadaşıydı. Bayan Green kısa süre sonra taşınmış, Rose'un onu bir daha görmek istemediğine inanmıştı. Ben mektubu sesli okudu. Mektup Rose'un barışmaya çalıştığını ama mektubun hiç gönderilmediğini açıklıyordu. Ertesi sabah Bayan Green, Ben'den Rose'u bulmasına yardım etmesini istedi. Rose'un yalnızca iki sokak ötede yaşadığını öğrendiler. İki kadın buluştuğunda önce hiçbiri konuşmadı. Sonra Rose elini uzattı. Görünüşe göre bazı dostlukların yeniden başlaması için yalnızca doğru kelimelere ihtiyacı vardı.",
-    "focus": "Past Perfect · used to · reconciliation",
-    "prompt": "Yıllar sonra yeniden karşılaşan iki insan hakkında kısa bir öykü yaz.",
+    "title": "At Passport Control",
+    "unit": "Airport · Passport control",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Border Officer: Good morning. May I see your passport, please?\nTraveller: Of course. Here you are.\nBorder Officer: What is the purpose of your visit?\nTraveller: I'm here for tourism. I'm going to visit London and see some museums.\nBorder Officer: How long are you going to stay?\nTraveller: Ten days. I have a return ticket for next Sunday.\nBorder Officer: Where will you be staying?\nTraveller: At a hotel near King's Cross. Here is my booking confirmation.\nBorder Officer: Are you travelling alone?\nTraveller: No, I'm travelling with my wife.\nBorder Officer: Do you have enough money for your stay?\nTraveller: Yes. I have a credit card and some cash.\nBorder Officer: Thank you. Enjoy your visit.\nTraveller: Thank you. Have a good day.",
+    "tr": "Pasaport Polisi: Günaydın. Pasaportunuzu görebilir miyim lütfen?\nYolcu: Elbette. Buyurun.\nPasaport Polisi: Ziyaretinizin amacı nedir?\nYolcu: Turistik gezi için buradayım. Londra'yı ziyaret edip birkaç müze göreceğim.\nPasaport Polisi: Ne kadar kalacaksınız?\nYolcu: On gün. Gelecek pazar için dönüş biletim var.\nPasaport Polisi: Nerede kalacaksınız?\nYolcu: King's Cross yakınlarında bir otelde. Rezervasyon onayım burada.\nPasaport Polisi: Yalnız mı seyahat ediyorsunuz?\nYolcu: Hayır, eşimle seyahat ediyorum.\nPasaport Polisi: Konaklamanız için yeterli paranız var mı?\nYolcu: Evet. Kredi kartım ve biraz nakit param var.\nPasaport Polisi: Teşekkür ederim. İyi gezmeler.\nYolcu: Teşekkür ederim. İyi günler.",
+    "focus": "Polite requests · Present Continuous · going to · travel purpose",
     "words": [
       [
-        "neighbour",
-        "komşu"
+        "passport",
+        "pasaport"
       ],
       [
-        "at first",
-        "başlangıçta"
+        "purpose",
+        "amaç"
       ],
       [
-        "suddenly",
-        "aniden"
+        "visit",
+        "ziyaret"
       ],
       [
-        "perhaps",
-        "belki"
+        "tourism",
+        "turizm"
       ],
       [
-        "although",
-        "... olmasına rağmen"
+        "tourist",
+        "turist"
       ],
       [
-        "seem",
-        "görünmek"
+        "stay",
+        "kalmak"
+      ],
+      [
+        "return ticket",
+        "dönüş bileti"
+      ],
+      [
+        "return flight",
+        "dönüş uçuşu"
+      ],
+      [
+        "booking confirmation",
+        "rezervasyon onayı"
+      ],
+      [
+        "hotel",
+        "otel"
+      ],
+      [
+        "near",
+        "yakınında"
+      ],
+      [
+        "alone",
+        "yalnız"
+      ],
+      [
+        "travelling",
+        "seyahat etmekte"
+      ],
+      [
+        "wife",
+        "eş"
+      ],
+      [
+        "cash",
+        "nakit para"
+      ],
+      [
+        "credit card",
+        "kredi kartı"
+      ],
+      [
+        "enough",
+        "yeterli"
+      ],
+      [
+        "money",
+        "para"
+      ],
+      [
+        "museum",
+        "müze"
+      ],
+      [
+        "show",
+        "göstermek"
+      ],
+      [
+        "May I see...?",
+        "Görebilir miyim?"
+      ],
+      [
+        "Here you are",
+        "Buyurun"
+      ],
+      [
+        "How long...?",
+        "Ne kadar süre...?"
+      ],
+      [
+        "Enjoy your visit",
+        "İyi gezmeler"
       ]
     ],
     "questions": [
       {
-        "q": "What is the main event in the story?",
+        "q": "Why is the traveller visiting the UK?",
         "a": [
-          "A small discovery changes the characters' day.",
-          "The main character wins a competition.",
-          "A journey is cancelled."
+          "For tourism",
+          "For a new job",
+          "To study at a university"
         ],
         "c": 0,
-        "why": "Öykünün olay örgüsünü ve karakterlerin tepkisini yeniden düşün."
+        "why": "Yolcu açıkça turistik gezi için geldiğini söylüyor."
       },
       {
-        "q": "How does the main character feel at the end?",
+        "q": "How long will the traveller stay?",
         "a": [
-          "More hopeful or thoughtful",
-          "Angry with everyone",
-          "Uninterested in what happened"
+          "One week",
+          "Ten days",
+          "One month"
         ],
-        "c": 0,
-        "why": "Son paragraftaki duygu ve düşünce değişimine dikkat et."
+        "c": 1,
+        "why": "Yolcu on gün kalacağını belirtiyor."
       },
       {
-        "q": "Which detail helps explain the ending?",
+        "q": "What does the traveller show the officer?",
         "a": [
-          "A meaningful object or conversation",
-          "A random change of weather",
-          "An unrelated visitor"
+          "A train map",
+          "A hotel booking confirmation",
+          "A work contract"
         ],
-        "c": 0,
-        "why": "Sonucu hazırlayan ayrıntı öykünün önceki bölümünde yer alıyor."
+        "c": 1,
+        "why": "Otel rezervasyon onayını gösteriyor."
       }
-    ]
+    ],
+    "prompt": "Pasaport kontrolünde sorulabilecek üç soruya kendi seyahat bilgilerinle cevap ver."
   },
   {
-    "title": "A Seat for the Stranger",
-    "unit": "Kindness",
-    "level": "A2+",
-    "text": "The bus was crowded when an old man climbed aboard, holding a paper bag against his chest. Nobody moved. Sophie was tired after a long shift, but she stood up and offered him her seat. He thanked her and placed the bag carefully on his knees. At the next stop, the bus turned sharply and the bag slipped open. A small wooden bird rolled onto the floor. The old man looked upset, so Sophie picked it up gently. He explained that he had carved it for his granddaughter, who was waiting at the hospital. Sophie noticed the bird's wing was loose. She took a ribbon from her bag and tied it around the wing to hold it in place. The man smiled. 'She will like the ribbon,' he said. When he left the bus, Sophie felt less tired than before. She had not solved a great problem, but she had helped someone carry a little hope.",
-    "tr": "Otobüs, göğsüne bir kâğıt torba bastıran yaşlı bir adam bindiğinde kalabalıktı. Kimse yerinden kalkmadı. Sophie uzun bir vardiyanın ardından yorgundu ama ayağa kalkıp adama yerini verdi. Adam teşekkür etti ve torbayı dikkatlice dizlerine koydu. Bir sonraki durakta otobüs sertçe dönünce torba açıldı. Küçük tahta bir kuş yere yuvarlandı. Yaşlı adam üzgün görünüyordu; Sophie kuşu nazikçe aldı. Adam onu hastanede bekleyen torunu için oyduğunu anlattı. Sophie kuşun kanadının gevşediğini fark etti. Çantasından bir kurdele çıkarıp kanadı sabitlemek için bağladı. Adam gülümsedi. 'Kurdeleyi sevecek,' dedi. Otobüsten indiğinde Sophie kendini öncekinden daha az yorgun hissediyordu. Büyük bir sorunu çözmemişti ama birinin biraz umut taşımasına yardım etmişti.",
-    "focus": "Past Simple · relative clauses · acts of kindness",
-    "prompt": "Küçük bir iyiliğin birinin gününü değiştirdiği bir hikâye yaz.",
+    "title": "Ordering at a Restaurant",
+    "unit": "Restaurant · Ordering food",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Waiter: Good evening. Do you have a reservation?\nGuest: Yes, a table for two under the name Demir.\nWaiter: Certainly. Please follow me. Here is the menu.\nGuest: Thank you. What would you recommend?\nWaiter: The grilled fish is very popular, and it comes with vegetables.\nGuest: That sounds good. Is it spicy?\nWaiter: No, it isn't. Would you like to start with a soup?\nGuest: Yes, please. A tomato soup, and still water.\nWaiter: Of course. Are you ready to order your main course?\nGuest: I'd like the grilled fish, please. Could I have it without potatoes?\nWaiter: Certainly. Anything else?\nGuest: No, thank you. Could we have the bill when we're finished?\nWaiter: Of course. Enjoy your meal.",
+    "tr": "Garson: İyi akşamlar. Rezervasyonunuz var mı?\nMüşteri: Evet, Demir adına iki kişilik masa.\nGarson: Elbette. Lütfen beni takip edin. Menü burada.\nMüşteri: Teşekkür ederim. Ne önerirsiniz?\nGarson: Izgara balık çok tercih edilir ve sebzeyle servis edilir.\nMüşteri: Kulağa güzel geliyor. Acı mı?\nGarson: Hayır, acı değil. Başlangıç olarak çorba ister misiniz?\nMüşteri: Evet lütfen. Bir domates çorbası ve gazsız su.\nGarson: Elbette. Ana yemeğinizi sipariş etmeye hazır mısınız?\nMüşteri: Izgara balık istiyorum lütfen. Patatessiz alabilir miyim?\nGarson: Elbette. Başka bir şey?\nMüşteri: Hayır teşekkürler. Bitirdiğimizde hesabı alabilir miyiz?\nGarson: Elbette. Afiyet olsun.",
+    "focus": "Would like · Could I...? · food and restaurant requests",
     "words": [
       [
-        "carefully",
-        "dikkatlice"
+        "reservation",
+        "rezervasyon"
       ],
       [
-        "suddenly",
-        "aniden"
+        "a table for two",
+        "iki kişilik masa"
       ],
       [
-        "perhaps",
-        "belki"
+        "under the name",
+        "... adına"
       ],
       [
-        "although",
-        "... olmasına rağmen"
+        "menu",
+        "menü"
       ],
       [
-        "seem",
-        "görünmek"
+        "recommend",
+        "önermek"
+      ],
+      [
+        "grilled fish",
+        "ızgara balık"
+      ],
+      [
+        "popular",
+        "popüler"
+      ],
+      [
+        "come with",
+        "ile servis edilmek"
+      ],
+      [
+        "vegetables",
+        "sebzeler"
+      ],
+      [
+        "spicy",
+        "acı / baharatlı"
+      ],
+      [
+        "start with",
+        "... ile başlamak"
+      ],
+      [
+        "soup",
+        "çorba"
+      ],
+      [
+        "still water",
+        "gazsız su"
+      ],
+      [
+        "order",
+        "sipariş vermek"
+      ],
+      [
+        "main course",
+        "ana yemek"
+      ],
+      [
+        "I'd like",
+        "... istiyorum"
+      ],
+      [
+        "without",
+        "... olmadan"
+      ],
+      [
+        "potatoes",
+        "patates"
+      ],
+      [
+        "anything else",
+        "başka bir şey"
+      ],
+      [
+        "bill",
+        "hesap"
+      ],
+      [
+        "when we're finished",
+        "işimiz bitince"
+      ],
+      [
+        "follow me",
+        "beni takip edin"
+      ],
+      [
+        "That sounds good",
+        "Kulağa güzel geliyor"
+      ],
+      [
+        "Enjoy your meal",
+        "Afiyet olsun"
       ]
     ],
     "questions": [
       {
-        "q": "What is the main event in the story?",
+        "q": "What does the guest order as a starter?",
         "a": [
-          "A small discovery changes the characters' day.",
-          "The main character wins a competition.",
-          "A journey is cancelled."
+          "Tomato soup",
+          "A salad",
+          "Chicken"
         ],
         "c": 0,
-        "why": "Öykünün olay örgüsünü ve karakterlerin tepkisini yeniden düşün."
+        "why": "Müşteri başlangıç olarak domates çorbası istiyor."
       },
       {
-        "q": "How does the main character feel at the end?",
+        "q": "Is the grilled fish spicy?",
         "a": [
-          "More hopeful or thoughtful",
-          "Angry with everyone",
-          "Uninterested in what happened"
+          "Yes, very spicy",
+          "No, it isn't",
+          "The waiter doesn't know"
         ],
-        "c": 0,
-        "why": "Son paragraftaki duygu ve düşünce değişimine dikkat et."
+        "c": 1,
+        "why": "Garson balığın acı olmadığını söylüyor."
       },
       {
-        "q": "Which detail helps explain the ending?",
+        "q": "What change does the guest request?",
         "a": [
-          "A meaningful object or conversation",
-          "A random change of weather",
-          "An unrelated visitor"
+          "No vegetables",
+          "Without potatoes",
+          "Extra sauce"
         ],
-        "c": 0,
-        "why": "Sonucu hazırlayan ayrıntı öykünün önceki bölümünde yer alıyor."
+        "c": 1,
+        "why": "Balığın patatessiz hazırlanmasını istiyor."
       }
-    ]
+    ],
+    "prompt": "Restoranda sevmediğin bir malzemeyi söyleyerek sipariş ver."
   },
   {
-    "title": "The Lighthouse Keeper's Guest",
-    "unit": "The sea",
-    "level": "A2+",
-    "text": "A storm forced a young traveller named Leo to spend the night at a lighthouse. The keeper, Mr Cole, welcomed him inside and hung his wet coat near the fire. Over dinner, Leo asked why anyone would choose to live so far from town. Mr Cole looked out at the dark sea. Years ago, a fishing boat had lost its way in thick fog. The lighthouse beam had guided it safely home. One of the sailors was Mr Cole's own brother. Since then, he had stayed to keep the light burning. Leo listened quietly. In the morning, the storm had passed and the sea was calm. Before leaving, he thanked the keeper for his shelter. Mr Cole shook his hand and said that the light was not only for ships; sometimes it reminded people on land that they were not alone either.",
-    "tr": "Bir fırtına, Leo adındaki genç yolcuyu geceyi bir deniz fenerinde geçirmek zorunda bıraktı. Fener bekçisi Bay Cole onu içeri aldı ve ıslak paltosunu ateşin yanına astı. Akşam yemeğinde Leo, birinin neden kasabadan bu kadar uzakta yaşamayı seçtiğini sordu. Bay Cole karanlık denize baktı. Yıllar önce bir balıkçı teknesi yoğun siste yolunu kaybetmişti. Deniz fenerinin ışığı tekneyi güvenle eve yönlendirmişti. Denizcilerden biri Bay Cole'un öz kardeşiydi. O günden beri ışığı yakmaya devam etmek için orada kalmıştı. Leo sessizce dinledi. Sabah olduğunda fırtına geçmiş, deniz sakinleşmişti. Ayrılmadan önce Leo barınak sağladığı için bekçiye teşekkür etti. Bay Cole elini sıktı ve ışığın yalnızca gemiler için olmadığını, bazen karadaki insanlara da yalnız olmadıklarını hatırlattığını söyledi.",
-    "focus": "Past Perfect · since · storytelling",
-    "prompt": "Bir mesleğin ardında saklı kişisel bir nedeni anlatan öykü yaz.",
+    "title": "Checking In at the Hotel",
+    "unit": "Hotel · Check-in",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Receptionist: Good afternoon. Welcome to the Riverside Hotel. How can I help you?\nGuest: Hello. I have a reservation for three nights. The name is Demir.\nReceptionist: Let me check. Yes, I found it. Could I see your passport, please?\nGuest: Certainly. Here it is.\nReceptionist: Thank you. You booked a double room with breakfast.\nGuest: That's right. Is breakfast included in the price?\nReceptionist: Yes. It is served from seven to ten on the first floor.\nGuest: Great. What time is check-out?\nReceptionist: Check-out is at eleven in the morning.\nGuest: Is Wi-Fi available in the room?\nReceptionist: Yes. The password is on your key card.\nGuest: Thank you. Could you tell me how to get to the lift?\nReceptionist: It's just around the corner, on your left.\nGuest: Perfect. Thank you for your help.",
+    "tr": "Resepsiyonist: İyi günler. Riverside Otel'e hoş geldiniz. Size nasıl yardımcı olabilirim?\nMisafir: Merhaba. Üç gecelik rezervasyonum var. Demir adına.\nResepsiyonist: Kontrol edeyim. Evet, buldum. Pasaportunuzu görebilir miyim lütfen?\nMisafir: Elbette. Buyurun.\nResepsiyonist: Teşekkürler. Kahvaltı dâhil çift kişilik oda ayırtmışsınız.\nMisafir: Doğru. Kahvaltı fiyata dâhil mi?\nResepsiyonist: Evet. Birinci katta saat yediden ona kadar servis edilir.\nMisafir: Harika. Çıkış saati kaç?\nResepsiyonist: Çıkış sabah saat on birde.\nMisafir: Odada Wi-Fi var mı?\nResepsiyonist: Evet. Şifre oda kartınızın üzerinde.\nMisafir: Teşekkürler. Asansöre nasıl gideceğimi söyleyebilir misiniz?\nResepsiyonist: Hemen köşede, solunuzda.\nMisafir: Harika. Yardımınız için teşekkür ederim.",
+    "focus": "Hotel vocabulary · Past Simple reservation · polite questions",
     "words": [
       [
-        "quietly",
-        "sessizce"
+        "receptionist",
+        "resepsiyon görevlisi"
       ],
       [
-        "suddenly",
-        "aniden"
+        "reservation",
+        "rezervasyon"
       ],
       [
-        "perhaps",
-        "belki"
+        "three nights",
+        "üç gece"
       ],
       [
-        "although",
-        "... olmasına rağmen"
+        "check",
+        "kontrol etmek"
       ],
       [
-        "seem",
-        "görünmek"
+        "passport",
+        "pasaport"
+      ],
+      [
+        "double room",
+        "çift kişilik oda"
+      ],
+      [
+        "breakfast",
+        "kahvaltı"
+      ],
+      [
+        "included",
+        "dâhil"
+      ],
+      [
+        "price",
+        "fiyat"
+      ],
+      [
+        "served",
+        "servis edilir"
+      ],
+      [
+        "first floor",
+        "birinci kat"
+      ],
+      [
+        "check-out",
+        "otelden çıkış"
+      ],
+      [
+        "available",
+        "mevcut"
+      ],
+      [
+        "Wi-Fi",
+        "kablosuz internet"
+      ],
+      [
+        "password",
+        "şifre"
+      ],
+      [
+        "key card",
+        "oda kartı"
+      ],
+      [
+        "lift",
+        "asansör"
+      ],
+      [
+        "around the corner",
+        "köşenin hemen arkasında"
+      ],
+      [
+        "on your left",
+        "solunuzda"
+      ],
+      [
+        "help",
+        "yardım"
+      ],
+      [
+        "How can I help you?",
+        "Size nasıl yardımcı olabilirim?"
+      ],
+      [
+        "Let me check",
+        "Kontrol edeyim"
+      ],
+      [
+        "That's right",
+        "Doğru"
+      ],
+      [
+        "Could you tell me...?",
+        "Bana söyleyebilir misiniz?"
       ]
     ],
     "questions": [
       {
-        "q": "What is the main event in the story?",
+        "q": "How many nights is the reservation for?",
         "a": [
-          "A small discovery changes the characters' day.",
-          "The main character wins a competition.",
-          "A journey is cancelled."
+          "Two nights",
+          "Three nights",
+          "Five nights"
         ],
-        "c": 0,
-        "why": "Öykünün olay örgüsünü ve karakterlerin tepkisini yeniden düşün."
+        "c": 1,
+        "why": "Misafir üç gecelik rezervasyonu olduğunu söylüyor."
       },
       {
-        "q": "How does the main character feel at the end?",
+        "q": "Is breakfast included?",
         "a": [
-          "More hopeful or thoughtful",
-          "Angry with everyone",
-          "Uninterested in what happened"
+          "Yes, it is",
+          "No, it costs extra",
+          "The hotel has no breakfast"
         ],
         "c": 0,
-        "why": "Son paragraftaki duygu ve düşünce değişimine dikkat et."
+        "why": "Resepsiyonist kahvaltının fiyata dâhil olduğunu doğruluyor."
       },
       {
-        "q": "Which detail helps explain the ending?",
+        "q": "Where is the lift?",
         "a": [
-          "A meaningful object or conversation",
-          "A random change of weather",
-          "An unrelated visitor"
+          "Next to the entrance",
+          "Around the corner on the left",
+          "At the end of the street"
         ],
-        "c": 0,
-        "why": "Sonucu hazırlayan ayrıntı öykünün önceki bölümünde yer alıyor."
+        "c": 1,
+        "why": "Asansör köşeyi dönünce solda."
       }
-    ]
+    ],
+    "prompt": "Otel resepsiyonuna odandaki bir sorunla ilgili kibarca yardım iste."
   },
   {
-    "title": "The Piano in the Station",
-    "unit": "Music and memory",
-    "level": "A2+",
-    "text": "Every Thursday, a woman played the piano in the railway station. Most travellers hurried past without looking at her, but a little boy named Adam always stopped. One afternoon, he asked her to teach him a song. She showed him a simple melody and let him try. His fingers moved slowly, and he made several mistakes. Instead of correcting him at once, she smiled and played the tune again. Adam returned every Thursday. Months later, his mother told the pianist that the family was moving away. On his last visit, Adam played the melody from beginning to end. It was not perfect, but the woman listened with shining eyes. She gave him a small notebook filled with music. 'Keep practising,' she said. Years later, whenever Adam heard a piano in a station, he remembered the stranger who had taught him that patience could turn mistakes into music.",
-    "tr": "Her perşembe bir kadın tren istasyonunda piyano çalardı. Yolcuların çoğu ona bakmadan aceleyle geçerdi ama Adam adındaki küçük bir çocuk her zaman dururdu. Bir öğleden sonra kadından kendisine bir şarkı öğretmesini istedi. Kadın ona basit bir melodi gösterdi ve denemesine izin verdi. Adam'ın parmakları yavaş hareket ediyor, birkaç hata yapıyordu. Kadın onu hemen düzeltmek yerine gülümsedi ve melodiyi yeniden çaldı. Adam her perşembe geri geldi. Aylar sonra annesi piyaniste ailenin taşınacağını söyledi. Son ziyaretinde Adam melodiyi baştan sona çaldı. Kusursuz değildi ama kadın gözleri parlayarak dinledi. Ona müzik notalarıyla dolu küçük bir defter verdi. 'Çalışmaya devam et,' dedi. Yıllar sonra Adam bir istasyonda piyano sesi duyduğunda, hataları müziğe dönüştürebileceğini sabırla öğreten yabancıyı hatırlardı.",
-    "focus": "Used to · could · past habits",
-    "prompt": "Birinden öğrendiğin ve yıllar sonra bile hatırladığın bir şeyi anlat.",
+    "title": "Asking for Directions in the City",
+    "unit": "City tour · Directions",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Tourist: Excuse me. Could you help me, please?\nLocal: Of course. What are you looking for?\nTourist: I'm trying to find the British Museum. Is it far from here?\nLocal: Not really. It's about a ten-minute walk.\nTourist: Should I go straight ahead?\nLocal: Yes. Go straight along this road and turn left at the traffic lights.\nTourist: Is the museum next to the park?\nLocal: That's right. It's opposite the big library.\nTourist: Can I walk there, or should I take a bus?\nLocal: You can easily walk. You don't need a bus.\nTourist: Thank you. Is there a café near the museum?\nLocal: Yes, there's one beside the main entrance.\nTourist: That's very helpful. Thanks a lot.\nLocal: You're welcome. Enjoy your day!",
+    "tr": "Turist: Affedersiniz. Bana yardım edebilir misiniz lütfen?\nYerel kişi: Elbette. Ne arıyorsunuz?\nTurist: British Museum'u bulmaya çalışıyorum. Buradan uzak mı?\nYerel kişi: Pek değil. Yürüyerek yaklaşık on dakika.\nTurist: Dümdüz mü gitmeliyim?\nYerel kişi: Evet. Bu yol boyunca dümdüz gidin ve trafik ışıklarından sola dönün.\nTurist: Müze parkın yanında mı?\nYerel kişi: Aynen öyle. Büyük kütüphanenin karşısında.\nTurist: Oraya yürüyebilir miyim, yoksa otobüse mi binmeliyim?\nYerel kişi: Rahatça yürüyebilirsiniz. Otobüse ihtiyacınız yok.\nTurist: Teşekkür ederim. Müzenin yakınında kafe var mı?\nYerel kişi: Evet, ana girişin yanında bir tane var.\nTurist: Çok yardımcı oldunuz. Çok teşekkürler.\nYerel kişi: Rica ederim. İyi günler!",
+    "focus": "Polite questions · Directions · Prepositions of place",
     "words": [
       [
-        "instead of",
-        "... yerine"
+        "excuse me",
+        "affedersiniz"
       ],
       [
-        "suddenly",
-        "aniden"
+        "look for",
+        "aramak"
       ],
       [
-        "perhaps",
-        "belki"
+        "find",
+        "bulmak"
       ],
       [
-        "although",
-        "... olmasına rağmen"
+        "far",
+        "uzak"
       ],
       [
-        "seem",
-        "görünmek"
+        "about",
+        "yaklaşık"
+      ],
+      [
+        "ten-minute walk",
+        "on dakikalık yürüyüş"
+      ],
+      [
+        "straight ahead",
+        "dümdüz ileride"
+      ],
+      [
+        "go straight",
+        "dümdüz gitmek"
+      ],
+      [
+        "road",
+        "yol"
+      ],
+      [
+        "turn left",
+        "sola dönmek"
+      ],
+      [
+        "traffic lights",
+        "trafik ışıkları"
+      ],
+      [
+        "next to",
+        "yanında"
+      ],
+      [
+        "opposite",
+        "karşısında"
+      ],
+      [
+        "library",
+        "kütüphane"
+      ],
+      [
+        "walk",
+        "yürümek"
+      ],
+      [
+        "take a bus",
+        "otobüse binmek"
+      ],
+      [
+        "easily",
+        "kolayca"
+      ],
+      [
+        "café",
+        "kafe"
+      ],
+      [
+        "near",
+        "yakınında"
+      ],
+      [
+        "main entrance",
+        "ana giriş"
+      ],
+      [
+        "beside",
+        "bitişiğinde"
+      ],
+      [
+        "Could you help me?",
+        "Bana yardım edebilir misiniz?"
+      ],
+      [
+        "Is it far from here?",
+        "Buradan uzak mı?"
+      ],
+      [
+        "You're welcome",
+        "Rica ederim"
       ]
     ],
     "questions": [
       {
-        "q": "What is the main event in the story?",
+        "q": "How long does it take to walk to the museum?",
         "a": [
-          "A small discovery changes the characters' day.",
-          "The main character wins a competition.",
-          "A journey is cancelled."
+          "About ten minutes",
+          "About half an hour",
+          "An hour"
         ],
         "c": 0,
-        "why": "Öykünün olay örgüsünü ve karakterlerin tepkisini yeniden düşün."
+        "why": "Yerel kişi yürüyerek yaklaşık on dakika olduğunu söylüyor."
       },
       {
-        "q": "How does the main character feel at the end?",
+        "q": "Where should the tourist turn left?",
         "a": [
-          "More hopeful or thoughtful",
-          "Angry with everyone",
-          "Uninterested in what happened"
+          "At the traffic lights",
+          "At the museum entrance",
+          "At the bus station"
         ],
         "c": 0,
-        "why": "Son paragraftaki duygu ve düşünce değişimine dikkat et."
+        "why": "Sola dönüş trafik ışıklarında yapılacak."
       },
       {
-        "q": "Which detail helps explain the ending?",
+        "q": "What is opposite the museum?",
         "a": [
-          "A meaningful object or conversation",
-          "A random change of weather",
-          "An unrelated visitor"
+          "A café",
+          "A big library",
+          "A park"
         ],
-        "c": 0,
-        "why": "Sonucu hazırlayan ayrıntı öykünün önceki bölümünde yer alıyor."
+        "c": 1,
+        "why": "Müze büyük kütüphanenin karşısında."
       }
-    ]
+    ],
+    "prompt": "Bir turist olarak görmek istediğin bir yere yol tarifi sor."
   },
   {
-    "title": "The Empty House on Willow Street",
-    "unit": "Mystery",
-    "level": "A2+",
-    "text": "For years, the house on Willow Street had stood empty. Its garden was full of weeds, and the windows were covered with dust. When a family finally moved in, the neighbours watched with curiosity. The youngest child, Ella, found a small key beneath the stairs. It opened a wooden box in the attic. Inside were drawings of the garden as it had looked many years before, with roses, a pond and a little wooden bridge. Ella showed them to her father, who decided to bring the garden back to life. The neighbours offered tools and plants, and soon everyone was working together. An elderly man from across the street recognised the drawings. He had planted the roses with the house's first owner. By the end of summer, the garden was full of colour again, and the empty house had become the heart of the street.",
-    "tr": "Willow Sokağı'ndaki ev yıllarca boş kalmıştı. Bahçesi yabani otlarla dolmuş, pencereleri tozla kaplanmıştı. Sonunda bir aile taşınınca komşular merakla onları izledi. En küçük çocuk Ella merdivenlerin altında küçük bir anahtar buldu. Anahtar çatı katındaki tahta bir kutuyu açıyordu. İçinde bahçenin yıllar önceki hâlini gösteren çizimler vardı: güller, bir gölet ve küçük tahta bir köprü. Ella çizimleri babasına gösterdi; babası bahçeyi yeniden canlandırmaya karar verdi. Komşular alet ve bitki getirdi, kısa sürede herkes birlikte çalışmaya başladı. Karşı sokakta yaşayan yaşlı bir adam çizimleri tanıdı. Evin ilk sahibiyle birlikte gülleri o dikmişti. Yaz sonunda bahçe yeniden renklendi ve boş ev sokağın kalbi hâline geldi.",
-    "focus": "Past Perfect · used to · community",
-    "prompt": "Bir yerin insanların ortak çabasıyla yeniden canlandığı bir öykü yaz.",
+    "title": "Buying a City Transport Ticket",
+    "unit": "City tour · Public transport",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Passenger: Hello. I'd like a day travel card, please.\nTicket Clerk: Certainly. Which zones do you need?\nPassenger: I'm staying in central London. I want to visit the main sights.\nTicket Clerk: Then zones one and two should be enough.\nPassenger: How much is the ticket?\nTicket Clerk: It costs fifteen pounds.\nPassenger: Can I use it on buses and the Underground?\nTicket Clerk: Yes. It is valid on both, and you can travel as many times as you like today.\nPassenger: Great. Where can I find the Underground station?\nTicket Clerk: Go downstairs and follow the signs.\nPassenger: Do I need to touch the card on the yellow reader?\nTicket Clerk: Yes, touch in when you enter and touch out when you leave.\nPassenger: Thank you. That's clear.\nTicket Clerk: You're welcome. Have a good journey.",
+    "tr": "Yolcu: Merhaba. Günlük ulaşım kartı istiyorum lütfen.\nBilet Görevlisi: Elbette. Hangi bölgelere ihtiyacınız var?\nYolcu: Londra merkezinde kalıyorum. Başlıca turistik yerleri ziyaret etmek istiyorum.\nBilet Görevlisi: O zaman birinci ve ikinci bölgeler yeterli olmalı.\nYolcu: Bilet ne kadar?\nBilet Görevlisi: On beş sterlin.\nYolcu: Otobüslerde ve metroda kullanabilir miyim?\nBilet Görevlisi: Evet. Her ikisinde de geçerlidir ve bugün istediğiniz kadar seyahat edebilirsiniz.\nYolcu: Harika. Metro istasyonunu nerede bulabilirim?\nBilet Görevlisi: Aşağı inin ve işaretleri takip edin.\nYolcu: Sarı okuyucuya kartı dokundurmam gerekiyor mu?\nBilet Görevlisi: Evet, girerken okutun ve çıkarken tekrar okutun.\nYolcu: Teşekkür ederim. Açık oldu.\nBilet Görevlisi: Rica ederim. İyi yolculuklar.",
+    "focus": "Would like · can/can't · travel vocabulary · instructions",
     "words": [
       [
-        "suddenly",
-        "aniden"
+        "passenger",
+        "yolcu"
       ],
       [
-        "perhaps",
-        "belki"
+        "ticket clerk",
+        "bilet görevlisi"
       ],
       [
-        "although",
-        "... olmasına rağmen"
+        "day travel card",
+        "günlük ulaşım kartı"
       ],
       [
-        "seem",
-        "görünmek"
+        "zone",
+        "bölge"
+      ],
+      [
+        "central",
+        "merkezî"
+      ],
+      [
+        "main sights",
+        "başlıca turistik yerler"
+      ],
+      [
+        "enough",
+        "yeterli"
+      ],
+      [
+        "cost",
+        "fiyatı olmak"
+      ],
+      [
+        "pound",
+        "sterlin"
+      ],
+      [
+        "use",
+        "kullanmak"
+      ],
+      [
+        "bus",
+        "otobüs"
+      ],
+      [
+        "Underground",
+        "metro"
+      ],
+      [
+        "valid",
+        "geçerli"
+      ],
+      [
+        "both",
+        "her ikisi"
+      ],
+      [
+        "as many times as you like",
+        "istediğiniz kadar"
+      ],
+      [
+        "station",
+        "istasyon"
+      ],
+      [
+        "downstairs",
+        "aşağı katta / aşağıya"
+      ],
+      [
+        "follow the signs",
+        "işaretleri takip etmek"
+      ],
+      [
+        "touch",
+        "dokundurmak"
+      ],
+      [
+        "reader",
+        "kart okuyucu"
+      ],
+      [
+        "enter",
+        "girmek"
+      ],
+      [
+        "leave",
+        "ayrılmak"
+      ],
+      [
+        "journey",
+        "yolculuk"
+      ],
+      [
+        "How much is...?",
+        "... ne kadar?"
       ]
     ],
     "questions": [
       {
-        "q": "What is the main event in the story?",
+        "q": "Which travel zones does the passenger need?",
         "a": [
-          "A small discovery changes the characters' day.",
-          "The main character wins a competition.",
-          "A journey is cancelled."
+          "Zones one and two",
+          "Zones three and four",
+          "All zones"
         ],
         "c": 0,
-        "why": "Öykünün olay örgüsünü ve karakterlerin tepkisini yeniden düşün."
+        "why": "Bilet görevlisi merkezdeki ziyaretler için birinci ve ikinci bölgelerin yeterli olduğunu söylüyor."
       },
       {
-        "q": "How does the main character feel at the end?",
+        "q": "Where can the day card be used?",
         "a": [
-          "More hopeful or thoughtful",
-          "Angry with everyone",
-          "Uninterested in what happened"
+          "Only on buses",
+          "On buses and the Underground",
+          "Only on trains"
         ],
-        "c": 0,
-        "why": "Son paragraftaki duygu ve düşünce değişimine dikkat et."
+        "c": 1,
+        "why": "Kart hem otobüste hem metroda geçerli."
       },
       {
-        "q": "Which detail helps explain the ending?",
+        "q": "What should the passenger do when leaving?",
         "a": [
-          "A meaningful object or conversation",
-          "A random change of weather",
-          "An unrelated visitor"
+          "Buy another ticket",
+          "Touch out on the reader",
+          "Show a passport"
         ],
-        "c": 0,
-        "why": "Sonucu hazırlayan ayrıntı öykünün önceki bölümünde yer alıyor."
+        "c": 1,
+        "why": "Çıkışta kartı tekrar okuyucuya dokundurması gerekiyor."
       }
-    ]
+    ],
+    "prompt": "Bir şehirde toplu taşıma bileti alırken soracağın iki soruyu İngilizce yaz."
   }
 ];
