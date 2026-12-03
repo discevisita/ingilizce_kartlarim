@@ -794,6 +794,10 @@ window.A2_STORIES = [
       [
         "keep awake",
         "uykuyu kaçırmak"
+      ],
+      [
+        "go to bed",
+        "yatağa gitmek"
       ]
     ],
     "focus": "Should ve emir cümleleri",
