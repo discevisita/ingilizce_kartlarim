@@ -141,11 +141,11 @@ window.A2_STORIES = [
   },
   {
     "level": "A2",
-    "unit": "Social communication",
-    "type": "Günlük metin",
-    "title": "A Weekend Invitation",
-    "text": "Hi Alex, would you like to come to our house on Sunday? My parents are making lunch, and my cousin is visiting from Bristol. We are going to eat at one o’clock. After lunch, we can walk by the river if the weather is nice. Please bring a jacket because it may be cold. Let me know by Friday. Best, Sam.",
-    "tr": "Merhaba Alex, pazar günü evimize gelmek ister misin? Ailem öğle yemeği hazırlıyor ve kuzenim Bristol'dan geliyor. Saat birde yemek yiyeceğiz. Hava güzelse nehir kenarında yürüyebiliriz. Soğuk olabileceği için ceket getir. Cuma gününe kadar haber ver. Sevgiler, Sam.",
+    "unit": "Friendship",
+    "type": "Hikâye",
+    "title": "The Sunday Promise",
+    "text": "When Sam invited Alex to lunch, he did not expect an answer so quickly. Alex had been feeling lonely since moving to the city, and the invitation meant more than Sam knew. On Sunday, Alex arrived with a small box of cakes from the bakery near his flat. Sam's parents welcomed him warmly, but Alex was quiet at first. After lunch, Sam found an old board game in a cupboard. The two friends began to play, arguing cheerfully about the rules. By the time the rain stopped, Alex was laughing like someone who had lived there for years. As he left, he promised to visit again. Sam watched him walk down the street and felt glad that a simple invitation had opened the door to a new friendship.",
+    "tr": "Sam, Alex'i öğle yemeğine davet ettiğinde bu kadar çabuk cevap alacağını beklemiyordu. Alex şehre taşındığından beri kendini yalnız hissediyordu ve bu davet Sam'in tahmin ettiğinden daha çok şey ifade ediyordu. Pazar günü Alex, dairesinin yakınındaki fırından aldığı küçük bir pasta kutusuyla geldi. Sam'in ailesi onu sıcak karşıladı ama Alex başlangıçta sessizdi. Öğle yemeğinden sonra Sam dolapta eski bir kutu oyunu buldu. İki arkadaş kurallar hakkında neşeyle tartışarak oynamaya başladı. Yağmur durduğunda Alex yıllardır orada yaşayan biri gibi gülüyordu. Ayrılırken yeniden geleceğine söz verdi. Sam onun sokakta yürüyüşünü izledi ve basit bir davetin yeni bir dostluğa kapı açmasına sevindi.",
     "words": [
       [
         "invitation",
@@ -244,7 +244,7 @@ window.A2_STORIES = [
         "hava soğuk olabilir"
       ]
     ],
-    "focus": "Be going to / can · davet",
+    "focus": "Simple Past · Past Perfect · friendship",
     "questions": [
       {
         "q": "When is the lunch?",
@@ -277,15 +277,15 @@ window.A2_STORIES = [
         "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
       }
     ],
-    "prompt": "Bir arkadaşını hafta sonu için davet eden kısa bir İngilizce mesaj yaz."
+    "prompt": "Yeni bir yerde kurduğun veya kurmak istediğin bir arkadaşlığı anlat."
   },
   {
     "level": "A2",
     "unit": "Travel",
-    "type": "Bilgilendirme",
-    "title": "A Notice at the Hotel",
-    "text": "Dear guests, breakfast is served from 7:00 to 10:00 in the dining room on the ground floor. Please leave your room key at reception when you go out. If you need a taxi, speak to the receptionist. Check-out is before 11:00 a.m. You can leave your bags in the luggage room after check-out. We hope you enjoy your stay.",
-    "tr": "Değerli misafirler, kahvaltı zemin kattaki yemek salonunda 07.00–10.00 arasında servis edilir. Dışarı çıkarken oda anahtarınızı resepsiyona bırakın. Taksi için resepsiyon görevlisiyle konuşun. Çıkış saati 11.00'den öncedir. Çıkıştan sonra çantalarınızı bagaj odasında bırakabilirsiniz.",
+    "type": "Hikâye",
+    "title": "The Room at the End of the Hall",
+    "text": "Maya arrived at the old hotel just before sunset. The receptionist gave her a key and pointed towards a narrow staircase. Her room was at the end of a long hallway, where a small window looked over the harbour. That night, she heard someone playing the piano downstairs. The melody was familiar, but she could not remember where she had heard it. The next morning, she asked the receptionist about the music. An elderly guest had played the same tune every evening for years, he explained. Maya found the man sitting alone in the dining room and asked about the song. He smiled sadly. It had been his wife's favourite melody. Before she left, Maya thanked him for sharing the memory. The hotel no longer felt like a strange place.",
+    "tr": "Maya eski otele gün batımından hemen önce vardı. Resepsiyon görevlisi ona bir anahtar verdi ve dar merdiveni gösterdi. Odası uzun bir koridorun sonundaydı; küçük bir pencereden liman görünüyordu. O gece aşağı katta birinin piyano çaldığını duydu. Melodi tanıdıktı ama nerede duyduğunu hatırlayamıyordu. Ertesi sabah müziği resepsiyon görevlisine sordu. Görevli, yaşlı bir misafirin yıllardır her akşam aynı ezgiyi çaldığını anlattı. Maya adamı yemek salonunda yalnız otururken buldu ve şarkıyı sordu. Adam hüzünle gülümsedi. Bu, eşinin en sevdiği ezgiydi. Maya ayrılmadan önce anısını paylaştığı için ona teşekkür etti. Otel artık yabancı bir yer gibi gelmiyordu.",
     "words": [
       [
         "guest",
@@ -384,7 +384,7 @@ window.A2_STORIES = [
         "çıkış işleminden sonra"
       ]
     ],
-    "focus": "Yönergeler · saatler",
+    "focus": "Simple Past · used to · memories",
     "questions": [
       {
         "q": "Where is breakfast served?",
@@ -417,7 +417,7 @@ window.A2_STORIES = [
         "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
       }
     ],
-    "prompt": "Bir otel için üç basit kuralı İngilizce yaz."
+    "prompt": "Bir yerin sana geçmişten birini veya olayı hatırlattığı anı anlat."
   },
   {
     "level": "A2",
@@ -561,11 +561,11 @@ window.A2_STORIES = [
   },
   {
     "level": "A2",
-    "unit": "Shopping",
-    "type": "Günlük metin",
-    "title": "Returning a Jacket",
-    "text": "Customer: Good afternoon. I bought this jacket yesterday, but it is too small. Assistant: Do you have the receipt? Customer: Yes, here it is. Can I change it for a larger size? Assistant: Of course. What size do you need? Customer: A large, please. Assistant: Let me check. Yes, we have one. Customer: Thank you for your help.",
-    "tr": "Müşteri: İyi günler. Bu ceketi dün aldım ama çok küçük. Görevli: Fişiniz var mı? Müşteri: Evet, burada. Daha büyük bedenle değiştirebilir miyim? Görevli: Elbette. Hangi bedene ihtiyacınız var? Müşteri: Large beden lütfen. Görevli: Kontrol edeyim. Evet, var. Müşteri: Yardımınız için teşekkür ederim.",
+    "unit": "Everyday life",
+    "type": "Hikâye",
+    "title": "The Coat with the Blue Button",
+    "text": "Lena found a dark coat in a charity shop on a cold afternoon. It fitted perfectly, and the price was low, so she bought it without thinking twice. At home, she noticed a blue button sewn inside the pocket. Beneath it was a folded piece of paper with a name and an old address. Lena wondered who had owned the coat and why the note had been hidden. The next day, she walked to the address. An old woman opened the door and stared at the coat in surprise. It had belonged to her husband, who had died many years earlier. She had given it away by mistake while clearing a cupboard. Lena offered to return it. The woman held the coat close and invited her in for tea. The blue button had brought back a story neither of them expected to find.",
+    "tr": "Lena soğuk bir öğleden sonra yardım mağazasında koyu renkli bir palto buldu. Üzerine tam olmuştu ve fiyatı düşüktü; bu yüzden fazla düşünmeden satın aldı. Evde cebin içine dikilmiş mavi bir düğme fark etti. Düğmenin altında bir isim ve eski bir adres yazan katlanmış bir kâğıt vardı. Lena paltonun kime ait olduğunu ve notun neden saklandığını merak etti. Ertesi gün adrese yürüdü. Yaşlı bir kadın kapıyı açtı ve paltoyu şaşkınlıkla süzdü. Palto yıllar önce ölen kocasına aitti. Kadın dolabı boşaltırken yanlışlıkla onu bağışlamıştı. Lena geri vermeyi teklif etti. Kadın paltoyu göğsüne bastırdı ve onu çaya davet etti. Mavi düğme, ikisinin de bulmayı beklemediği bir anıyı geri getirmişti.",
     "words": [
       [
         "receipt",
@@ -664,7 +664,7 @@ window.A2_STORIES = [
         "bir tane var"
       ]
     ],
-    "focus": "Can · mağazada rica",
+    "focus": "Simple Past · relative clauses · discovery",
     "questions": [
       {
         "q": "Why does the customer want to change the jacket?",
@@ -697,15 +697,15 @@ window.A2_STORIES = [
         "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
       }
     ],
-    "prompt": "Bir mağazada ürün değiştirmek için kullanacağın üç cümle yaz."
+    "prompt": "Sana geçmişten birini hatırlatan eski bir eşya hakkında yaz."
   },
   {
     "level": "A2",
-    "unit": "Work",
-    "type": "Bilgilendirme",
-    "title": "Working from Home",
-    "text": "Hello Maria, I can't come to the office this morning because a heating engineer is visiting my flat. I will work from home until lunchtime. I have already finished the report, and I will send it before 12. If you need anything, please call me. I should be at the office by 1:30. Best wishes, Nina.",
-    "tr": "Merhaba Maria, ısıtma teknisyeni dairemi ziyaret edeceği için bu sabah ofise gelemiyorum. Öğle yemeğine kadar evden çalışacağım. Raporu çoktan bitirdim ve saat 12'den önce göndereceğim. Bir şeye ihtiyacın olursa beni ara. Saat 13.30'a kadar ofiste olmalıyım. Sevgiler, Nina.",
+    "unit": "Work and travel",
+    "type": "Hikâye",
+    "title": "The Last Train Home",
+    "text": "Nina stayed late at the office to finish an important report. When she finally left, the streets were almost empty and the last train was due in five minutes. At the station, she realised that she had left her phone on her desk. She could not call anyone, and the ticket machine would not accept her bank card. For a moment, she wanted to sit down and give up. Then a cleaner noticed her worried face and asked what was wrong. He lent her a few coins for the ticket. Nina thanked him and promised to return the money. The train arrived just as the doors began to close. The next morning, she returned to the station with the coins and a warm coffee for the cleaner. He smiled and said that small kindnesses should travel further than money.",
+    "tr": "Nina önemli bir raporu bitirmek için ofiste geç saate kadar kaldı. Sonunda çıktığında sokaklar neredeyse boştu ve son trenin gelmesine beş dakika vardı. İstasyonda telefonunu masasında unuttuğunu fark etti. Kimseyi arayamıyordu ve bilet makinesi banka kartını kabul etmiyordu. Bir an oturup vazgeçmek istedi. Sonra bir temizlik görevlisi endişeli yüzünü fark edip ne olduğunu sordu. Bilet için ona birkaç bozuk para verdi. Nina teşekkür etti ve parayı geri getireceğine söz verdi. Kapılar kapanmak üzereyken tren geldi. Ertesi sabah bozuk paralarla ve temizlik görevlisine sıcak bir kahveyle istasyona döndü. Adam gülümsedi ve küçük iyiliklerin paradan daha uzağa ulaşması gerektiğini söyledi.",
     "words": [
       [
         "engineer",
@@ -804,7 +804,7 @@ window.A2_STORIES = [
         "beni ara"
       ]
     ],
-    "focus": "Present Perfect ve will",
+    "focus": "Past Simple · Past Perfect · kindness",
     "questions": [
       {
         "q": "Why is Nina staying at home?",
@@ -837,7 +837,7 @@ window.A2_STORIES = [
         "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
       }
     ],
-    "prompt": "Evden çalışacağını açıklayan kısa bir İngilizce e-posta yaz."
+    "prompt": "Tanımadığın birinden yardım aldığın veya birine yardım ettiğin bir olayı anlat."
   },
   {
     "level": "A2",
@@ -981,11 +981,11 @@ window.A2_STORIES = [
   },
   {
     "level": "A2",
-    "unit": "Food",
-    "type": "Günlük metin",
-    "title": "A Simple Vegetable Soup",
-    "text": "You need two carrots, one potato, an onion and a little oil. First, wash and cut the vegetables. Heat the oil in a large pan and cook the onion for two minutes. Add the carrots and potato. Pour in four cups of water and bring it to a boil. Cook for twenty minutes. Finally, add a little salt and serve the soup with bread.",
-    "tr": "İki havuç, bir patates, bir soğan ve biraz yağa ihtiyacınız var. Önce sebzeleri yıkayıp kesin. Büyük tencerede yağı ısıtın ve soğanı iki dakika pişirin. Havuç ve patatesi ekleyin. Dört bardak su koyup kaynatın. Yirmi dakika pişirin. Son olarak tuz ekleyip ekmekle servis edin.",
+    "unit": "Family",
+    "type": "Hikâye",
+    "title": "The Soup That Brought Them Together",
+    "text": "After their grandmother moved to a smaller flat, the family gathered to clear her old kitchen. Everyone wanted to take something home, but nobody knew what to do with the large wooden spoon hanging beside the stove. Grandmother laughed when she saw their faces. She explained that she had used it every Sunday to make vegetable soup for the whole family. Her grandson Oliver had always refused to eat carrots, so she used to cut them into tiny pieces. Oliver looked embarrassed. He had loved that soup; he simply had not wanted anyone to know. They decided to cook it together one last time. The kitchen filled with familiar smells, and old stories returned with them. When they sat down to eat, nobody mentioned the carrots. There was no need. The empty bowls said enough.",
+    "tr": "Büyükanneleri daha küçük bir daireye taşındıktan sonra aile eski mutfağı boşaltmak için toplandı. Herkes eve bir eşya götürmek istiyordu ama kimse ocağın yanındaki büyük tahta kaşığa ne yapacağını bilmiyordu. Büyükanneleri yüzlerini görünce güldü. Her pazar bütün aile için sebze çorbası yaptığını, bu kaşığı da o zaman kullandığını anlattı. Torunu Oliver havuç yemeyi hep reddederdi; bu yüzden büyükannesi havuçları minicik doğrardı. Oliver mahcup oldu. Aslında o çorbayı çok severdi; yalnızca kimsenin bunu bilmesini istememişti. Son bir kez birlikte pişirmeye karar verdiler. Mutfak tanıdık kokularla doldu ve eski hikâyeler yeniden canlandı. Yemek için oturduklarında kimse havuçlardan söz etmedi. Gerek de yoktu. Boş kaseler her şeyi anlatıyordu.",
     "words": [
       [
         "wash",
@@ -1084,7 +1084,7 @@ window.A2_STORIES = [
         "son olarak"
       ]
     ],
-    "focus": "Emir cümleleri ve sıra ifadeleri",
+    "focus": "Used to · Past Perfect · family memories",
     "questions": [
       {
         "q": "What should you do first?",
@@ -1117,15 +1117,15 @@ window.A2_STORIES = [
         "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
       }
     ],
-    "prompt": "Sevdiğin bir yemeğin tarifini dört İngilizce emir cümlesiyle anlat."
+    "prompt": "Ailende bir yemekle veya eşyayla bağlantılı bir anıyı anlat."
   },
   {
     "level": "A2",
     "unit": "Travel",
-    "type": "Bilgilendirme",
-    "title": "A Day in Edinburgh",
-    "text": "Last spring, Jack spent a weekend in Edinburgh. He visited the old castle in the morning and took many photos. In the afternoon, he joined a walking tour. The guide told interesting stories about the city. Jack has travelled to several cities, but Edinburgh is one of his favourites. He wants to return one day.",
-    "tr": "Geçen ilkbahar Jack hafta sonunu Edinburgh'da geçirdi. Sabah eski kaleyi ziyaret etti ve fotoğraf çekti. Öğleden sonra yürüyüş turuna katıldı. Rehber şehir hakkında ilginç hikâyeler anlattı. Jack birkaç şehre seyahat etti ama Edinburgh en sevdiklerinden biri. Bir gün tekrar dönmek istiyor.",
+    "type": "Hikâye",
+    "title": "The Street Musician's Map",
+    "text": "On her first morning in Edinburgh, Clara took the wrong turning and found herself in a quiet street behind the castle. A violinist was playing beside a stone wall. When he finished, Clara asked him for directions to the museum. Instead of pointing the way, he unfolded a small hand-drawn map. It showed three narrow streets, a bookshop and a garden that did not appear in her guidebook. 'Take the longer way,' he said. Clara followed the map and discovered a second-hand bookshop filled with travel diaries. She spent an hour reading about journeys made by strangers many years ago. When she returned to thank the violinist, the street was empty. Only the map remained in her pocket, and she decided to keep it as a reminder that getting lost can sometimes be the beginning of a good day.",
+    "tr": "Edinburgh'daki ilk sabahında Clara yanlış sokağa saptı ve kendini kalenin arkasındaki sessiz bir sokakta buldu. Taş duvarın yanında bir kemancı çalıyordu. Adam bitirince Clara ona müzeye nasıl gideceğini sordu. Kemancı yolu göstermek yerine el çizimi küçük bir harita açtı. Haritada üç dar sokak, bir kitapçı ve gezi rehberinde bulunmayan bir bahçe vardı. 'Uzun yolu seç,' dedi. Clara haritayı izledi ve seyahat günlükleriyle dolu ikinci el bir kitapçı keşfetti. Yıllar önce yabancıların yaptığı yolculukları okuyarak bir saat geçirdi. Kemancıya teşekkür etmek için döndüğünde sokak boştu. Cebinde yalnızca harita kalmıştı. Kaybolmanın bazen güzel bir günün başlangıcı olabileceğini hatırlamak için onu saklamaya karar verdi.",
     "words": [
       [
         "castle",
@@ -1224,7 +1224,7 @@ window.A2_STORIES = [
         "rehber anlattı"
       ]
     ],
-    "focus": "Simple Past ve Present Perfect",
+    "focus": "Simple Past · infinitives · travel discovery",
     "questions": [
       {
         "q": "When did Jack visit Edinburgh?",
@@ -1257,7 +1257,7 @@ window.A2_STORIES = [
         "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
       }
     ],
-    "prompt": "Ziyaret ettiğin bir yeri üç İngilizce cümleyle anlat."
+    "prompt": "Bir yolculukta plan dışı keşfettiğin bir yeri anlat."
   },
   {
     "level": "A2",
@@ -1401,11 +1401,11 @@ window.A2_STORIES = [
   },
   {
     "level": "A2",
-    "unit": "Healthy living",
-    "type": "Günlük metin",
-    "title": "Small Steps for Better Sleep",
-    "text": "Good sleep is important for your health. Try to go to bed at the same time every night. Avoid coffee late in the evening because it can keep you awake. Turn off your phone at least thirty minutes before bed. A short walk during the day can help you sleep better. If you cannot sleep, stay calm and give yourself time to relax.",
-    "tr": "İyi uyku sağlığınız için önemlidir. Her gece aynı saatte yatmaya çalışın. Akşam geç saatlerde kahveden kaçının çünkü sizi uyanık tutabilir. Yatmadan en az otuz dakika önce telefonunuzu kapatın. Gün içinde kısa yürüyüş daha iyi uyumanıza yardımcı olabilir. Uyuyamıyorsanız sakin kalın ve rahatlamak için kendinize zaman tanıyın.",
+    "unit": "Community",
+    "type": "Hikâye",
+    "title": "The Light in Apartment Seven",
+    "text": "Every night, Daniel noticed a light in the empty apartment across the courtyard. The building manager said nobody had lived there for months. One evening, Daniel saw a shadow move behind the curtains and heard a soft knock from the other side of the wall. He felt nervous, but he went downstairs and called the manager. Together they opened the apartment door. Inside, they found an old woman sitting beside a lamp. She had returned to collect a box of letters and had become too tired to walk back down the stairs. Daniel made her tea while the manager called her daughter. The next week, the woman visited Daniel with a small cake. She explained that the letters were from her late husband. Since then, the light in apartment seven no longer seemed mysterious. It felt like a sign that someone remembered.",
+    "tr": "Daniel her gece avlunun karşısındaki boş dairede bir ışık fark ediyordu. Bina yöneticisi aylardır orada kimsenin yaşamadığını söylemişti. Bir akşam perdelerin arkasında bir gölge hareket ettiğini gördü ve duvarın öte yanından hafif bir ses duydu. Endişelendi ama aşağı inip yöneticiyi çağırdı. Birlikte dairenin kapısını açtılar. İçeride bir lambanın yanında oturan yaşlı bir kadın buldular. Bir kutu mektubu almaya geri dönmüş ama merdivenlerden inemeyecek kadar yorulmuştu. Yönetici kızını ararken Daniel ona çay yaptı. Ertesi hafta kadın küçük bir kekle Daniel'i ziyaret etti. Mektupların rahmetli eşinden geldiğini anlattı. O günden sonra yedinci dairedeki ışık artık gizemli görünmüyordu. Birinin hatırlandığının işareti gibiydi.",
     "words": [
       [
         "avoid",
@@ -1504,7 +1504,7 @@ window.A2_STORIES = [
         "kendine zaman tanı"
       ]
     ],
-    "focus": "Should ve emir cümleleri",
+    "focus": "Past Continuous · Simple Past · mystery",
     "questions": [
       {
         "q": "Why should you avoid coffee late in the evening?",
@@ -1537,15 +1537,15 @@ window.A2_STORIES = [
         "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
       }
     ],
-    "prompt": "Daha iyi bir günlük rutin için üç İngilizce tavsiye yaz."
+    "prompt": "Bir komşunla ilgili ilk izleniminin zamanla değiştiği bir olayı anlat."
   },
   {
     "level": "A2",
-    "unit": "Communication",
-    "type": "Bilgilendirme",
-    "title": "A Lost Wallet",
-    "text": "Hi Ben, I think I left my wallet in your car yesterday. It is brown and has my bank card and driving licence inside. Could you please check under the passenger seat? I need it before my train tomorrow morning. If you find it, please send me a message. I can collect it from your house this evening. Thanks, Oliver.",
-    "tr": "Merhaba Ben, sanırım cüzdanımı dün arabanda unuttum. Kahverengi ve içinde banka kartım ile ehliyetim var. Yolcu koltuğunun altını kontrol edebilir misin? Yarın sabahki trenimden önce ona ihtiyacım var. Bulursan bana mesaj gönder. Bu akşam evinden alabilirim. Teşekkürler, Oliver.",
+    "unit": "Honesty",
+    "type": "Hikâye",
+    "title": "The Wallet on the Bench",
+    "text": "On her way home, Mei saw a brown wallet on a bench in the park. She opened it only to look for a name, and found a photograph of a little girl beside a school card. The address was on the back. Mei was tired after work, but she decided to take the wallet there. A man opened the door and looked frightened when he saw it. He explained that the photograph was of his daughter, who had been missing the wallet all afternoon. There was no money inside, only cards and the photograph, but the man thanked Mei as if she had returned something priceless. As she walked away, Mei thought about how easily an ordinary afternoon could become important to someone else.",
+    "tr": "Mei eve giderken parktaki bir bankta kahverengi bir cüzdan gördü. Yalnızca sahibinin adını bulmak için açtı ve okul kartının yanında küçük bir kızın fotoğrafını gördü. Adres arka taraftaydı. İşten sonra yorgundu ama cüzdanı oraya götürmeye karar verdi. Bir adam kapıyı açtı ve cüzdanı görünce korkmuş gibi oldu. Fotoğrafın kızına ait olduğunu ve kızının bütün öğleden sonra cüzdanı aradığını anlattı. İçinde para yoktu; yalnızca kartlar ve fotoğraf vardı. Yine de adam Mei'ye paha biçilmez bir şeyi geri getirmiş gibi teşekkür etti. Mei uzaklaşırken sıradan bir öğleden sonranın başka biri için ne kadar önemli hâle gelebileceğini düşündü.",
     "words": [
       [
         "wallet",
@@ -1644,7 +1644,7 @@ window.A2_STORIES = [
         "alıp teslim alabilirim"
       ]
     ],
-    "focus": "Could you please · rica",
+    "focus": "Simple Past · relative clauses · honesty",
     "questions": [
       {
         "q": "Where might the wallet be?",
@@ -1677,7 +1677,7 @@ window.A2_STORIES = [
         "why": "Metindeki ilgili bilgiyi yeniden bul ve cevabını metinle karşılaştır."
       }
     ],
-    "prompt": "Kayıp bir eşyan hakkında arkadaşına kısa bir İngilizce mesaj yaz."
+    "prompt": "Bulduğun bir eşyayı sahibine ulaştırdığın veya ulaştırmak istediğin bir olayı anlat."
   },
   {
     "unit": "Friendship",
@@ -3498,5 +3498,320 @@ window.A2_STORIES = [
     ],
     "prompt": "Yeni başladığın bir işte veya öğrenirken yaptığın ilk hatayı anlat.",
     "level": "A2"
+  },
+  {
+    "title": "The Letter Under the Floorboards",
+    "unit": "Secrets and memories",
+    "level": "A2+",
+    "text": "While repairing the floor of his new house, Ben found a small envelope beneath a loose board. The paper had turned yellow, and the letter inside was dated forty years earlier. It was addressed to a woman named Rose and began with an apology. Ben asked his neighbour, Mrs Green, if she knew the name. She grew quiet. Rose had been her closest friend before an argument separated them. Mrs Green had moved away soon afterwards, believing Rose never wanted to see her again. Ben read the letter aloud. It explained that Rose had tried to make peace, but the letter had never been sent. The next morning, Mrs Green asked Ben to help her find Rose. They discovered that she lived only two streets away. When the two women met, neither spoke at first. Then Rose held out her hand. Some friendships, it seemed, only needed the right words to begin again.",
+    "tr": "Ben yeni evinin zeminini onarırken gevşek bir tahtanın altında küçük bir zarf buldu. Kâğıt sararmıştı ve içindeki mektup kırk yıl öncesine tarihleniyordu. Rose adında bir kadına hitap edilmişti ve özürle başlıyordu. Ben komşusu Bayan Green'e bu ismi tanıyıp tanımadığını sordu. Kadın sessizleşti. Rose, aralarındaki bir tartışma onları ayırmadan önce en yakın arkadaşıydı. Bayan Green kısa süre sonra taşınmış, Rose'un onu bir daha görmek istemediğine inanmıştı. Ben mektubu sesli okudu. Mektup Rose'un barışmaya çalıştığını ama mektubun hiç gönderilmediğini açıklıyordu. Ertesi sabah Bayan Green, Ben'den Rose'u bulmasına yardım etmesini istedi. Rose'un yalnızca iki sokak ötede yaşadığını öğrendiler. İki kadın buluştuğunda önce hiçbiri konuşmadı. Sonra Rose elini uzattı. Görünüşe göre bazı dostlukların yeniden başlaması için yalnızca doğru kelimelere ihtiyacı vardı.",
+    "focus": "Past Perfect · used to · reconciliation",
+    "prompt": "Yıllar sonra yeniden karşılaşan iki insan hakkında kısa bir öykü yaz.",
+    "words": [
+      [
+        "neighbour",
+        "komşu"
+      ],
+      [
+        "at first",
+        "başlangıçta"
+      ],
+      [
+        "suddenly",
+        "aniden"
+      ],
+      [
+        "perhaps",
+        "belki"
+      ],
+      [
+        "although",
+        "... olmasına rağmen"
+      ],
+      [
+        "seem",
+        "görünmek"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the main event in the story?",
+        "a": [
+          "A small discovery changes the characters' day.",
+          "The main character wins a competition.",
+          "A journey is cancelled."
+        ],
+        "c": 0,
+        "why": "Öykünün olay örgüsünü ve karakterlerin tepkisini yeniden düşün."
+      },
+      {
+        "q": "How does the main character feel at the end?",
+        "a": [
+          "More hopeful or thoughtful",
+          "Angry with everyone",
+          "Uninterested in what happened"
+        ],
+        "c": 0,
+        "why": "Son paragraftaki duygu ve düşünce değişimine dikkat et."
+      },
+      {
+        "q": "Which detail helps explain the ending?",
+        "a": [
+          "A meaningful object or conversation",
+          "A random change of weather",
+          "An unrelated visitor"
+        ],
+        "c": 0,
+        "why": "Sonucu hazırlayan ayrıntı öykünün önceki bölümünde yer alıyor."
+      }
+    ]
+  },
+  {
+    "title": "A Seat for the Stranger",
+    "unit": "Kindness",
+    "level": "A2+",
+    "text": "The bus was crowded when an old man climbed aboard, holding a paper bag against his chest. Nobody moved. Sophie was tired after a long shift, but she stood up and offered him her seat. He thanked her and placed the bag carefully on his knees. At the next stop, the bus turned sharply and the bag slipped open. A small wooden bird rolled onto the floor. The old man looked upset, so Sophie picked it up gently. He explained that he had carved it for his granddaughter, who was waiting at the hospital. Sophie noticed the bird's wing was loose. She took a ribbon from her bag and tied it around the wing to hold it in place. The man smiled. 'She will like the ribbon,' he said. When he left the bus, Sophie felt less tired than before. She had not solved a great problem, but she had helped someone carry a little hope.",
+    "tr": "Otobüs, göğsüne bir kâğıt torba bastıran yaşlı bir adam bindiğinde kalabalıktı. Kimse yerinden kalkmadı. Sophie uzun bir vardiyanın ardından yorgundu ama ayağa kalkıp adama yerini verdi. Adam teşekkür etti ve torbayı dikkatlice dizlerine koydu. Bir sonraki durakta otobüs sertçe dönünce torba açıldı. Küçük tahta bir kuş yere yuvarlandı. Yaşlı adam üzgün görünüyordu; Sophie kuşu nazikçe aldı. Adam onu hastanede bekleyen torunu için oyduğunu anlattı. Sophie kuşun kanadının gevşediğini fark etti. Çantasından bir kurdele çıkarıp kanadı sabitlemek için bağladı. Adam gülümsedi. 'Kurdeleyi sevecek,' dedi. Otobüsten indiğinde Sophie kendini öncekinden daha az yorgun hissediyordu. Büyük bir sorunu çözmemişti ama birinin biraz umut taşımasına yardım etmişti.",
+    "focus": "Past Simple · relative clauses · acts of kindness",
+    "prompt": "Küçük bir iyiliğin birinin gününü değiştirdiği bir hikâye yaz.",
+    "words": [
+      [
+        "carefully",
+        "dikkatlice"
+      ],
+      [
+        "suddenly",
+        "aniden"
+      ],
+      [
+        "perhaps",
+        "belki"
+      ],
+      [
+        "although",
+        "... olmasına rağmen"
+      ],
+      [
+        "seem",
+        "görünmek"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the main event in the story?",
+        "a": [
+          "A small discovery changes the characters' day.",
+          "The main character wins a competition.",
+          "A journey is cancelled."
+        ],
+        "c": 0,
+        "why": "Öykünün olay örgüsünü ve karakterlerin tepkisini yeniden düşün."
+      },
+      {
+        "q": "How does the main character feel at the end?",
+        "a": [
+          "More hopeful or thoughtful",
+          "Angry with everyone",
+          "Uninterested in what happened"
+        ],
+        "c": 0,
+        "why": "Son paragraftaki duygu ve düşünce değişimine dikkat et."
+      },
+      {
+        "q": "Which detail helps explain the ending?",
+        "a": [
+          "A meaningful object or conversation",
+          "A random change of weather",
+          "An unrelated visitor"
+        ],
+        "c": 0,
+        "why": "Sonucu hazırlayan ayrıntı öykünün önceki bölümünde yer alıyor."
+      }
+    ]
+  },
+  {
+    "title": "The Lighthouse Keeper's Guest",
+    "unit": "The sea",
+    "level": "A2+",
+    "text": "A storm forced a young traveller named Leo to spend the night at a lighthouse. The keeper, Mr Cole, welcomed him inside and hung his wet coat near the fire. Over dinner, Leo asked why anyone would choose to live so far from town. Mr Cole looked out at the dark sea. Years ago, a fishing boat had lost its way in thick fog. The lighthouse beam had guided it safely home. One of the sailors was Mr Cole's own brother. Since then, he had stayed to keep the light burning. Leo listened quietly. In the morning, the storm had passed and the sea was calm. Before leaving, he thanked the keeper for his shelter. Mr Cole shook his hand and said that the light was not only for ships; sometimes it reminded people on land that they were not alone either.",
+    "tr": "Bir fırtına, Leo adındaki genç yolcuyu geceyi bir deniz fenerinde geçirmek zorunda bıraktı. Fener bekçisi Bay Cole onu içeri aldı ve ıslak paltosunu ateşin yanına astı. Akşam yemeğinde Leo, birinin neden kasabadan bu kadar uzakta yaşamayı seçtiğini sordu. Bay Cole karanlık denize baktı. Yıllar önce bir balıkçı teknesi yoğun siste yolunu kaybetmişti. Deniz fenerinin ışığı tekneyi güvenle eve yönlendirmişti. Denizcilerden biri Bay Cole'un öz kardeşiydi. O günden beri ışığı yakmaya devam etmek için orada kalmıştı. Leo sessizce dinledi. Sabah olduğunda fırtına geçmiş, deniz sakinleşmişti. Ayrılmadan önce Leo barınak sağladığı için bekçiye teşekkür etti. Bay Cole elini sıktı ve ışığın yalnızca gemiler için olmadığını, bazen karadaki insanlara da yalnız olmadıklarını hatırlattığını söyledi.",
+    "focus": "Past Perfect · since · storytelling",
+    "prompt": "Bir mesleğin ardında saklı kişisel bir nedeni anlatan öykü yaz.",
+    "words": [
+      [
+        "quietly",
+        "sessizce"
+      ],
+      [
+        "suddenly",
+        "aniden"
+      ],
+      [
+        "perhaps",
+        "belki"
+      ],
+      [
+        "although",
+        "... olmasına rağmen"
+      ],
+      [
+        "seem",
+        "görünmek"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the main event in the story?",
+        "a": [
+          "A small discovery changes the characters' day.",
+          "The main character wins a competition.",
+          "A journey is cancelled."
+        ],
+        "c": 0,
+        "why": "Öykünün olay örgüsünü ve karakterlerin tepkisini yeniden düşün."
+      },
+      {
+        "q": "How does the main character feel at the end?",
+        "a": [
+          "More hopeful or thoughtful",
+          "Angry with everyone",
+          "Uninterested in what happened"
+        ],
+        "c": 0,
+        "why": "Son paragraftaki duygu ve düşünce değişimine dikkat et."
+      },
+      {
+        "q": "Which detail helps explain the ending?",
+        "a": [
+          "A meaningful object or conversation",
+          "A random change of weather",
+          "An unrelated visitor"
+        ],
+        "c": 0,
+        "why": "Sonucu hazırlayan ayrıntı öykünün önceki bölümünde yer alıyor."
+      }
+    ]
+  },
+  {
+    "title": "The Piano in the Station",
+    "unit": "Music and memory",
+    "level": "A2+",
+    "text": "Every Thursday, a woman played the piano in the railway station. Most travellers hurried past without looking at her, but a little boy named Adam always stopped. One afternoon, he asked her to teach him a song. She showed him a simple melody and let him try. His fingers moved slowly, and he made several mistakes. Instead of correcting him at once, she smiled and played the tune again. Adam returned every Thursday. Months later, his mother told the pianist that the family was moving away. On his last visit, Adam played the melody from beginning to end. It was not perfect, but the woman listened with shining eyes. She gave him a small notebook filled with music. 'Keep practising,' she said. Years later, whenever Adam heard a piano in a station, he remembered the stranger who had taught him that patience could turn mistakes into music.",
+    "tr": "Her perşembe bir kadın tren istasyonunda piyano çalardı. Yolcuların çoğu ona bakmadan aceleyle geçerdi ama Adam adındaki küçük bir çocuk her zaman dururdu. Bir öğleden sonra kadından kendisine bir şarkı öğretmesini istedi. Kadın ona basit bir melodi gösterdi ve denemesine izin verdi. Adam'ın parmakları yavaş hareket ediyor, birkaç hata yapıyordu. Kadın onu hemen düzeltmek yerine gülümsedi ve melodiyi yeniden çaldı. Adam her perşembe geri geldi. Aylar sonra annesi piyaniste ailenin taşınacağını söyledi. Son ziyaretinde Adam melodiyi baştan sona çaldı. Kusursuz değildi ama kadın gözleri parlayarak dinledi. Ona müzik notalarıyla dolu küçük bir defter verdi. 'Çalışmaya devam et,' dedi. Yıllar sonra Adam bir istasyonda piyano sesi duyduğunda, hataları müziğe dönüştürebileceğini sabırla öğreten yabancıyı hatırlardı.",
+    "focus": "Used to · could · past habits",
+    "prompt": "Birinden öğrendiğin ve yıllar sonra bile hatırladığın bir şeyi anlat.",
+    "words": [
+      [
+        "instead of",
+        "... yerine"
+      ],
+      [
+        "suddenly",
+        "aniden"
+      ],
+      [
+        "perhaps",
+        "belki"
+      ],
+      [
+        "although",
+        "... olmasına rağmen"
+      ],
+      [
+        "seem",
+        "görünmek"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the main event in the story?",
+        "a": [
+          "A small discovery changes the characters' day.",
+          "The main character wins a competition.",
+          "A journey is cancelled."
+        ],
+        "c": 0,
+        "why": "Öykünün olay örgüsünü ve karakterlerin tepkisini yeniden düşün."
+      },
+      {
+        "q": "How does the main character feel at the end?",
+        "a": [
+          "More hopeful or thoughtful",
+          "Angry with everyone",
+          "Uninterested in what happened"
+        ],
+        "c": 0,
+        "why": "Son paragraftaki duygu ve düşünce değişimine dikkat et."
+      },
+      {
+        "q": "Which detail helps explain the ending?",
+        "a": [
+          "A meaningful object or conversation",
+          "A random change of weather",
+          "An unrelated visitor"
+        ],
+        "c": 0,
+        "why": "Sonucu hazırlayan ayrıntı öykünün önceki bölümünde yer alıyor."
+      }
+    ]
+  },
+  {
+    "title": "The Empty House on Willow Street",
+    "unit": "Mystery",
+    "level": "A2+",
+    "text": "For years, the house on Willow Street had stood empty. Its garden was full of weeds, and the windows were covered with dust. When a family finally moved in, the neighbours watched with curiosity. The youngest child, Ella, found a small key beneath the stairs. It opened a wooden box in the attic. Inside were drawings of the garden as it had looked many years before, with roses, a pond and a little wooden bridge. Ella showed them to her father, who decided to bring the garden back to life. The neighbours offered tools and plants, and soon everyone was working together. An elderly man from across the street recognised the drawings. He had planted the roses with the house's first owner. By the end of summer, the garden was full of colour again, and the empty house had become the heart of the street.",
+    "tr": "Willow Sokağı'ndaki ev yıllarca boş kalmıştı. Bahçesi yabani otlarla dolmuş, pencereleri tozla kaplanmıştı. Sonunda bir aile taşınınca komşular merakla onları izledi. En küçük çocuk Ella merdivenlerin altında küçük bir anahtar buldu. Anahtar çatı katındaki tahta bir kutuyu açıyordu. İçinde bahçenin yıllar önceki hâlini gösteren çizimler vardı: güller, bir gölet ve küçük tahta bir köprü. Ella çizimleri babasına gösterdi; babası bahçeyi yeniden canlandırmaya karar verdi. Komşular alet ve bitki getirdi, kısa sürede herkes birlikte çalışmaya başladı. Karşı sokakta yaşayan yaşlı bir adam çizimleri tanıdı. Evin ilk sahibiyle birlikte gülleri o dikmişti. Yaz sonunda bahçe yeniden renklendi ve boş ev sokağın kalbi hâline geldi.",
+    "focus": "Past Perfect · used to · community",
+    "prompt": "Bir yerin insanların ortak çabasıyla yeniden canlandığı bir öykü yaz.",
+    "words": [
+      [
+        "suddenly",
+        "aniden"
+      ],
+      [
+        "perhaps",
+        "belki"
+      ],
+      [
+        "although",
+        "... olmasına rağmen"
+      ],
+      [
+        "seem",
+        "görünmek"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the main event in the story?",
+        "a": [
+          "A small discovery changes the characters' day.",
+          "The main character wins a competition.",
+          "A journey is cancelled."
+        ],
+        "c": 0,
+        "why": "Öykünün olay örgüsünü ve karakterlerin tepkisini yeniden düşün."
+      },
+      {
+        "q": "How does the main character feel at the end?",
+        "a": [
+          "More hopeful or thoughtful",
+          "Angry with everyone",
+          "Uninterested in what happened"
+        ],
+        "c": 0,
+        "why": "Son paragraftaki duygu ve düşünce değişimine dikkat et."
+      },
+      {
+        "q": "Which detail helps explain the ending?",
+        "a": [
+          "A meaningful object or conversation",
+          "A random change of weather",
+          "An unrelated visitor"
+        ],
+        "c": 0,
+        "why": "Sonucu hazırlayan ayrıntı öykünün önceki bölümünde yer alıyor."
+      }
+    ]
   }
 ];
