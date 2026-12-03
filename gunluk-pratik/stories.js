@@ -4,7 +4,7 @@ window.A2_STORIES = [
     "unit": "Daily life",
     "type": "Hikâye",
     "title": "The Wrong Bus",
-    "text": "Emma wanted to visit the city museum on Saturday. She checked the bus map, but she got on the number 16 bus by mistake. When she saw that the bus was going in the wrong direction, she asked the driver for help. He told her to get off at the next stop and take bus 18. Emma changed buses and arrived at the museum twenty minutes later.",
+    "text": "Emma wanted to visit the city museum on Saturday, so she checked the bus map. However, she got on the number 16 bus by mistake. When she noticed that it was going in the wrong direction, she asked the driver for help. He told her to get off at the next stop and take bus 18, and she arrived at the museum twenty minutes later.",
     "tr": "Emma cumartesi günü şehir müzesini ziyaret etmek istiyordu. Otobüs haritasına baktı ama yanlışlıkla 16 numaralı otobüse bindi. Otobüsün yanlış yöne gittiğini görünce şoförden yardım istedi. Şoför ona bir sonraki durakta inip 18 numaralı otobüse binmesini söyledi. Emma otobüs değiştirdi ve yirmi dakika sonra müzeye vardı.",
     "words": [
       [
@@ -196,8 +196,8 @@ window.A2_STORIES = [
     "unit": "Health",
     "type": "Hikâye",
     "title": "A Visit to the Pharmacy",
-    "text": "David woke up with a headache and a sore throat. He had an important meeting, but he did not feel well. On his way to work, he stopped at a pharmacy. The pharmacist asked if he had a fever. David said no, but he had a cough. The pharmacist advised him to drink water and rest. David bought some medicine and decided to work from home.",
-    "tr": "David baş ağrısı ve boğaz ağrısıyla uyandı. Önemli bir toplantısı vardı ama iyi hissetmiyordu. İşe giderken eczaneye uğradı. Eczacı ateşi olup olmadığını sordu. David ateşi olmadığını ama öksürdüğünü söyledi. Eczacı su içmesini ve dinlenmesini önerdi. David ilaç aldı ve evden çalışmaya karar verdi.",
+    "text": "David woke up with a headache, a sore throat and a cough. He had an important meeting at the office, but he did not feel well. Before leaving home, he called his manager and explained the situation. Then he visited a pharmacy near his flat. The pharmacist asked if he had a fever and advised him to drink water and rest. David bought some medicine and worked from home that day.",
+    "tr": "David baş ağrısı, boğaz ağrısı ve öksürükle uyandı. Ofiste önemli bir toplantısı vardı ama kendini iyi hissetmiyordu. Evden çıkmadan önce yöneticisini arayıp durumu açıkladı. Sonra dairesinin yakınındaki bir eczaneye gitti. Eczacı ateşi olup olmadığını sordu ve su içip dinlenmesini önerdi. David ilaç aldı ve o gün evden çalıştı.",
     "words": [
       [
         "headache",
@@ -388,8 +388,8 @@ window.A2_STORIES = [
     "unit": "Neighbours",
     "type": "Hikâye",
     "title": "The New Neighbour",
-    "text": "A new family moved into the flat next door last week. Yesterday, I met their daughter Lily in the garden. She was carrying two heavy bags, so I offered to help. We talked while we walked upstairs. Lily said her family had moved from Spain and she was looking for a language course. I recommended the community centre near the library.",
-    "tr": "Geçen hafta yan daireye yeni bir aile taşındı. Dün bahçede kızları Lily ile tanıştım. İki ağır çanta taşıyordu, bu yüzden yardım etmeyi teklif ettim. Yukarı çıkarken sohbet ettik. Lily ailesinin İspanya'dan taşındığını ve dil kursu aradığını söyledi. Kütüphane yakınındaki toplum merkezini önerdim.",
+    "text": "A new family moved into the flat next door last week. Yesterday, I met their daughter Lily in the entrance hall. She was carrying two heavy bags up the stairs, so I offered to carry one for her. We talked as we walked to her flat. Lily said her family had moved from Spain and she was looking for a language course. I recommended the community centre near the library.",
+    "tr": "Geçen hafta yan daireye yeni bir aile taşındı. Dün girişte kızları Lily ile tanıştım. Merdivenlerden iki ağır çanta çıkarıyordu, ben de çantalarından birini taşımayı teklif ettim. Dairesine doğru yürürken sohbet ettik. Lily ailesinin İspanya'dan taşındığını ve bir dil kursu aradığını söyledi. Kütüphane yakınındaki toplum merkezini önerdim.",
     "words": [
       [
         "next door",
