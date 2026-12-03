@@ -182,7 +182,9 @@ function renderStory(){
  $("readTranslation").style.display="none";
  $("showTranslation").textContent="Türkçe çeviriyi göster";
  const vocab=$("vocab");vocab.innerHTML="";
- l.words.forEach(w=>{const b=document.createElement("button");b.className="word vocab-word";const a=document.createElement("b");a.textContent=w[0];const m=document.createElement("span");m.textContent=w[1];b.append(a,m);b.onclick=()=>speakVocabWord(w[0]);vocab.append(b)});
+ const storyText=l.text.toLocaleLowerCase("en");
+ const orderedWords=l.words.map((w,i)=>({w,i,pos:storyText.indexOf(w[0].toLocaleLowerCase("en"))})).sort((a,b)=>{const ap=a.pos<0?Number.MAX_SAFE_INTEGER:a.pos;const bp=b.pos<0?Number.MAX_SAFE_INTEGER:b.pos;return ap-bp||a.i-b.i;});
+ orderedWords.forEach(({w})=>{const b=document.createElement("button");b.type="button";b.className="word vocab-word";b.setAttribute("aria-label",w[0]+" kelimesini İngilizce dinle");const a=document.createElement("b");a.textContent=w[0];const m=document.createElement("span");m.textContent=w[1];b.append(a,m);b.onclick=()=>speakVocabWord(w[0]);vocab.append(b)});
  qi=0;correct=0;renderQuestion();
  $("nextRead").textContent=state.read===lessons.length-1?"İlk derse dön":"Sonraki ders →";
 }
