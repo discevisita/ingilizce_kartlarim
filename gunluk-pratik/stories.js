@@ -8795,4 +8795,69 @@ window.A2_STORIES = [
     ],
     "prompt": "Gelecek yıl yapmak istediğin üç şeyi İngilizce anlat."
   }
+,
+  {
+  "level": "A2",
+  "unit": "Travel · At the hotel",
+  "type": "Diyalog",
+  "title": "At the Hotel",
+  "text": "Hello! My name is Anna. I have a reservation for two nights.\n\nGood evening. Welcome to our hotel.\n\nThank you. Can I have my room key, please?\n\nOf course. Here you are.\n\nThank you very much.",
+  "tr": "Merhaba! Benim adım Anna. İki gecelik rezervasyonum var.\n\nİyi akşamlar. Otelimize hoş geldiniz.\n\nTeşekkür ederim. Oda anahtarımı alabilir miyim, lütfen?\n\nElbette. Buyurun.\n\nÇok teşekkür ederim.",
+  "words": [
+    [
+      "reservation",
+      "rezervasyon"
+    ],
+    [
+      "two nights",
+      "iki gece"
+    ],
+    [
+      "welcome",
+      "hoş geldiniz"
+    ],
+    [
+      "room key",
+      "oda anahtarı"
+    ],
+    [
+      "Here you are",
+      "buyurun"
+    ]
+  ],
+  "focus": "Hotel check-in · kibar rica: Can I have…?",
+  "questions": [
+    {
+      "q": "How many nights is Anna staying?",
+      "a": [
+        "One night",
+        "Two nights",
+        "Three nights"
+      ],
+      "c": 1,
+      "why": "Anna iki gecelik rezervasyonu olduğunu söylüyor."
+    },
+    {
+      "q": "What does Anna ask for?",
+      "a": [
+        "The breakfast menu",
+        "Her room key",
+        "A taxi"
+      ],
+      "c": 1,
+      "why": "Oda anahtarını istiyor."
+    },
+    {
+      "q": "Which polite expression does Anna use?",
+      "a": [
+        "Can I have…?",
+        "Where are you?",
+        "I don't know."
+      ],
+      "c": 0,
+      "why": "“Can I have…?” kibar bir rica kalıbıdır."
+    }
+  ],
+  "prompt": "Bir otelde resepsiyondan oda anahtarını kibarca iste."
+}
 ];
