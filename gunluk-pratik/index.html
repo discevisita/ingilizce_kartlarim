@@ -195,11 +195,6 @@ function renderStory(){
  $("readMeta").textContent="Ders "+(state.read+1)+" / "+lessons.length+" · "+l.unit+" · "+l.type;
  $("readLevel").textContent="A2 · "+l.unit+" · "+l.type;
  $("readTitle").textContent=l.title;
- renderInteractiveStory(l.text,l.words);
- $("storyFocus").textContent="Bu derste: "+l.focus;
- $("readTranslation").textContent=l.tr;
- $("readTranslation").style.display="none";
- $("showTranslation").textContent="Türkçe çeviriyi göster";
  $("writingPrompt").textContent=l.prompt;
  $("writingAnswer").value=state.writings&&state.writings[state.read]||"";
  $("writingFeedback").textContent="";
