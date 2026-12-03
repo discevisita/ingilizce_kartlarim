@@ -157,23 +157,10 @@ function chooseEnglishVoice(){
  const voices=window.speechSynthesis.getVoices();
  const english=voices.filter(v=>/^en(-|$)/i.test(v.lang));
  if(!english.length)return null;
- // Prefer Karen (Australian English), confirmed available in this iPhone's Safari.
- const karen=english.find(v=>/^karen$/i.test(v.name)&&/^en-au$/i.test(v.lang));
- if(karen)return karen;
- // If Karen is unavailable, avoid Samantha and choose another available English voice.
- const alternatives=english.filter(v=>!/^samantha$/i.test(v.name));
- const pool=alternatives.length?alternatives:english;
- return pool.slice().sort((a,b)=>{
-   const score=v=>{
-     const n=v.name.toLowerCase();let s=0;
-     if(v.localService===true)s+=30;
-     if(/^en-au$/i.test(v.lang))s+=15;
-     if(/high quality|premium|enhanced|neural|natural/i.test(n))s+=20;
-     if(/compact|basic/i.test(n))s-=30;
-     return s;
-   };
-   return score(b)-score(a);
- })[0];
+ const samantha=english.find(v=>/^samantha$/i.test(v.name)&&/^en-us$/i.test(v.lang));
+ if(samantha)return samantha;
+ const alternatives=english.filter(v=>!/^karen$/i.test(v.name));
+ return alternatives.find(v=>/^en-us$/i.test(v.lang))||alternatives[0]||english[0];
 }
 let storySpeechRun=0;
 function speakEnglishWithPauses(text,pauseMs=750){const run=++storySpeechRun;window.speechSynthesis.cancel();const parts=text.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[text];const voice=chooseEnglishVoice();let i=0;function next(){if(run!==storySpeechRun||i>=parts.length)return;const part=parts[i++].trim();if(!part){next();return;}const u=new SpeechSynthesisUtterance(part);u.lang="en-US";u.rate=0.90;u.pitch=1.02;if(voice)u.voice=voice;u.onend=()=>{if(run===storySpeechRun){if(i<parts.length)setTimeout(next,pauseMs);}};window.speechSynthesis.speak(u)}next()}
