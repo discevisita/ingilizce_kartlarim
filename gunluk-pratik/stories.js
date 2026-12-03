@@ -8154,5 +8154,1297 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Otelde bir giysiyi hızlı yıkatmak ve odadan alınmasını istemek için konuş."
+  },
+  {
+    "title": "Asking for a Different Room",
+    "unit": "Hotel · Room change",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Guest: Hello. I'm afraid my room is very noisy.\nReceptionist: I'm sorry. Is the noise coming from outside?\nGuest: Yes, there is a lot of traffic under my window.\nReceptionist: I understand. Would you like to move to another room?\nGuest: Yes, please. Do you have a quieter room?\nReceptionist: We have one on the sixth floor, away from the road.\nGuest: That sounds much better. Is it the same price?\nReceptionist: Yes, there is no extra charge.\nGuest: Thank you. Could someone help me with my bags?\nReceptionist: Certainly. I'll send a porter up.\nGuest: I appreciate it.",
+    "tr": "Misafir: Merhaba. Korkarım odam çok gürültülü.\nResepsiyonist: Üzgünüm. Gürültü dışarıdan mı geliyor?\nMisafir: Evet, penceremin altında çok fazla trafik var.\nResepsiyonist: Anlıyorum. Başka bir odaya geçmek ister misiniz?\nMisafir: Evet lütfen. Daha sessiz bir odanız var mı?\nResepsiyonist: Yolun uzağında, altıncı katta bir odamız var.\nMisafir: Kulağa çok daha iyi geliyor. Fiyatı aynı mı?\nResepsiyonist: Evet, ek ücret yok.\nMisafir: Teşekkür ederim. Birisi çantalarıma yardım edebilir mi?\nResepsiyonist: Elbette. Bir bellboy göndereceğim.\nMisafir: Minnettarım.",
+    "focus": "Hotel complaints · Comparatives · Would you like...?",
+    "words": [
+      [
+        "noisy",
+        "gürültülü"
+      ],
+      [
+        "noise",
+        "gürültü"
+      ],
+      [
+        "outside",
+        "dışarıda"
+      ],
+      [
+        "traffic",
+        "trafik"
+      ],
+      [
+        "under",
+        "altında"
+      ],
+      [
+        "window",
+        "pencere"
+      ],
+      [
+        "understand",
+        "anlamak"
+      ],
+      [
+        "move",
+        "taşınmak"
+      ],
+      [
+        "another",
+        "başka"
+      ],
+      [
+        "quieter",
+        "daha sessiz"
+      ],
+      [
+        "sixth floor",
+        "altıncı kat"
+      ],
+      [
+        "away from",
+        "... uzağında"
+      ],
+      [
+        "road",
+        "yol"
+      ],
+      [
+        "better",
+        "daha iyi"
+      ],
+      [
+        "same price",
+        "aynı fiyat"
+      ],
+      [
+        "extra charge",
+        "ek ücret"
+      ],
+      [
+        "someone",
+        "birisi"
+      ],
+      [
+        "help",
+        "yardım etmek"
+      ],
+      [
+        "bag",
+        "çanta"
+      ],
+      [
+        "porter",
+        "bellboy / bagaj görevlisi"
+      ],
+      [
+        "I'm afraid",
+        "Korkarım"
+      ],
+      [
+        "Would you like...?",
+        "İster misiniz?"
+      ],
+      [
+        "That sounds better",
+        "Kulağa daha iyi geliyor"
+      ],
+      [
+        "Could someone...?",
+        "Birisi ... yapabilir mi?"
+      ],
+      [
+        "I appreciate it",
+        "Minnettarım"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Why is the room noisy?",
+        "a": [
+          "There is traffic outside",
+          "The neighbours are singing",
+          "The air conditioner is broken"
+        ],
+        "c": "The air conditioner is broken",
+        "why": 0
+      },
+      {
+        "q": "Which room does reception offer?",
+        "a": [
+          "On the second floor",
+          "On the sixth floor",
+          "Next to the lift"
+        ],
+        "c": "Next to the lift",
+        "why": 1
+      },
+      {
+        "q": "Is there an extra charge?",
+        "a": [
+          "Yes, £10",
+          "Yes, £20",
+          "No, there isn't"
+        ],
+        "c": "No, there isn't",
+        "why": 2
+      }
+    ],
+    "prompt": "Gürültülü bir oda için daha sessiz bir oda talep et."
+  },
+  {
+    "title": "At the Airport Security Check",
+    "unit": "Airport · Security",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Officer: Good morning. Please place your bag on the belt.\nTraveller: Certainly. Do I need to take my laptop out?\nOfficer: Yes, please put it in a separate tray.\nTraveller: What about my phone and keys?\nOfficer: Put them in the tray too.\nTraveller: Should I remove my jacket?\nOfficer: Yes, and please take off your belt.\nTraveller: All right. Can I take this bottle of water through?\nOfficer: I'm afraid not. You need to leave it here.\nTraveller: I understand. Is this the right queue for international flights?\nOfficer: Yes, it is. Please walk through the scanner when I tell you.\nTraveller: Thank you.",
+    "tr": "Görevli: Günaydın. Lütfen çantanızı banda koyun.\nYolcu: Elbette. Dizüstü bilgisayarımı çıkarmam gerekiyor mu?\nGörevli: Evet, lütfen ayrı bir tepsiye koyun.\nYolcu: Telefonum ve anahtarlarım ne olacak?\nGörevli: Onları da tepsiye koyun.\nYolcu: Ceketimi çıkarmalı mıyım?\nGörevli: Evet ve lütfen kemerinizi de çıkarın.\nYolcu: Tamam. Bu su şişesini geçirebilir miyim?\nGörevli: Korkarım hayır. Onu burada bırakmanız gerekiyor.\nYolcu: Anlıyorum. Uluslararası uçuşlar için doğru kuyruk bu mu?\nGörevli: Evet. Size söylediğimde tarayıcıdan geçin.\nYolcu: Teşekkür ederim.",
+    "focus": "Airport security · Need to / should · Imperatives",
+    "words": [
+      [
+        "officer",
+        "görevli"
+      ],
+      [
+        "security check",
+        "güvenlik kontrolü"
+      ],
+      [
+        "place",
+        "koymak"
+      ],
+      [
+        "bag",
+        "çanta"
+      ],
+      [
+        "belt",
+        "bant"
+      ],
+      [
+        "take out",
+        "çıkarmak"
+      ],
+      [
+        "laptop",
+        "dizüstü bilgisayar"
+      ],
+      [
+        "separate",
+        "ayrı"
+      ],
+      [
+        "tray",
+        "tepsi"
+      ],
+      [
+        "phone",
+        "telefon"
+      ],
+      [
+        "key",
+        "anahtar"
+      ],
+      [
+        "jacket",
+        "ceket"
+      ],
+      [
+        "remove",
+        "çıkarmak"
+      ],
+      [
+        "take off",
+        "çıkarmak"
+      ],
+      [
+        "belt",
+        "kemer"
+      ],
+      [
+        "bottle",
+        "şişe"
+      ],
+      [
+        "water",
+        "su"
+      ],
+      [
+        "through",
+        "içinden / geçerek"
+      ],
+      [
+        "leave",
+        "bırakmak"
+      ],
+      [
+        "queue",
+        "kuyruk"
+      ],
+      [
+        "international flight",
+        "uluslararası uçuş"
+      ],
+      [
+        "scanner",
+        "tarayıcı"
+      ],
+      [
+        "Do I need to...?",
+        "... yapmam gerekiyor mu?"
+      ],
+      [
+        "What about...?",
+        "Peki ya ...?"
+      ],
+      [
+        "I'm afraid not",
+        "Korkarım hayır"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Where should the traveller put the laptop?",
+        "a": [
+          "In a separate tray",
+          "In the suitcase",
+          "On the floor"
+        ],
+        "c": "On the floor",
+        "why": 0
+      },
+      {
+        "q": "What should the traveller remove?",
+        "a": [
+          "Only shoes",
+          "Jacket and belt",
+          "The passport"
+        ],
+        "c": "The passport",
+        "why": 1
+      },
+      {
+        "q": "Can the water bottle go through security?",
+        "a": [
+          "Yes",
+          "No",
+          "Only if it is full"
+        ],
+        "c": "Only if it is full",
+        "why": 1
+      }
+    ],
+    "prompt": "Güvenlik kontrolünde çantan ve eşyalarınla ilgili soruları cevapla."
+  },
+  {
+    "title": "Asking About a Local Bus",
+    "unit": "City travel · Bus",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Tourist: Excuse me. Does this bus go to the city centre?\nPassenger: Yes, but you need to get off at Market Street.\nTourist: How many stops is that?\nPassenger: Four stops from here.\nTourist: Can I pay the driver?\nPassenger: No, you need to buy a ticket before you get on.\nTourist: Where can I buy one?\nPassenger: There's a machine at the bus stop.\nTourist: Does it accept contactless cards?\nPassenger: Yes, it does.\nTourist: Thank you. Could you tell me when we reach Market Street?\nPassenger: Of course.",
+    "tr": "Turist: Affedersiniz. Bu otobüs şehir merkezine gidiyor mu?\nYolcu: Evet ama Market Street'te inmeniz gerekiyor.\nTurist: Kaç durak?\nYolcu: Buradan dört durak.\nTurist: Şoföre ödeme yapabilir miyim?\nYolcu: Hayır, binmeden önce bilet almalısınız.\nTurist: Nereden alabilirim?\nYolcu: Otobüs durağında bir makine var.\nTurist: Temassız kart kabul ediyor mu?\nYolcu: Evet.\nTurist: Teşekkürler. Market Street'e geldiğimizde bana söyleyebilir misiniz?\nYolcu: Elbette.",
+    "focus": "Bus travel · Does this go to...? · Need to",
+    "words": [
+      [
+        "bus",
+        "otobüs"
+      ],
+      [
+        "city centre",
+        "şehir merkezi"
+      ],
+      [
+        "get off",
+        "inmek"
+      ],
+      [
+        "Market Street",
+        "Market Street"
+      ],
+      [
+        "stop",
+        "durak"
+      ],
+      [
+        "from here",
+        "buradan"
+      ],
+      [
+        "pay",
+        "ödemek"
+      ],
+      [
+        "driver",
+        "şoför"
+      ],
+      [
+        "buy",
+        "satın almak"
+      ],
+      [
+        "ticket",
+        "bilet"
+      ],
+      [
+        "before",
+        "önce"
+      ],
+      [
+        "get on",
+        "binmek"
+      ],
+      [
+        "machine",
+        "makine"
+      ],
+      [
+        "bus stop",
+        "otobüs durağı"
+      ],
+      [
+        "accept",
+        "kabul etmek"
+      ],
+      [
+        "contactless card",
+        "temassız kart"
+      ],
+      [
+        "reach",
+        "ulaşmak"
+      ],
+      [
+        "tell",
+        "söylemek"
+      ],
+      [
+        "Does this bus go...?",
+        "Bu otobüs ... gider mi?"
+      ],
+      [
+        "How many stops...?",
+        "Kaç durak?"
+      ],
+      [
+        "Can I pay...?",
+        "Ödeyebilir miyim?"
+      ],
+      [
+        "Where can I...?",
+        "Nereden ... yapabilirim?"
+      ],
+      [
+        "Of course",
+        "Elbette"
+      ],
+      [
+        "city",
+        "şehir"
+      ],
+      [
+        "centre",
+        "merkez"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Where should the tourist get off?",
+        "a": [
+          "Market Street",
+          "Oxford Street",
+          "King Street"
+        ],
+        "c": "King Street",
+        "why": 0
+      },
+      {
+        "q": "How many stops is it?",
+        "a": [
+          "Two",
+          "Four",
+          "Six"
+        ],
+        "c": "Six",
+        "why": 1
+      },
+      {
+        "q": "Where can the tourist buy a ticket?",
+        "a": [
+          "From the driver",
+          "At a machine at the bus stop",
+          "At the hotel"
+        ],
+        "c": "At the hotel",
+        "why": 1
+      }
+    ],
+    "prompt": "Otobüsün doğru yere gidip gitmediğini ve kaç durak sonra ineceğini sor."
+  },
+  {
+    "title": "Booking a Guided Walking Tour",
+    "unit": "City tour · Guided tour",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Visitor: Hello. I'd like to book a walking tour for tomorrow.\nGuide: Certainly. There is a tour at ten in the morning.\nVisitor: How long does it last?\nGuide: About two and a half hours.\nVisitor: Where does it start?\nGuide: Outside the main entrance of the cathedral.\nVisitor: Is the tour suitable for children?\nGuide: Yes, children are welcome.\nVisitor: How much does it cost?\nGuide: It's fifteen pounds per person.\nVisitor: Do I need to pay now?\nGuide: You can pay online or here at the desk.\nVisitor: I'll pay here, please.",
+    "tr": "Ziyaretçi: Merhaba. Yarın için yürüyüş turu ayırtmak istiyorum.\nRehber: Elbette. Sabah saat onda bir tur var.\nZiyaretçi: Ne kadar sürüyor?\nRehber: Yaklaşık iki buçuk saat.\nZiyaretçi: Nerede başlıyor?\nRehber: Katedralin ana girişinin dışında.\nZiyaretçi: Tur çocuklar için uygun mu?\nRehber: Evet, çocuklar da katılabilir.\nZiyaretçi: Ücreti ne kadar?\nRehber: Kişi başı on beş sterlin.\nZiyaretçi: Şimdi ödeme yapmam gerekiyor mu?\nRehber: İnternetten veya burada bankoda ödeyebilirsiniz.\nZiyaretçi: Burada ödeyeceğim lütfen.",
+    "focus": "Tours · Would like to book · How long does it last?",
+    "words": [
+      [
+        "book",
+        "rezervasyon yapmak"
+      ],
+      [
+        "walking tour",
+        "yürüyüş turu"
+      ],
+      [
+        "tomorrow",
+        "yarın"
+      ],
+      [
+        "guide",
+        "rehber"
+      ],
+      [
+        "tour",
+        "tur"
+      ],
+      [
+        "last",
+        "sürmek"
+      ],
+      [
+        "two and a half hours",
+        "iki buçuk saat"
+      ],
+      [
+        "start",
+        "başlamak"
+      ],
+      [
+        "outside",
+        "dışında"
+      ],
+      [
+        "main entrance",
+        "ana giriş"
+      ],
+      [
+        "cathedral",
+        "katedral"
+      ],
+      [
+        "suitable",
+        "uygun"
+      ],
+      [
+        "children",
+        "çocuklar"
+      ],
+      [
+        "welcome",
+        "hoş karşılanan"
+      ],
+      [
+        "cost",
+        "ücret tutmak"
+      ],
+      [
+        "per person",
+        "kişi başı"
+      ],
+      [
+        "pay",
+        "ödemek"
+      ],
+      [
+        "online",
+        "internetten"
+      ],
+      [
+        "desk",
+        "banko"
+      ],
+      [
+        "I'd like to book",
+        "Rezervasyon yapmak istiyorum"
+      ],
+      [
+        "How long...?",
+        "Ne kadar sürer?"
+      ],
+      [
+        "Where does it start?",
+        "Nerede başlıyor?"
+      ],
+      [
+        "Do I need to...?",
+        "... yapmam gerekiyor mu?"
+      ],
+      [
+        "Certainly",
+        "Elbette"
+      ],
+      [
+        "tomorrow",
+        "yarın"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "When is the walking tour?",
+        "a": [
+          "At ten in the morning",
+          "At noon",
+          "At two in the afternoon"
+        ],
+        "c": "At two in the afternoon",
+        "why": 0
+      },
+      {
+        "q": "How long does it last?",
+        "a": [
+          "One hour",
+          "Two and a half hours",
+          "Three hours"
+        ],
+        "c": "Three hours",
+        "why": 1
+      },
+      {
+        "q": "How much does it cost per person?",
+        "a": [
+          "£10",
+          "£15",
+          "£20"
+        ],
+        "c": "£20",
+        "why": 1
+      }
+    ],
+    "prompt": "Bir şehir turu için rezervasyon yap; saat, süre ve ücretini sor."
+  },
+  {
+    "title": "Asking for a Restaurant Recommendation",
+    "unit": "Restaurant · Recommendations",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Guest: Hello. Could you recommend a good restaurant nearby?\nLocal: Certainly. What kind of food do you like?\nGuest: We enjoy Italian food, but we'd like somewhere quiet.\nLocal: There's a small Italian restaurant around the corner.\nGuest: Is it expensive?\nLocal: Not really. The prices are quite reasonable.\nGuest: Do we need to book a table?\nLocal: It's better to make a reservation, especially on Friday.\nGuest: Could you show me the address on the map?\nLocal: Of course. It's just two streets away.\nGuest: Thank you. We'll try it tonight.",
+    "tr": "Müşteri: Merhaba. Yakınlarda iyi bir restoran önerebilir misiniz?\nYerel kişi: Elbette. Ne tür yemek seversiniz?\nMüşteri: İtalyan yemeklerini severiz ama sessiz bir yer istiyoruz.\nYerel kişi: Köşeyi dönünce küçük bir İtalyan restoranı var.\nMüşteri: Pahalı mı?\nYerel kişi: Pek değil. Fiyatları oldukça makul.\nMüşteri: Masa ayırtmamız gerekiyor mu?\nYerel kişi: Özellikle cuma günü rezervasyon yapmak daha iyi.\nMüşteri: Haritada adresini gösterebilir misiniz?\nYerel kişi: Elbette. Sadece iki sokak ötede.\nMüşteri: Teşekkürler. Bu akşam deneyeceğiz.",
+    "focus": "Recommendations · Could you recommend...? · Comparatives",
+    "words": [
+      [
+        "recommend",
+        "önermek"
+      ],
+      [
+        "nearby",
+        "yakınlarda"
+      ],
+      [
+        "kind of",
+        "ne tür"
+      ],
+      [
+        "food",
+        "yemek"
+      ],
+      [
+        "enjoy",
+        "sevmek / keyif almak"
+      ],
+      [
+        "Italian",
+        "İtalyan"
+      ],
+      [
+        "quiet",
+        "sessiz"
+      ],
+      [
+        "somewhere",
+        "bir yer"
+      ],
+      [
+        "around the corner",
+        "köşeyi dönünce"
+      ],
+      [
+        "expensive",
+        "pahalı"
+      ],
+      [
+        "price",
+        "fiyat"
+      ],
+      [
+        "reasonable",
+        "makul"
+      ],
+      [
+        "book a table",
+        "masa ayırtmak"
+      ],
+      [
+        "reservation",
+        "rezervasyon"
+      ],
+      [
+        "especially",
+        "özellikle"
+      ],
+      [
+        "Friday",
+        "cuma"
+      ],
+      [
+        "address",
+        "adres"
+      ],
+      [
+        "map",
+        "harita"
+      ],
+      [
+        "two streets away",
+        "iki sokak ötede"
+      ],
+      [
+        "try",
+        "denemek"
+      ],
+      [
+        "Could you recommend...?",
+        "Önerebilir misiniz?"
+      ],
+      [
+        "What kind of...?",
+        "Ne tür ...?"
+      ],
+      [
+        "Not really",
+        "Pek değil"
+      ],
+      [
+        "make a reservation",
+        "Rezervasyon yapmak"
+      ],
+      [
+        "tonight",
+        "bu akşam"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What kind of food do the guests like?",
+        "a": [
+          "Italian food",
+          "Chinese food",
+          "Indian food"
+        ],
+        "c": "Indian food",
+        "why": 0
+      },
+      {
+        "q": "What kind of restaurant do they want?",
+        "a": [
+          "A noisy place",
+          "Somewhere quiet",
+          "A very expensive place"
+        ],
+        "c": "A very expensive place",
+        "why": 1
+      },
+      {
+        "q": "How far away is the restaurant?",
+        "a": [
+          "Two streets away",
+          "Ten minutes by bus",
+          "Next door"
+        ],
+        "c": "Next door",
+        "why": 0
+      }
+    ],
+    "prompt": "Bir yerel kişiden sessiz ve uygun fiyatlı restoran tavsiyesi iste."
+  },
+  {
+    "title": "At a Souvenir Shop",
+    "unit": "Shopping · Souvenirs",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Customer: Hello. I'm looking for a small gift for my family.\nAssistant: We have postcards, mugs and key rings.\nCustomer: How much is this mug?\nAssistant: It's six pounds.\nCustomer: Do you have it in a different colour?\nAssistant: Yes, we have blue and green.\nCustomer: I'll take the blue one. Could you wrap it, please?\nAssistant: Certainly. Would you like a gift bag?\nCustomer: Yes, please. Can I pay in cash?\nAssistant: Of course.\nCustomer: Here are ten pounds.\nAssistant: Thank you. Here's your change and your receipt.\nCustomer: Thanks.",
+    "tr": "Müşteri: Merhaba. Ailem için küçük bir hediye arıyorum.\nGörevli: Kartpostallarımız, kupalarımız ve anahtarlıklarımız var.\nMüşteri: Bu kupa ne kadar?\nGörevli: Altı sterlin.\nMüşteri: Farklı bir rengi var mı?\nGörevli: Evet, mavi ve yeşil var.\nMüşteri: Mavi olanı alacağım. Paketleyebilir misiniz lütfen?\nGörevli: Elbette. Hediye poşeti ister misiniz?\nMüşteri: Evet lütfen. Nakit ödeyebilir miyim?\nGörevli: Elbette.\nMüşteri: Buyurun, on sterlin.\nGörevli: Teşekkürler. Para üstünüz ve fişiniz burada.\nMüşteri: Teşekkürler.",
+    "focus": "Shopping · How much is...? · this/that/one",
+    "words": [
+      [
+        "souvenir",
+        "hatıra eşyası"
+      ],
+      [
+        "gift",
+        "hediye"
+      ],
+      [
+        "family",
+        "aile"
+      ],
+      [
+        "postcard",
+        "kartpostal"
+      ],
+      [
+        "mug",
+        "kupa"
+      ],
+      [
+        "key ring",
+        "anahtarlık"
+      ],
+      [
+        "How much...?",
+        "Ne kadar?"
+      ],
+      [
+        "different",
+        "farklı"
+      ],
+      [
+        "colour",
+        "renk"
+      ],
+      [
+        "blue",
+        "mavi"
+      ],
+      [
+        "green",
+        "yeşil"
+      ],
+      [
+        "take",
+        "almak"
+      ],
+      [
+        "wrap",
+        "paketlemek"
+      ],
+      [
+        "gift bag",
+        "hediye poşeti"
+      ],
+      [
+        "pay in cash",
+        "nakit ödemek"
+      ],
+      [
+        "cash",
+        "nakit"
+      ],
+      [
+        "change",
+        "para üstü"
+      ],
+      [
+        "receipt",
+        "fiş"
+      ],
+      [
+        "small",
+        "küçük"
+      ],
+      [
+        "Here are...",
+        "Buyurun ..."
+      ],
+      [
+        "Would you like...?",
+        "İster misiniz?"
+      ],
+      [
+        "Certainly",
+        "Elbette"
+      ],
+      [
+        "I'll take...",
+        "... alacağım"
+      ],
+      [
+        "family",
+        "aile"
+      ],
+      [
+        "Thanks",
+        "Teşekkürler"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What is the customer looking for?",
+        "a": [
+          "A gift for the family",
+          "A new suitcase",
+          "A travel ticket"
+        ],
+        "c": "A travel ticket",
+        "why": 0
+      },
+      {
+        "q": "How much is the mug?",
+        "a": [
+          "£4",
+          "£6",
+          "£8"
+        ],
+        "c": "£8",
+        "why": 1
+      },
+      {
+        "q": "Which colour does the customer choose?",
+        "a": [
+          "Green",
+          "Red",
+          "Blue"
+        ],
+        "c": "Blue",
+        "why": 2
+      }
+    ],
+    "prompt": "Bir hediyelik eşya al, rengini seç ve paketlenmesini iste."
+  },
+  {
+    "title": "Asking About a Boat Trip",
+    "unit": "City tour · Boat trip",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Tourist: Excuse me. Do you have any boat trips on the river?\nStaff: Yes. The next one leaves at half past two.\nTourist: How long is the trip?\nStaff: It takes about one hour.\nTourist: Does it go past the old bridge?\nStaff: Yes, and you can see the castle from the river.\nTourist: That sounds wonderful. Are there seats inside?\nStaff: Yes, and there is an open deck upstairs.\nTourist: How much are two adult tickets?\nStaff: Twenty-four pounds in total.\nTourist: Great. Can I buy them here?\nStaff: Certainly.",
+    "tr": "Turist: Affedersiniz. Nehirde tekne turlarınız var mı?\nGörevli: Evet. Bir sonraki tur saat ik buçukta kalkıyor.\nTurist: Gezi ne kadar sürüyor?\nGörevli: Yaklaşık bir saat sürüyor.\nTurist: Eski köprünün önünden geçiyor mu?\nGörevli: Evet, ayrıca nehirden kaleyi görebilirsiniz.\nTurist: Kulağa harika geliyor. İçeride koltuk var mı?\nGörevli: Evet, üst katta açık bir güverte de var.\nTurist: İki yetişkin bileti ne kadar?\nGörevli: Toplam yirmi dört sterlin.\nTurist: Harika. Buradan satın alabilir miyim?\nGörevli: Elbette.",
+    "focus": "Boat trips · Present Simple schedules · How much are...?",
+    "words": [
+      [
+        "boat trip",
+        "tekne gezisi"
+      ],
+      [
+        "river",
+        "nehir"
+      ],
+      [
+        "next",
+        "sonraki"
+      ],
+      [
+        "leave",
+        "kalkmak"
+      ],
+      [
+        "half past two",
+        "iki buçuk"
+      ],
+      [
+        "How long...?",
+        "Ne kadar sürer?"
+      ],
+      [
+        "take",
+        "sürmek"
+      ],
+      [
+        "about",
+        "yaklaşık"
+      ],
+      [
+        "past",
+        "önünden geçmek"
+      ],
+      [
+        "old bridge",
+        "eski köprü"
+      ],
+      [
+        "castle",
+        "kale"
+      ],
+      [
+        "wonderful",
+        "harika"
+      ],
+      [
+        "seat",
+        "koltuk"
+      ],
+      [
+        "inside",
+        "içeride"
+      ],
+      [
+        "open deck",
+        "açık güverte"
+      ],
+      [
+        "upstairs",
+        "üst katta"
+      ],
+      [
+        "adult ticket",
+        "yetişkin bileti"
+      ],
+      [
+        "in total",
+        "toplam"
+      ],
+      [
+        "buy",
+        "satın almak"
+      ],
+      [
+        "Do you have...?",
+        "... var mı?"
+      ],
+      [
+        "Does it go...?",
+        "... geçiyor mu?"
+      ],
+      [
+        "That sounds wonderful",
+        "Kulağa harika geliyor"
+      ],
+      [
+        "How much are...?",
+        "... ne kadar?"
+      ],
+      [
+        "Certainly",
+        "Elbette"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "When does the next boat trip leave?",
+        "a": [
+          "At 2:00",
+          "At 2:30",
+          "At 3:00"
+        ],
+        "c": "At 3:00",
+        "why": 1
+      },
+      {
+        "q": "What can visitors see from the river?",
+        "a": [
+          "The castle",
+          "The airport",
+          "The station"
+        ],
+        "c": "The station",
+        "why": 0
+      },
+      {
+        "q": "How much are two adult tickets?",
+        "a": [
+          "£20",
+          "£22",
+          "£24"
+        ],
+        "c": "£24",
+        "why": 2
+      }
+    ],
+    "prompt": "Nehir turunun saatini, süresini ve ücretini sor."
+  },
+  {
+    "title": "At the Hotel Reception at Night",
+    "unit": "Hotel · Late arrival",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Guest: Good evening. I'm checking in. I have a reservation.\nReceptionist: Welcome. May I have your name, please?\nGuest: It's Yilmaz. I'm sorry I'm late. My flight was delayed.\nReceptionist: No problem. We were expecting you.\nGuest: Is the restaurant still open?\nReceptionist: I'm afraid it closed at ten, but room service is available.\nGuest: Could I order a sandwich to my room?\nReceptionist: Certainly. I'll give you the menu.\nGuest: Thank you. What time does room service finish?\nReceptionist: At midnight.\nGuest: That's perfect.",
+    "tr": "Misafir: İyi akşamlar. Giriş yapıyorum. Rezervasyonum var.\nResepsiyonist: Hoş geldiniz. Adınızı alabilir miyim?\nMisafir: Yılmaz. Geç kaldığım için üzgünüm. Uçağım ertelendi.\nResepsiyonist: Sorun değil. Sizi bekliyorduk.\nMisafir: Restoran hâlâ açık mı?\nResepsiyonist: Korkarım saat onda kapandı ama oda servisi mevcut.\nMisafir: Odama sandviç sipariş edebilir miyim?\nResepsiyonist: Elbette. Size menüyü vereyim.\nMisafir: Teşekkürler. Oda servisi saat kaçta bitiyor?\nResepsiyonist: Gece yarısı.\nMisafir: Harika.",
+    "focus": "Late check-in · Past Simple · still / yet",
+    "words": [
+      [
+        "reception",
+        "resepsiyon"
+      ],
+      [
+        "at night",
+        "gece"
+      ],
+      [
+        "check in",
+        "giriş yapmak"
+      ],
+      [
+        "reservation",
+        "rezervasyon"
+      ],
+      [
+        "name",
+        "isim"
+      ],
+      [
+        "late",
+        "geç"
+      ],
+      [
+        "flight",
+        "uçuş"
+      ],
+      [
+        "delayed",
+        "ertelenmiş"
+      ],
+      [
+        "expect",
+        "beklemek"
+      ],
+      [
+        "restaurant",
+        "restoran"
+      ],
+      [
+        "still",
+        "hâlâ"
+      ],
+      [
+        "open",
+        "açık"
+      ],
+      [
+        "closed",
+        "kapalı"
+      ],
+      [
+        "room service",
+        "oda servisi"
+      ],
+      [
+        "available",
+        "mevcut"
+      ],
+      [
+        "order",
+        "sipariş etmek"
+      ],
+      [
+        "sandwich",
+        "sandviç"
+      ],
+      [
+        "menu",
+        "menü"
+      ],
+      [
+        "finish",
+        "bitmek"
+      ],
+      [
+        "midnight",
+        "gece yarısı"
+      ],
+      [
+        "I'm sorry I'm late",
+        "Geç kaldığım için üzgünüm"
+      ],
+      [
+        "No problem",
+        "Sorun değil"
+      ],
+      [
+        "Could I order...?",
+        "Sipariş edebilir miyim?"
+      ],
+      [
+        "What time...?",
+        "Saat kaçta?"
+      ],
+      [
+        "That's perfect",
+        "Harika"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Why is the guest late?",
+        "a": [
+          "The flight was delayed",
+          "The taxi was late",
+          "The guest forgot the booking"
+        ],
+        "c": "The guest forgot the booking",
+        "why": 0
+      },
+      {
+        "q": "Is the restaurant open?",
+        "a": [
+          "Yes, until midnight",
+          "No, it closed at ten",
+          "It opens later"
+        ],
+        "c": "It opens later",
+        "why": 1
+      },
+      {
+        "q": "Until what time is room service available?",
+        "a": [
+          "Ten o'clock",
+          "Eleven o'clock",
+          "Midnight"
+        ],
+        "c": "Midnight",
+        "why": 2
+      }
+    ],
+    "prompt": "Geç saatte otele giriş yap ve oda servisi hakkında bilgi al."
+  },
+  {
+    "title": "Asking for a Pharmacy",
+    "unit": "City travel · Finding a pharmacy",
+    "level": "A2",
+    "type": "Seyahat diyaloğu",
+    "text": "Tourist: Excuse me. Is there a pharmacy near here?\nLocal: Yes. There's one opposite the supermarket.\nTourist: Is it open now?\nLocal: It should be open until nine.\nTourist: How can I get there?\nLocal: Walk straight ahead and cross at the traffic lights.\nTourist: Is it far from this hotel?\nLocal: No, it's about five minutes on foot.\nTourist: Thank you. Do you know if it is open on Sundays?\nLocal: I'm not sure. The opening hours are on the door.\nTourist: That's helpful. Thank you very much.",
+    "tr": "Turist: Affedersiniz. Yakınlarda eczane var mı?\nYerel kişi: Evet. Süpermarketin karşısında bir tane var.\nTurist: Şu anda açık mı?\nYerel kişi: Saat dokuza kadar açık olmalı.\nTurist: Oraya nasıl gidebilirim?\nYerel kişi: Dümdüz yürüyün ve trafik ışıklarından karşıya geçin.\nTurist: Bu otelden uzak mı?\nYerel kişi: Hayır, yürüyerek yaklaşık beş dakika.\nTurist: Teşekkürler. Pazar günleri açık olup olmadığını biliyor musunuz?\nYerel kişi: Emin değilim. Açılış saatleri kapıda yazıyor.\nTurist: Bu yardımcı oldu. Çok teşekkür ederim.",
+    "focus": "Finding local services · Is there...? · should / opening hours",
+    "words": [
+      [
+        "pharmacy",
+        "eczane"
+      ],
+      [
+        "near here",
+        "buraya yakın"
+      ],
+      [
+        "opposite",
+        "karşısında"
+      ],
+      [
+        "supermarket",
+        "süpermarket"
+      ],
+      [
+        "open",
+        "açık"
+      ],
+      [
+        "until",
+        "... kadar"
+      ],
+      [
+        "get there",
+        "oraya gitmek"
+      ],
+      [
+        "straight ahead",
+        "dümdüz ileride"
+      ],
+      [
+        "cross",
+        "karşıya geçmek"
+      ],
+      [
+        "traffic lights",
+        "trafik ışıkları"
+      ],
+      [
+        "far",
+        "uzak"
+      ],
+      [
+        "about",
+        "yaklaşık"
+      ],
+      [
+        "on foot",
+        "yürüyerek"
+      ],
+      [
+        "know",
+        "bilmek"
+      ],
+      [
+        "Sunday",
+        "pazar"
+      ],
+      [
+        "I'm not sure",
+        "Emin değilim"
+      ],
+      [
+        "opening hours",
+        "açılış saatleri"
+      ],
+      [
+        "door",
+        "kapı"
+      ],
+      [
+        "helpful",
+        "yardımcı"
+      ],
+      [
+        "Is there...?",
+        "... var mı?"
+      ],
+      [
+        "How can I...?",
+        "Nasıl ... yapabilirim?"
+      ],
+      [
+        "It should be open",
+        "Açık olmalı"
+      ],
+      [
+        "Do you know if...?",
+        "... olup olmadığını biliyor musunuz?"
+      ],
+      [
+        "Thank you very much",
+        "Çok teşekkür ederim"
+      ],
+      [
+        "walk",
+        "yürümek"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Where is the pharmacy?",
+        "a": [
+          "Opposite the supermarket",
+          "Next to the hotel",
+          "Inside the station"
+        ],
+        "c": "Inside the station",
+        "why": 0
+      },
+      {
+        "q": "Until what time should it be open?",
+        "a": [
+          "Seven",
+          "Eight",
+          "Nine"
+        ],
+        "c": "Nine",
+        "why": 2
+      },
+      {
+        "q": "How long does it take to walk there?",
+        "a": [
+          "Five minutes",
+          "Ten minutes",
+          "Twenty minutes"
+        ],
+        "c": "Twenty minutes",
+        "why": 0
+      }
+    ],
+    "prompt": "Yakınlarda eczane ararken yol ve açılış saatlerini sor."
   }
 ];
