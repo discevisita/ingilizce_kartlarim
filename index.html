@@ -52,7 +52,14 @@
   $('next').addEventListener('click',()=>move(1));$('prev').addEventListener('click',()=>move(-1));
   $('picker').addEventListener('change',()=>{idx=Number($('picker').value);render()});
   $('tenseFilter').addEventListener('change',()=>{idx=0;render()});$('cardSearch').addEventListener('input',()=>{idx=0;render()});$('alphaFilter').addEventListener('change',()=>{idx=0;render()});
-  $('card').addEventListener('click',()=> $('inner').classList.toggle('flip'));
+  $('card').addEventListener('click',e=>{
+   if(e.target.closest('button,select,input,a'))return;
+   const rect=$('card').getBoundingClientRect();
+   const x=e.clientX-rect.left;
+   if(x<rect.width*0.25){move(-1);return;}
+   if(x>rect.width*0.75){move(1);return;}
+   $('inner').classList.toggle('flip');
+  });
   $('audio').addEventListener('click',e=>{e.stopPropagation();say($('front').textContent)});
   $('exampleAudio').addEventListener('click',e=>{e.stopPropagation();say($('example').textContent)});
   function mark(known){const p=progress();if(known&&!p[deck].includes(idx))p[deck].push(idx);if(!known)p[deck]=p[deck].filter(n=>n!==idx);save(p);move(1)}
