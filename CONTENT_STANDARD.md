@@ -200,3 +200,12 @@ The first learning app now has four primary sections: 1,532 word/verb cards, 404
 - The first app retains the dark theme, 24 px front English text, 310 px card height, horizontal 3D flip, swipe navigation, previous/next controls, counters, learned counts, progress bar and British English speech.
 - Existing structure progress is mapped into the combined Kalıp Pratiği section by matching card fronts. Older word, phrase and sentence progress remains supported.
 - JavaScript syntax check passed; all referenced DOM IDs exist; service-worker cache is v98. Public iPhone runtime verification remains outstanding.
+
+
+### Tense lesson and sentence search upgrade — 5 December 2026
+
+- Added a structured Turkish lesson panel for all 13 tense/aspect groups. Each lesson includes purpose/use, positive-negative-question formulas, common time expressions, three English examples with Turkish translations, a key grammar warning and a contrast with a commonly confused tense.
+- The lesson panel follows the selected tense filter; when “Tüm zamanlar” is selected, it explains how to choose a lesson and suggests a pedagogical study order.
+- Added live bilingual text search to the “En Çok Kullanılan Cümleler” section. Search checks the English front, Turkish meaning, English example and Turkish translation without modifying the underlying sentence records.
+- Added tense-lessons.js to the app and service-worker cache (v99).
+- Structural checks are separate from manual proofing; device-level interaction and voice playback still require a real browser/iPhone test.
