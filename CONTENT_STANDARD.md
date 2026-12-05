@@ -92,7 +92,7 @@ For every content release:
 
 ## Current audit snapshot
 
-- Word records: 1,109; all are now loaded rather than silently limiting the app to the first 1,000.
+- Word records: 1,131; all are now loaded rather than silently limiting the app to the first 1,000.
 - Verb and verb-pattern records: 546.
 - Sentence records: 1,266.
 - Daily-expression records: 321.
@@ -101,7 +101,7 @@ For every content release:
 - The 13 tense filters remain intact: 50 examples in each group except Past Perfect Continuous, which has 30.
 - A first 280-example tense-content pass replaced mechanical or incomplete constructions with fuller contexts and corresponding Turkish translations.
 
-**Important remaining work:** the structural checks above do not mean every one of the 1,109 word meanings and 1,266 sentence translations has already received a full human bilingual review. The full frequency ranking also remains a separate verification task; until the ranked corpus data is checked item by item, the collection should be described as a source-informed core plus practical supplement, not an exact corpus-ranked top-1,000 list.
+**Important remaining work:** the structural checks above do not mean every one of the 1,131 word meanings and 1,266 sentence translations has already received a full human bilingual review. The full frequency ranking also remains a separate verification task; until the ranked corpus data is checked item by item, the collection should be described as a source-informed core plus practical supplement, not an exact corpus-ranked top-1,000 list.
 
 ## Pronunciation and accent setting
 
@@ -113,7 +113,7 @@ The card audio is fixed to British English (`en-GB`) to match the app's UK-learn
 A model-assisted, record-by-record semantic pass has now been completed across all four content collections. This is separate from structural validation and does not amount to certification by a professional human translator or a UK native-speaker panel.
 
 ### Scope reviewed
-- 1,109 word cards: meanings, example fit, common multiple senses, register and selected British/US distinctions.
+- 1,131 word cards: meanings, example fit, common multiple senses, register and selected British/US distinctions.
 - 546 verb and multi-word pattern cards: pattern meaning, required prepositions/particles, gerund/infinitive complements, example fit and Turkish equivalents.
 - 1,266 sentence cards: English/Turkish alignment, including person, tense/aspect, negation, modality, time references and omitted/added details.
 - 321 daily expressions: naturalness, politeness, register and travel-context fit.
@@ -131,7 +131,7 @@ A model-assisted, record-by-record semantic pass has now been completed across a
 - Added **Here you are** as a natural A2 expression used when handing something to another person, with a restaurant/café example.
 
 ### Validation result
-- Counts: 1,109 words, 546 verb/pattern cards, 1,266 sentences and 321 daily expressions.
+- Counts: 1,131 words, 546 verb/pattern cards, 1,266 sentences and 321 daily expressions.
 - Exact duplicate card fronts: zero in each collection.
 - Missing required fields: zero in each collection.
 - All 13 tense groups are present; 50 examples in 12 groups and 30 in Past Perfect Continuous.
@@ -143,7 +143,7 @@ A model-assisted, record-by-record semantic pass has now been completed across a
 
 
 ### App runtime deck totals
-After cross-deck duplicate handling, the two visible tabs currently contain 1,541 word/verb cards and 1,578 sentence/expression cards. The latter includes 1,266 sentence records plus 321 daily-expression records, with two shared fronts merged.
+After cross-deck duplicate handling, the two visible tabs currently contain 1,563 word/verb cards and 1,578 sentence/expression cards. The latter includes 1,266 sentence records plus 321 daily-expression records, with two shared fronts merged.
 
 ### Verb-deck classification
 The 546 records are not all phrasal verbs. Their meaning notes now identify the record type: basic verb, verb-particle/preposition pattern, verb-noun collocation, auxiliary/grammar structure, gerund/infinitive pattern, conjunction/preposition phrase, travel expression, or fixed conversational chunk. This prevents learners from treating every multi-word item as a phrasal verb.
@@ -154,3 +154,8 @@ The 546 records are not all phrasal verbs. Their meaning notes now identify the 
 Added seven practical A2 cards covering the purpose of the visit, length of stay, accommodation, travel companions, passport request, customs declaration and a natural hotel-accommodation answer. Examples include a family-travel response and a concise customs exchange. These additions fill core visitor-interview gaps without duplicating existing fronts.
 
 - Follow-up bilingual edit: clarified the Turkish instruction for asking where to get off, made the lost-contact-number response more natural, and replaced the repetitive “Here's your coffee. Here you are.” example with a natural handover exchange.
+
+
+### British everyday vocabulary expansion — 5 December 2026
+
+Added 22 high-utility words and expressions to the word collection: mate, cheers, queue, loo, lift, flat, rubbish, brilliant, knackered, fancy, takeaway, chemist's, postcode, petrol, motorway, roundabout, lovely, anyway, maybe, stuff, pretty and properly. Entries include UK-specific usage/register notes where relevant and original English examples with Turkish translations. This is a practical British-English supplement, not a claim that these items occupy exact corpus frequency ranks.
