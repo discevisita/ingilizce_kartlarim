@@ -119,7 +119,7 @@ body.card-style-standard .example{
   const phraseCards=dailyPhraseCards.map(c=>({...c}));
   // Temel yapılar, Kalıp Pratiği altında ayrı bir filtreyle korunur.
   const phraseFrontSet=new Set(phraseCards.map(c=>normalize(c.front)));
-  const structureCards=basicStructureCards.filter(c=>!phraseFrontSet.has(normalize(c.front))).map(c=>({...c,category:"Cümle Kurma Yapıları"}));
+  const structureCards=basicStructureCards.filter(c=>!phraseFrontSet.has(normalize(c.front))).map(c=>({...c,structureCategory:c.category,category:"Cümle Kurma Yapıları"}));
   phraseCards.push(...structureCards);
   const phraseIndexByFront=new Map(phraseCards.map((c,i)=>[normalize(c.front),i]));
   const originalSentenceFronts=new Set(originalSentences.map(c=>normalize(c.front)));
@@ -201,17 +201,22 @@ body.card-style-standard .example{
    const sentenceTopicSelect=$('sentenceTopicFilter');
    f.innerHTML='<option value="all">Tüm zamanlar</option>';names.forEach(n=>{const o=document.createElement('option');o.value=n;o.textContent=n;f.appendChild(o)});
    f.style.display=deck==='tenses'?'block':'none';lv.style.display=deck==='phrases'?'block':'none';pc.style.display=deck==='phrases'?'block':'none';sc.style.display='none';sl.style.display='none';
-   // İfade filtresi veri setindeki bütün kategorileri ve seviyeleri otomatik alır.
+   // Kalıp Pratiği: sekiz sabit ana başlık. Cümle kurma yapıları ayrı çalışma grubudur.
+   const phraseCategories=['Sohbet ve Günlük İletişim','Rica ve Nezaket','Anlama ve İletişim','Fikirler ve Tepkiler','Planlar ve Zaman','Seyahat ve Günlük İhtiyaçlar','Bağlaçlar ve Bağlayıcı Yapılar','Sabit İfadeler ve Edat Kalıpları'];
    lv.innerHTML='<option value="all">Tüm seviyeler</option>';
-   [...new Set(phraseCards.map(c=>c.level).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'en')).forEach(level=>{const o=document.createElement('option');o.value=level;o.textContent=level;lv.appendChild(o)});
+   [...new Set(dailyPhraseCards.map(c=>c.level).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'en')).forEach(level=>{const o=document.createElement('option');o.value=level;o.textContent=level;lv.appendChild(o)});
    pc.innerHTML='<option value="all">Tüm başlıklar</option>';
-   [...new Set(phraseCards.map(c=>c.category||c.topic).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'tr')).forEach(category=>{const o=document.createElement('option');o.value=category;o.textContent=category;pc.appendChild(o)});
+   phraseCategories.forEach(category=>{const o=document.createElement('option');o.value=category;o.textContent=category;pc.appendChild(o)});
+   const structureGroup=document.createElement('optgroup');structureGroup.label='Ayrı çalışma grubu';
+   const structureOption=document.createElement('option');structureOption.value='__structures';structureOption.textContent='Cümle Kurma Yapıları';structureGroup.appendChild(structureOption);pc.appendChild(structureGroup);
+   sc.innerHTML='<option value="all">Tüm yapı türleri</option>';
+   [...new Set(structureCards.map(c=>c.structureCategory).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'tr')).forEach(category=>{const o=document.createElement('option');o.value=category;o.textContent=category;sc.appendChild(o)});
    cat.style.display=deck==='words'?'block':'none';q.style.display=deck==='words'?'block':'none';a.style.display=deck==='words'?'block':'none';sentenceTopicSelect.style.display=deck==='sentences'?'block':'none';sentenceTopicSelect.innerHTML='<option value="all">Tüm konular</option>';sentenceTopics.forEach(topic=>{const o=document.createElement('option');o.value=topic;o.textContent=topic;sentenceTopicSelect.appendChild(o)});sentenceTopicSelect.value='all';
    $('sentenceSearch').style.display=deck==='sentences'?'block':'none';$('sentenceSearch').value='';
    q.value='';cat.value='all';a.innerHTML='<option value="all">Tüm harfler (A–Z)</option>';
    const letters=[...new Set(decks.words.map(c=>norm((c.front||'').trim()).charAt(0).toUpperCase()).filter(ch=>/^[A-Z]$/.test(ch)))].sort();
    letters.forEach(ch=>{const o=document.createElement('option');o.value=ch;o.textContent=ch;a.appendChild(o)});
-   a.value='all';lv.value='all';pc.value='all';sc.value='all';sl.value='all';
+   a.value='all';lv.value='all';pc.value='all';sc.value='all';sl.value='all';sc.style.display='none';sl.style.display='none';lv.style.display=deck==='phrases'?'block':'none';
   }
   
   function renderTenseLesson(){
@@ -266,7 +271,11 @@ body.card-style-standard .example{
    }
    if(deck==='phrases'){
     const category=$('phraseCategoryFilter').value,level=$('dailyLevelFilter').value;
-    return base.map((c,i)=>({c,i})).filter(x=>(category==='all'||x.c.category===category)&&(level==='all'||x.c.level===level)).map(x=>x.i);
+    if(category==='__structures'){
+     const structureCategory=$('structureCategoryFilter').value,structureLevel=$('structureLevelFilter').value;
+     return base.map((c,i)=>({c,i})).filter(x=>x.c.category==='Cümle Kurma Yapıları'&&(structureCategory==='all'||x.c.structureCategory===structureCategory)&&(structureLevel==='all'||x.c.level===structureLevel)).map(x=>x.i);
+    }
+    return base.map((c,i)=>({c,i})).filter(x=>x.c.category!=='Cümle Kurma Yapıları'&&(category==='all'||x.c.category===category)&&(level==='all'||x.c.level===level)).map(x=>x.i);
    }
    if(deck==='tenses'){const selected=$('tenseFilter').value;return base.map((c,i)=>({c,i})).filter(x=>selected==='all'||(x.c.meaning||'').split(' — ')[0]===selected).map(x=>x.i);}
    if(deck==='sentences'){const q=norm($('sentenceSearch').value.trim()),topic=$('sentenceTopicFilter').value;return base.map((c,i)=>({c,i})).filter(x=>(topic==='all'||sentenceTopic(x.c)===topic)&&(!q||norm([x.c.front,x.c.meaning,x.c.example,x.c.translation].join(' ')).includes(q))).map(x=>x.i);}
@@ -278,7 +287,7 @@ body.card-style-standard .example{
   $('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-deck]');if(!b)return;deck=b.dataset.deck;idx=0;document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('active',x===b));setup();render()});
   $('next').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();move(1)});$('prev').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();move(-1)});
   $('picker').addEventListener('change',()=>{idx=Number($('picker').value);render()});
-  $('tenseFilter').addEventListener('change',()=>{idx=0;render()});$('dailyLevelFilter').addEventListener('change',()=>{idx=0;render()});$('phraseCategoryFilter').addEventListener('change',()=>{idx=0;render()});$('structureCategoryFilter').addEventListener('change',()=>{idx=0;render()});$('structureLevelFilter').addEventListener('change',()=>{idx=0;render()});$('categoryFilter').addEventListener('change',()=>{idx=0;render()});$('cardSearch').addEventListener('input',()=>{idx=0;render()});$('alphaFilter').addEventListener('change',()=>{idx=0;render()});$('sentenceTopicFilter').addEventListener('change',()=>{idx=0;render()});$('sentenceSearch').addEventListener('input',()=>{idx=0;render()});
+  $('tenseFilter').addEventListener('change',()=>{idx=0;render()});$('dailyLevelFilter').addEventListener('change',()=>{idx=0;render()});$('phraseCategoryFilter').addEventListener('change',()=>{idx=0;const structures=$('phraseCategoryFilter').value==='__structures';$('dailyLevelFilter').style.display=structures?'none':'block';$('structureCategoryFilter').style.display=structures?'block':'none';$('structureLevelFilter').style.display=structures?'block':'none';render()});$('structureCategoryFilter').addEventListener('change',()=>{idx=0;render()});$('structureLevelFilter').addEventListener('change',()=>{idx=0;render()});$('categoryFilter').addEventListener('change',()=>{idx=0;render()});$('cardSearch').addEventListener('input',()=>{idx=0;render()});$('alphaFilter').addEventListener('change',()=>{idx=0;render()});$('sentenceTopicFilter').addEventListener('change',()=>{idx=0;render()});$('sentenceSearch').addEventListener('input',()=>{idx=0;render()});
   let suppressCardClickUntil=0;
   $('card').addEventListener('click',e=>{
    if(Date.now()<suppressCardClickUntil)return;
