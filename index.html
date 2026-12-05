@@ -87,6 +87,15 @@ body.card-style-standard .example{
   function addCard(card,source,index){
    const key=normalize(card.front);let target=combinedIndex.get(key);
    if(target===undefined){target=combined.length;combinedIndex.set(key,target);combined.push({...card});}
+   else if(source==='verbs'){
+    const current=combined[target];
+    const richerMeaning=String(card.meaning||'').replace(/^Tür:\s*Temel fiil\.\s*/,'');
+    if(richerMeaning.length>String(current.meaning||'').length+8){
+     current.meaning=richerMeaning;
+     if(card.example)current.example=card.example;
+     if(card.translation)current.translation=card.translation;
+    }
+   }
    sourceMap[source][index]=target;
   }
   const dailyPhraseCards=Array.isArray(window.DAILY_PATTERNS)?window.DAILY_PATTERNS:[];
