@@ -106,3 +106,22 @@ For every content release:
 ## Pronunciation and accent setting
 
 The card audio defaults to British English (`en-GB`) to match the app's UK-learning focus. Learners can switch to American English (`en-US`) from the accent selector; the choice is saved on the device. Actual voice quality and available voice names depend on the voices installed and exposed by the learner's browser or iOS device. The app requests the selected locale, but cannot guarantee that every device provides the same native voice.
+
+
+## Semantic review log — 5 December 2026
+
+This review is being performed in controlled batches. Structural validation is not treated as semantic approval.
+
+### Changes made in this pass
+- Rewrote the tense descriptions so they explain the function of the tense instead of embedding unrelated Turkish sample sentences.
+- Rebuilt the 50 Future Simple and 50 Be going to cards with aligned English subjects, Turkish person endings, and natural future/plan translations.
+- Corrected a duration mismatch in Future Perfect Continuous cards and aligned the English and Turkish time spans.
+- Refined high-impact lexical notes for polysemous items and common patterns: get, take, make, look, turn, since, while, over, through, by, mind, miss, book, charge, bill, coach, and modal/verb constructions.
+- Added British-English distinctions where relevant: practise (verb) / practice (noun), programme (general broadcast/event) / program (computing), flat (common UK everyday term) / apartment, autumn / fall, queue, pushchair, and bill.
+- Corrected several example translations and replaced a US-leaning stroller item with pushchair.
+
+### Status and limits
+- Counts remain 1,109 words, 547 verb records, 1,266 sentence records, and 313 daily patterns.
+- The changes above are targeted semantic corrections, not a completed line-by-line human review of every record.
+- Remaining work: review all remaining word senses and collocations; distinguish lexical verbs from phrasal verbs and verb-preposition patterns; check every sentence translation for person, tense, polarity, modality and meaning; and review every daily expression for naturalness and register.
+- Corpus-frequency ranking is still not claimed. BNC2014 is the reference for contemporary British usage, but a frequency-ranked deck requires checking actual wordlist data and dispersion, not merely selecting plausible words.
