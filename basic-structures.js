@@ -88,10 +88,10 @@ window.BASIC_STRUCTURES = [
     "category": "İhtiyaç ve zorunluluk"
   },
   {
-    "front": "I'm supposed to...",
-    "meaning": "... yapmam bekleniyor / gerekiyor.",
-    "example": "I'm supposed to meet the guide at nine.",
-    "translation": "Rehberle dokuzda buluşmam gerekiyor.",
+    "front": "be supposed to + V1",
+    "meaning": "Bir şeyi yapmasının beklenmesi veya gerekmesi. Özneye göre am/is/are; geçmişte was/were kullanılır. Ardından fiilin yalın hâli gelir.",
+    "example": "We are supposed to check out by eleven.",
+    "translation": "Saat on bire kadar otelden çıkış yapmamız gerekiyor.",
     "level": "B1",
     "category": "İhtiyaç ve zorunluluk"
   },
