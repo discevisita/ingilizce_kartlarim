@@ -42,7 +42,7 @@
   }
   // Üç ayrı çalışma destesi: kelimeler, tam cümleler ve bağımsız ifade/kalıplar.
   const originalWords=decks.words.slice(),originalVerbs=decks.verbs.slice(),originalSentences=decks.sentences.slice();
-  const normalize=s=>String(s||'').trim().toLocaleLowerCase('en');
+  const normalize=s=>String(s||'').trim().toLocaleLowerCase('en').replace(/[.!?…]+$/,'');
   const combined=[],combinedIndex=new Map(),sourceMap={words:[],verbs:[]};
   function addCard(card,source,index){
    const key=normalize(card.front);let target=combinedIndex.get(key);
