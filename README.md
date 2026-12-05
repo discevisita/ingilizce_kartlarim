@@ -1,6 +1,6 @@
-# İngilizce Kartlarım
+# Lexis
 
-Britanya İngilizcesinin günlük konuşma dili ve Birleşik Krallık'a seyahat eden Türkçe konuşanların pratik ihtiyaçları için hazırlanan öğrenme uygulaması.
+Britanya İngilizcesinde kelime, dil yapıları ve günlük kullanım pratiği için hazırlanan öğrenme uygulaması.
 
 - [Uygulamayı aç](https://discevisita.github.io/ingilizce_kartlarim/)
 - [İçerik, sıklık ve çeviri kalite standardı](./CONTENT_STANDARD.md)
