@@ -37,6 +37,8 @@ body.card-style-standard .example{
 .lesson .lesson-contrast{color:#b9d7ff}
 .lesson .lesson-tip{color:#b8c4d9;font-size:12px;margin-top:10px}
 </style>
+<script src="./shared-language-data.js?v=1"></script>
+
 </head>
 <body>
 <main>
@@ -68,12 +70,6 @@ body.card-style-standard .example{
 
 <div class="note" id="note">İçerikler yükleniyor…</div>
 </main>
-<script src="./data.js?v=108"></script>
-<script src="./daily-patterns.js?v=21"></script>
-<script src="./basic-structures.js?v=1"></script>
-<script src="./pronoun-cards.js?v=2"></script>
-<script src="./tense-lessons.js?v=1"></script>
-<script src="./word-frequency-order.js?v=2"></script>
 <script>
 (function(){
  'use strict';
@@ -306,13 +302,13 @@ body.card-style-standard .example{
    }
    if(deck==='phrases'){
     const category=$('phraseCategoryFilter').value,level=$('dailyLevelFilter').value;
-    return base.map((c,i)=>({c,i})).filter(x=>(category==='all'||x.c.category===category)&&(level==='all'||x.c.level===level)).map(x=>x.i);
+    return base.map((c,i)=>({c,i})).filter(x=>(category==='all'||x.c.category===category)&&(level==='all'||x.c.level===level))
+     .sort((a,b)=>window.LEXIS_SHARED_DB.levelRank(a.c.level)-window.LEXIS_SHARED_DB.levelRank(b.c.level)||a.i-b.i).map(x=>x.i);
    }
    if(deck==='structures'){
     const category=$('structureCategoryFilter').value;
-    const levelOrder={A1:0,A2:1,B1:2};
     return base.map((c,i)=>({c,i})).filter(x=>category==='all'||x.c.structureCategory===category)
-     .sort((a,b)=>(levelOrder[a.c.level]??99)-(levelOrder[b.c.level]??99)||a.i-b.i)
+     .sort((a,b)=>window.LEXIS_SHARED_DB.levelRank(a.c.level)-window.LEXIS_SHARED_DB.levelRank(b.c.level)||a.i-b.i)
      .map(x=>x.i);
    }
    if(deck==='pronouns'){
