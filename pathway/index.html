@@ -12,6 +12,13 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 .option:active{transform:scale(.99)}
 .option.selected{border:2px solid #8fb4ff;background:#344b76;color:#fff;box-shadow:0 0 0 2px rgba(143,180,255,.18)}
 .option:focus-visible{outline:2px solid #a9c6ff;outline-offset:2px}
+
+.lesson-button{display:block;width:100%;text-align:left;color:inherit;cursor:pointer;font:inherit}
+.lesson-button h3{margin:8px 0}
+.lesson-action{display:inline-block;margin-top:10px;color:#a9c6ff;font-size:13px;font-weight:700}
+.lesson-topic-filters{display:flex;flex-direction:column;align-items:stretch}
+.topic-button{width:100%;text-align:left;border:1px solid #465574;background:#202a40;color:#d5dfef;border-radius:10px;padding:11px 12px;font-size:13px}
+.topic-button.active{background:#43558b;border-color:#8fb4ff;color:#fff}
 </style>
 </head>
 <body>
@@ -27,7 +34,7 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
  <div id="placementQuestions" style="display:none"></div>
  <div id="placementResult" aria-live="polite"></div>
 </section><div class="section-head" id="catalog"><div><div class="eyebrow">PATHWAY COURSES</div><h2>Dersler</h2></div><span class="meta">Bir ders seçerek başla</span></div>
-<div class="filter-title">Konulara göre filtrele</div><div class="filters" id="topicFilters"><button class="active" data-topic="all">Tüm konular</button></div>
+<p class="meta">11 ders · Her dersin içinde ayrı konu butonları bulunur.</p>
 <div class="course-grid" id="courseGrid"></div>
 <section class="panel detail" id="lessonDetail" aria-live="polite"></section>
 <footer class="foot">PATHWAY · Özgün ders içeriği · CEFR hedefleriyle uyumlu tasarım</footer>
@@ -69,10 +76,27 @@ let topicFilter="all",activeLesson=null;
 const $=id=>document.getElementById(id);
 function save(){localStorage.setItem(key,JSON.stringify(progress))}
 function renderBars(){const skills=["grammar","vocabulary","reading","listening","speaking","writing"];const vals=skills.map(s=>{const done=Object.values(progress).filter(p=>p.completed&&p.skills&&p.skills.includes(s)).length;return Math.min(100,done*25)});$("skillBars").innerHTML=skills.map((s,i)=>'<div class="barline"><span>'+labels[s]+'</span><div class="track"><i style="width:'+vals[i]+'%"></i></div><b>'+vals[i]+'%</b></div>').join("");const levels=["A1+","A2","A2+","B1"];$("levelBars").innerHTML=levels.map(l=>{const total=lessons.filter(x=>x.level===l).length,done=lessons.filter(x=>x.level===l&&progress[x.id]?.completed).length;return '<div class="barline"><span>'+l+'</span><div class="track"><i style="width:'+(total?done/total*100:0)+'%"></i></div><b>'+done+'/'+total+'</b></div>'}).join("");const completed=lessons.filter(x=>progress[x.id]?.completed).length,pct=Math.round(completed/lessons.length*100),scores=Object.values(progress).filter(p=>typeof p.score==="number").map(p=>p.score);$("doneCount").textContent=completed;$("totalCount").textContent=lessons.length;$("overallScore").textContent=scores.length?Math.round(scores.reduce((a,b)=>a+b,0)/scores.length)+"%":"—";$("statusText").textContent=completed===0?"Başlangıç":completed===lessons.length?"Tamamlandı":"Devam ediyor";$("progressPct").textContent=pct+"%";$("progressRing").style.background="conic-gradient(var(--green) "+pct*3.6+"deg,#33445d 0deg)";$("progressCaption").textContent=completed+" / "+lessons.length+" ders tamamlandı. Küçük ama düzenli adımlarla ilerle."}
-function renderTopicFilters(){const topics=[...new Set(lessons.flatMap(l=>l.topics))];$("topicFilters").innerHTML='<button class="'+(topicFilter==="all"?"active":"")+'" data-topic="all">Tüm konular</button>'+topics.map(t=>'<button class="'+(topicFilter===t?"active":"")+'" data-topic="'+t.replace(/"/g,'&quot;')+'">'+t+'</button>').join("");}
-function renderCourses(){const list=lessons.filter(x=>topicFilter==="all"||x.topics.includes(topicFilter));$("courseGrid").innerHTML=list.length?list.map(l=>{const p=progress[l.id]||{};return '<article class="lesson-card"><div class="lesson-top"><span class="pill">'+l.level+'</span><span class="status">'+(p.completed?"✓ Tamamlandı":p.started?"Devam ediyor":"Başlanmadı")+'</span></div><h3>'+l.title+'</h3><p>'+l.goal+'</p><div class="meta">'+l.minutes+' dk · '+l.topics.length+' konu</div><button type="button" class="btn '+(p.completed?"ghost":"primary")+'" data-open="'+l.id+'">'+(p.completed?"Dersi tekrar et":"Derse başla")+'</button></article>'}).join(""):'<div class="empty">Bu konuda henüz ders bulunmuyor.</div>'}
-function openLesson(id){const l=lessons.find(x=>x.id===id);if(!l)return;activeLesson=id;progress[id]=progress[id]||{};progress[id].started=true;save();const p=progress[id];$("lessonDetail").classList.add("open");$("lessonDetail").innerHTML='<div class="detail-head"><span class="pill">'+l.level+' · '+l.minutes+' dk</span><button class="btn ghost" id="closeLesson">Kapat</button></div><div class="eyebrow">'+labels[l.category]+' · LESSON</div><h2>'+l.title+'</h2><p><b>Ders hedefi:</b> '+l.goal+'</p><h3>Bu derste öğreneceklerin</h3><ul>'+l.topics.map(t=>'<li>'+t+'</li>').join("")+'</ul><h3>Konu anlatımı</h3><p>'+l.explain+'</p><div class="example"><b class="formula">'+l.formula+'</b></div><h3>Örnek cümleler</h3>'+l.examples.map(e=>'<div class="example"><b>'+e[0]+'</b><span>'+e[1]+'</span></div>').join("")+'<div class="quiz"><h3>Ders sonu kontrolü</h3><p>Her soruda doğru seçeneği işaretle. Sonuç kaydedilir; dersi tamamlamak için en az %70 başarı gerekir.</p><div id="quizQuestions">'+l.quiz.map((q,i)=>'<div class="q" data-q="'+i+'"><p>'+(i+1)+'. '+q.q+'</p>'+q.opts.map((o,j)=>'<button class="option" data-answer="'+j+'">'+o+'</button>').join("")+'<div class="feedback" id="feedback'+i+'"></div></div>').join("")+'</div><button class="btn primary" id="checkQuiz">Yanıtları değerlendir</button><div id="quizResult" class="feedback"></div></div>';$("lessonDetail").scrollIntoView({behavior:"smooth",block:"start"});$("closeLesson").onclick=()=>{$("lessonDetail").classList.remove("open");activeLesson=null};$("checkQuiz").onclick=()=>checkQuiz(l)}
-function checkQuiz(l){let correct=0,answered=0;l.quiz.forEach((q,i)=>{const box=document.querySelector('[data-q="'+i+'"]'),sel=box.querySelector(".option.selected"),fb=$("feedback"+i);if(sel){answered++;const ok=Number(sel.dataset.answer)===q.a;if(ok)correct++;fb.textContent=(ok?"Doğru. ":"Tekrar incele. ")+q.why;fb.style.color=ok?"var(--green)":"var(--gold)"}else fb.textContent="Bu soruyu henüz yanıtlamadın.";});if(answered<l.quiz.length){$("quizResult").textContent="Lütfen tüm soruları yanıtla.";return}const score=Math.round(correct/l.quiz.length*100);progress[l.id]={...progress[l.id],started:true,score,completed:score>=70,skills:["reading","writing"]};save();renderTopicFilters();renderCourses();$("quizResult").textContent="Sonuç: "+correct+"/"+l.quiz.length+" · "+score+"%. "+(score>=70?"Ders tamamlandı. Tebrikler!":"%70 için konuyu tekrar çalışıp yeniden dene.");$("quizResult").style.color=score>=70?"var(--green)":"var(--gold)"}
+function renderCourses(){
+ $("courseGrid").innerHTML=lessons.map((l,i)=>{const p=progress[l.id]||{};return '<button type="button" class="lesson-card lesson-button" data-open="'+l.id+'"><div class="lesson-top"><span class="pill">'+l.level+'</span><span class="status">'+(p.completed?"✓ Tamamlandı":p.started?"Devam ediyor":"Başlanmadı")+'</span></div><h3>'+(i+1)+'. '+l.title+'</h3><p>'+l.goal+'</p><div class="meta">'+l.minutes+' dk · '+l.topics.length+' alt konu</div><span class="lesson-action">Dersi aç →</span></button>'}).join("");
+}
+function openLesson(id){
+ const l=lessons.find(x=>x.id===id);if(!l)return;
+ activeLesson=id;progress[id]=progress[id]||{};progress[id].started=true;save();
+ const topicButtons=l.topics.map((t,i)=>'<button type="button" class="topic-button '+(i===0?"active":"")+'" data-lesson-topic="'+i+'">'+(i+1)+'. '+t+'</button>').join("");
+ $("lessonDetail").classList.add("open");
+ $("lessonDetail").innerHTML='<div class="detail-head"><span class="pill">'+l.level+' · '+l.minutes+' dk</span><button type="button" class="btn ghost" id="closeLesson">Kapat</button></div><div class="eyebrow">'+labels[l.category]+' · LESSON</div><h2>'+l.title+'</h2><p><b>Ders hedefi:</b> '+l.goal+'</p><h3>Konular</h3><div class="filters lesson-topic-filters" id="lessonTopicFilters">'+topicButtons+'</div><div id="lessonTopicContent"></div><div class="quiz"><h3>Ders sonu kontrolü</h3><p>Her soruda doğru seçeneği işaretle. Sonuç kaydedilir; dersi tamamlamak için en az %70 başarı gerekir.</p><div id="quizQuestions">'+l.quiz.map((q,i)=>'<div class="q" data-q="'+i+'"><p>'+(i+1)+'. '+q.q+'</p>'+q.opts.map((o,j)=>'<button type="button" class="option" data-answer="'+j+'">'+o+'</button>').join("")+'<div class="feedback" id="feedback'+i+'"></div></div>').join("")+'</div><button type="button" class="btn primary" id="checkQuiz">Yanıtları değerlendir</button><div id="quizResult" class="feedback"></div></div>';
+ function showTopic(index){
+  const topic=l.topics[index];
+  $("lessonTopicFilters").querySelectorAll("[data-lesson-topic]").forEach(x=>x.classList.toggle("active",Number(x.dataset.lessonTopic)===index));
+  $("lessonTopicContent").innerHTML='<div class="example"><div class="eyebrow">KONU '+(index+1)+' / '+l.topics.length+'</div><h3>'+topic+'</h3><p>'+l.explain+'</p><b class="formula">'+l.formula+'</b></div><h3>Örnek cümleler</h3>'+l.examples.map(e=>'<div class="example"><b>'+e[0]+'</b><span>'+e[1]+'</span></div>').join("");
+ }
+ showTopic(0);
+ $("lessonDetail").scrollIntoView({behavior:"smooth",block:"start"});
+ $("closeLesson").onclick=()=>{$("lessonDetail").classList.remove("open");activeLesson=null};
+ $("lessonTopicFilters").onclick=e=>{const btn=e.target.closest("[data-lesson-topic]");if(btn)showTopic(Number(btn.dataset.lessonTopic));};
+ $("checkQuiz").onclick=()=>checkQuiz(l);
+}
+function checkQuiz(l){let correct=0,answered=0;l.quiz.forEach((q,i)=>{const box=document.querySelector('[data-q="'+i+'"]'),sel=box.querySelector(".option.selected"),fb=$("feedback"+i);if(sel){answered++;const ok=Number(sel.dataset.answer)===q.a;if(ok)correct++;fb.textContent=(ok?"Doğru. ":"Tekrar incele. ")+q.why;fb.style.color=ok?"var(--green)":"var(--gold)"}else fb.textContent="Bu soruyu henüz yanıtlamadın.";});if(answered<l.quiz.length){$("quizResult").textContent="Lütfen tüm soruları yanıtla.";return}const score=Math.round(correct/l.quiz.length*100);progress[l.id]={...progress[l.id],started:true,score,completed:score>=70,skills:["reading","writing"]};save();renderCourses();$("quizResult").textContent="Sonuç: "+correct+"/"+l.quiz.length+" · "+score+"%. "+(score>=70?"Ders tamamlandı. Tebrikler!":"%70 için konuyu tekrar çalışıp yeniden dene.");$("quizResult").style.color=score>=70?"var(--green)":"var(--gold)"}
 function startPlacement(){
  $("placementIntro").style.display="none";$("placementResult").innerHTML="";
  $("placementQuestions").style.display="block";
@@ -105,7 +129,7 @@ function finishPlacement(){
 $("placementQuestions").addEventListener("click",function(ev){const b=ev.target.closest("button[data-panswer]");if(!b)return;ev.preventDefault();const box=b.closest(".q");if(!box)return;box.querySelectorAll("button[data-panswer]").forEach(x=>{x.classList.remove("selected");x.setAttribute("aria-pressed","false");});b.classList.add("selected");b.setAttribute("aria-pressed","true");});
 $("startPlacement").onclick=startPlacement;
 $("courseGrid").addEventListener("click",e=>{const b=e.target.closest("[data-open]");if(b)openLesson(b.dataset.open)});
-$("topicFilters").addEventListener("click",e=>{const b=e.target.closest("[data-topic]");if(!b)return;topicFilter=b.dataset.topic;renderTopicFilters();renderCourses()});
+
 $("lessonDetail").addEventListener("click",e=>{const b=e.target.closest("[data-answer]");if(!b)return;const box=b.closest(".q");box.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));b.classList.add("selected")});
 renderTopicFilters();renderCourses();
 </script>
