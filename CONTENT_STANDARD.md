@@ -143,7 +143,7 @@ A model-assisted, record-by-record semantic pass has now been completed across a
 
 
 ### App runtime deck totals
-After cross-deck duplicate handling, the two visible tabs currently contain 1,563 word/verb cards and 1,578 sentence/expression cards. The latter includes 1,266 sentence records plus 321 daily-expression records, with two shared fronts merged.
+After cross-deck duplicate handling, the two visible tabs currently contain 1,546 word/verb cards and 1,578 sentence/expression cards. The latter includes 1,266 sentence records plus 321 daily-expression records, with two shared fronts merged.
 
 ### Verb-deck classification
 The 546 records are not all phrasal verbs. Their meaning notes now identify the record type: basic verb, verb-particle/preposition pattern, verb-noun collocation, auxiliary/grammar structure, gerund/infinitive pattern, conjunction/preposition phrase, travel expression, or fixed conversational chunk. This prevents learners from treating every multi-word item as a phrasal verb.
