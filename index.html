@@ -52,7 +52,7 @@
    const key=normalize(card.front),parts=key.split(/\s+/);
    const speech=new Set(["would you mind...?","do you mind if...?","could you possibly...?","would you like to...?","shall we...?","why don't we...?","let me...","how about...?","what if...?","as far as i know","to be honest","it depends on","by the way","would it be possible to...?","could you tell me...?","i would appreciate it if..."]);
    if(speech.has(key))return 'expression';
-   const prep=new Set(["to","of","and","in","for","on","with","at","by","from","about","above","across","after","against","along","among","around","before","behind","below","beneath","beside","between","beyond","despite","down","during","except","inside","into","near","off","onto","opposite","outside","over","past","since","through","throughout","till","toward","towards","under","underneath","until","up","upon","via","within","without","as"]);
+   const prep=new Set(["to","of","in","for","on","with","at","by","from","about","above","across","after","against","along","among","around","before","behind","below","beneath","beside","between","beyond","despite","down","during","except","inside","into","near","off","onto","opposite","outside","over","past","since","through","throughout","till","toward","towards","under","underneath","until","up","upon","via","within","without","as"]);
    if(parts.length===1&&prep.has(key))return 'preposition';
    const adverbs=new Set(["again","almost","alone","already","also","always","away","early","enough","ever","here","however","just","later","least","less","never","now","often","once","only","perhaps","quite","rather","really","so","sometimes","still","together","too","very","well","yet","usually","actually","especially","exactly","probably","approximately","ahead","anywhere","anyway","certainly","clearly","completely","currently","definitely","easily","eventually","fortunately","gently","hopefully","incredibly","lately","nearly","obviously"]);
    if(parts.length===1&&(key.endsWith('ly')||adverbs.has(key)))return 'adverb';
@@ -67,7 +67,6 @@
    const suffixes=["able","ible","al","ful","less","ous","ive","ic","ish","ary","ent","ant","ed","ing","y"];
    const adjectives=new Set(["able","afraid","available","bad","beautiful","big","best","better","blue","careful","certain","clean","clear","common","correct","dark","dangerous","different","difficult","early","easy","enough","expensive","fast","favourite","foreign","free","fresh","full","good","great","heavy","high","honest","huge","important","large","late","little","local","long","main","medical","modern","necessary","new","old","open","other","patient","poor","possible","private","public","real","recent","rich","safe","short","simple","single","small","special","strong","sure","true","whole","white","wonderful","young","accurate","active","additional","alive","ancient","annual","appropriate","average","basic","bright","central","financial","individual","international","likely","messy","neat","nervous","organized","unpleasant"]);
    if(parts.length===1&&(adjectives.has(key)||suffixes.some(x=>key.endsWith(x))))return 'adjective';
-   if(source==='verbs'&&parts.length>1&&heads.has(parts[0]))return 'phrasal';
    return 'other';
   }
   originalWords.forEach((c,i)=>{combined[sourceMap.words[i]].category=categoryOf(c,'words',i)});
