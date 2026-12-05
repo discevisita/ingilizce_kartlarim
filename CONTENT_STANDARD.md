@@ -102,3 +102,7 @@ For every content release:
 - A first 280-example tense-content pass replaced mechanical or incomplete constructions with fuller contexts and corresponding Turkish translations.
 
 **Important remaining work:** the structural checks above do not mean every one of the 1,109 word meanings and 1,266 sentence translations has already received a full human bilingual review. The full frequency ranking also remains a separate verification task; until the ranked corpus data is checked item by item, the collection should be described as a source-informed core plus practical supplement, not an exact corpus-ranked top-1,000 list.
+
+## Pronunciation and accent setting
+
+The card audio defaults to British English (`en-GB`) to match the app's UK-learning focus. Learners can switch to American English (`en-US`) from the accent selector; the choice is saved on the device. Actual voice quality and available voice names depend on the voices installed and exposed by the learner's browser or iOS device. The app requests the selected locale, but cannot guarantee that every device provides the same native voice.
