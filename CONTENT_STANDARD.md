@@ -121,7 +121,7 @@ This review is being performed in controlled batches. Structural validation is n
 - Corrected several example translations and replaced a US-leaning stroller item with pushchair.
 
 ### Status and limits
-- Counts remain 1,109 words, 547 verb records, 1,266 sentence records, and 313 daily patterns.
+- Counts remain 1,109 words, 546 verb records, 1,266 sentence records, and 313 daily patterns.
 - The changes above are targeted semantic corrections, not a completed line-by-line human review of every record.
 - Remaining work: review all remaining word senses and collocations; distinguish lexical verbs from phrasal verbs and verb-preposition patterns; check every sentence translation for person, tense, polarity, modality and meaning; and review every daily expression for naturalness and register.
 - Corpus-frequency ranking is still not claimed. BNC2014 is the reference for contemporary British usage, but a frequency-ranked deck requires checking actual wordlist data and dispersion, not merely selecting plausible words.
