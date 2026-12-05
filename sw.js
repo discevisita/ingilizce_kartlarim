@@ -1,4 +1,4 @@
-const CACHE='ik-pwa-v78';
+const CACHE='ik-pwa-v79';
 const FILES=['./','./index.html','./data.js?v=90','./daily-patterns.js?v=10','./manifest.webmanifest'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ik-pwa-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
