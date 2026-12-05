@@ -3499,5 +3499,257 @@ window.DAILY_PATTERNS =[
     "level": "A2",
     "topic": "Anlama ve İletişim",
     "category": "Anlama ve İletişim"
+  },
+  {
+    "front": "What the hell...?",
+    "meaning": "Ne oluyor böyle?; bu da ne? Şaşkınlık veya öfkeyi güçlü biçimde vurgular; kaba sayılabilir.",
+    "example": "What the hell are you doing here?",
+    "translation": "Burada ne yapıyorsun sen?",
+    "level": "B1",
+    "topic": "Tepkiler ve Duygular",
+    "category": "Tepkiler ve Duygular"
+  },
+  {
+    "front": "Are you out of your mind?",
+    "meaning": "Aklını mı kaçırdın? Çok şaşırma veya sert itiraz ifadesi.",
+    "example": "Are you out of your mind? It's dangerous!",
+    "translation": "Aklını mı kaçırdın? Bu tehlikeli!",
+    "level": "B1",
+    "topic": "Tepkiler ve Duygular",
+    "category": "Tepkiler ve Duygular"
+  },
+  {
+    "front": "I have no clue.",
+    "meaning": "Hiçbir fikrim yok; en ufak bir fikrim yok.",
+    "example": "I have no clue where he went.",
+    "translation": "Nereye gittiğine dair hiçbir fikrim yok.",
+    "level": "A2",
+    "topic": "Kısa Cevaplar",
+    "category": "Kısa Cevaplar"
+  },
+  {
+    "front": "You've got to be kidding me.",
+    "meaning": "Şaka yapıyor olmalısın; yok artık. Şaşkınlık veya inanmazlık belirtir.",
+    "example": "You've got to be kidding me. The flight is cancelled?",
+    "translation": "Şaka yapıyor olmalısın. Uçuş iptal mi?",
+    "level": "B1",
+    "topic": "Tepkiler ve Duygular",
+    "category": "Tepkiler ve Duygular"
+  },
+  {
+    "front": "Give me a break.",
+    "meaning": "Hadi ama; rahat bırak beni; buna inanmamı bekleme. Tonlamaya göre değişir.",
+    "example": "Oh, give me a break! You know that's not true.",
+    "translation": "Hadi ama! Bunun doğru olmadığını biliyorsun.",
+    "level": "B1",
+    "topic": "Tepkiler ve Duygular",
+    "category": "Tepkiler ve Duygular"
+  },
+  {
+    "front": "Leave it alone.",
+    "meaning": "Onu rahat bırak; karışma; olduğu gibi bırak.",
+    "example": "Leave it alone. It's none of your business.",
+    "translation": "Onu rahat bırak. Seni ilgilendirmez.",
+    "level": "A2",
+    "topic": "Tepkiler ve Duygular",
+    "category": "Tepkiler ve Duygular"
+  },
+  {
+    "front": "Get over it.",
+    "meaning": "Artık atlat; bunu kafandan çıkar. Bazen sert ve duyarsız gelebilir.",
+    "example": "I know you're disappointed, but you need to get over it.",
+    "translation": "Hayal kırıklığına uğradığını biliyorum ama artık bunu atlatmalısın.",
+    "level": "B1",
+    "topic": "Duygular ve İlişkiler",
+    "category": "Duygular ve İlişkiler"
+  },
+  {
+    "front": "What's the point?",
+    "meaning": "Ne anlamı var?; ne faydası var?",
+    "example": "What's the point of arguing? It won't change anything.",
+    "translation": "Tartışmanın ne anlamı var? Hiçbir şeyi değiştirmeyecek.",
+    "level": "B1",
+    "topic": "Fikirler ve Tepkiler",
+    "category": "Fikirler ve Tepkiler"
+  },
+  {
+    "front": "I don't buy it.",
+    "meaning": "Buna inanmıyorum; bu açıklamayı yutmuyorum.",
+    "example": "He says he was at home, but I don't buy it.",
+    "translation": "Evde olduğunu söylüyor ama buna inanmıyorum.",
+    "level": "B1",
+    "topic": "Fikirler ve Tepkiler",
+    "category": "Fikirler ve Tepkiler"
+  },
+  {
+    "front": "It was worth it.",
+    "meaning": "Değdi; buna değdi.",
+    "example": "The journey was long, but it was worth it.",
+    "translation": "Yolculuk uzundu ama değdi.",
+    "level": "A2",
+    "topic": "Fikirler ve Tepkiler",
+    "category": "Fikirler ve Tepkiler"
+  },
+  {
+    "front": "I owe you one.",
+    "meaning": "Sana bir iyilik borçluyum; bunu unutmayacağım.",
+    "example": "Thanks for helping me. I owe you one.",
+    "translation": "Bana yardım ettiğin için teşekkürler. Sana bir iyilik borçluyum.",
+    "level": "B1",
+    "topic": "Rica ve Nezaket",
+    "category": "Rica ve Nezaket"
+  },
+  {
+    "front": "Don't get me wrong.",
+    "meaning": "Beni yanlış anlama.",
+    "example": "Don't get me wrong. I like the place, but it's too expensive.",
+    "translation": "Beni yanlış anlama. Burayı seviyorum ama çok pahalı.",
+    "level": "B1",
+    "topic": "Sohbet ve Günlük İletişim",
+    "category": "Sohbet ve Günlük İletişim"
+  },
+  {
+    "front": "I couldn't care less.",
+    "meaning": "Hiç umurumda değil; zerre kadar önemsemiyorum. Sert/kayıtsız duyulabilir.",
+    "example": "He can say what he likes. I couldn't care less.",
+    "translation": "İstediğini söyleyebilir. Hiç umurumda değil.",
+    "level": "B2",
+    "topic": "Duygular ve Tepkiler",
+    "category": "Duygular ve Tepkiler"
+  },
+  {
+    "front": "You never know.",
+    "meaning": "Belli olmaz; ne olacağı hiç belli olmaz.",
+    "example": "Take your umbrella. You never know.",
+    "translation": "Şemsiyeni al. Belli olmaz.",
+    "level": "A2",
+    "topic": "Sohbet ve Günlük İletişim",
+    "category": "Sohbet ve Günlük İletişim"
+  },
+  {
+    "front": "It's up to you.",
+    "meaning": "Sana kalmış; sen karar ver.",
+    "example": "We can eat here or go somewhere else. It's up to you.",
+    "translation": "Burada yemek yiyebiliriz ya da başka bir yere gidebiliriz. Sana kalmış.",
+    "level": "A2",
+    "topic": "Fikirler ve Öneriler",
+    "category": "Fikirler ve Öneriler"
+  },
+  {
+    "front": "That rings a bell.",
+    "meaning": "Tanıdık geliyor; bir yerden hatırlıyorum.",
+    "example": "Her name rings a bell, but I can't remember where we met.",
+    "translation": "Adı tanıdık geliyor ama nerede tanıştığımızı hatırlayamıyorum.",
+    "level": "B1",
+    "topic": "Hafıza ve İletişim",
+    "category": "Hafıza ve İletişim"
+  },
+  {
+    "front": "It slipped my mind.",
+    "meaning": "Aklımdan çıktı; unutmuşum.",
+    "example": "I'm sorry. The appointment completely slipped my mind.",
+    "translation": "Üzgünüm. Randevu tamamen aklımdan çıkmış.",
+    "level": "B1",
+    "topic": "Hafıza ve İletişim",
+    "category": "Hafıza ve İletişim"
+  },
+  {
+    "front": "I messed up.",
+    "meaning": "Batırdım; hata yaptım; işi berbat ettim. Günlük ve samimi kullanım.",
+    "example": "I messed up. I should have told you earlier.",
+    "translation": "Hata yaptım. Sana daha önce söylemeliydim.",
+    "level": "B1",
+    "topic": "Hatalar ve Sorumluluk",
+    "category": "Hatalar ve Sorumluluk"
+  },
+  {
+    "front": "I screwed up.",
+    "meaning": "Fena batırdım; işi berbat ettim. Messo up'tan daha kaba/argo.",
+    "example": "I screwed up, and I'm sorry.",
+    "translation": "Fena batırdım ve üzgünüm.",
+    "level": "B2",
+    "topic": "Hatalar ve Sorumluluk",
+    "category": "Hatalar ve Sorumluluk"
+  },
+  {
+    "front": "Cut it out!",
+    "meaning": "Kes şunu!; yapmayı bırak!",
+    "example": "Cut it out! You're annoying everyone.",
+    "translation": "Kes şunu! Herkesi rahatsız ediyorsun.",
+    "level": "A2",
+    "topic": "Tepkiler ve Duygular",
+    "category": "Tepkiler ve Duygular"
+  },
+  {
+    "front": "Watch your mouth.",
+    "meaning": "Ağzından çıkanı kulağın duysun; konuşmana dikkat et.",
+    "example": "Watch your mouth. Don't speak to her like that.",
+    "translation": "Ağzından çıkanı kulağın duysun. Onunla öyle konuşma.",
+    "level": "B1",
+    "topic": "Tepkiler ve Duygular",
+    "category": "Tepkiler ve Duygular"
+  },
+  {
+    "front": "Make yourself at home.",
+    "meaning": "Kendini evinde hisset; rahatına bak.",
+    "example": "Come in and make yourself at home.",
+    "translation": "İçeri gel ve kendini evinde hisset.",
+    "level": "A2",
+    "topic": "Misafirlik ve Sosyal Hayat",
+    "category": "Misafirlik ve Sosyal Hayat"
+  },
+  {
+    "front": "How come?",
+    "meaning": "Nasıl yani?; nasıl oluyor da?; neden? Günlük konuşmada why yerine kullanılır.",
+    "example": "You didn't go to the party? How come?",
+    "translation": "Partiye gitmedin mi? Neden?",
+    "level": "A2",
+    "topic": "Soru ve İletişim",
+    "category": "Soru ve İletişim"
+  },
+  {
+    "front": "Not a chance.",
+    "meaning": "Asla; hiç mümkün değil; imkânsız.",
+    "example": "Can I borrow your car? Not a chance!",
+    "translation": "Arabanı ödünç alabilir miyim? Asla!",
+    "level": "B1",
+    "topic": "Kısa Cevaplar",
+    "category": "Kısa Cevaplar"
+  },
+  {
+    "front": "You wish.",
+    "meaning": "Ancak hayal edersin; öyle olmasını çok istersin. Alaycı cevap.",
+    "example": "Do you think I'll lend you my new car? You wish!",
+    "translation": "Yeni arabamı sana ödünç vereceğimi mi sanıyorsun? Ancak hayal edersin!",
+    "level": "B2",
+    "topic": "Tepkiler ve Duygular",
+    "category": "Tepkiler ve Duygular"
+  },
+  {
+    "front": "That's enough.",
+    "meaning": "Bu kadar yeter; yeter artık.",
+    "example": "That's enough. Stop arguing.",
+    "translation": "Bu kadar yeter. Tartışmayı bırakın.",
+    "level": "A2",
+    "topic": "Tepkiler ve Duygular",
+    "category": "Tepkiler ve Duygular"
+  },
+  {
+    "front": "I'm done.",
+    "meaning": "İşim bitti; artık yeter; ben bu işten çıktım. Bağlama göre anlam değişir.",
+    "example": "I'm done talking about this.",
+    "translation": "Bu konu hakkında konuşmayı artık bitirdim.",
+    "level": "B1",
+    "topic": "Tepkiler ve Duygular",
+    "category": "Tepkiler ve Duygular"
+  },
+  {
+    "front": "I'm in trouble.",
+    "meaning": "Başım dertte; zor durumdayım.",
+    "example": "If my parents find out, I'm in trouble.",
+    "translation": "Ailem öğrenirse başım derde girer.",
+    "level": "A2",
+    "topic": "Sorunlar ve Günlük Yaşam",
+    "category": "Sorunlar ve Günlük Yaşam"
   }
 ];
