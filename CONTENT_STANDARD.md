@@ -219,3 +219,13 @@ The first learning app now has four primary sections: 1,532 word/verb cards, 404
 - Improved 49 pairs of third-person He/She examples across Present Perfect, Present Perfect Continuous, Past Perfect, Be going to and Future Continuous. Turkish does not mark grammatical gender, so identical translations hid whether the English subject was “he” or “she”. The translations now name Ahmet/Ayşe to make the subject distinction explicit and reduce duplicate-looking cards.
 - Refreshed the data script query version and service-worker cache to v100.
 - Automated structural checks passed after the edits. These checks verify structure and targeted consistency; they do not replace a full human bilingual review of all 630 translations or device-level testing.
+
+
+### Second semantic editing pass for tense examples — 5 December 2026
+
+- Revisited the earlier pronoun-clarity edit and removed 98 added personal-name prefixes from Turkish translations. Turkish naturally does not mark he/she gender; adding names introduced information absent from the English source and was therefore not faithful. The natural gender-neutral Turkish translations are restored.
+- Rewrote 25 Future Continuous examples to broaden situations and time references beyond one repeated “at this time tomorrow” template. The new contexts include travel, hotel reception, meetings, transport, work, family and everyday plans.
+- Rewrote 25 Future Perfect Continuous examples with more credible long-duration contexts and varied future reference points. Removed strained or repetitive examples such as spending several hours constructing a house extension or repeating the same two-hour activity grid.
+- Kept the grammatical target and Turkish translation aligned in each edited card; front and example remain identical.
+- Refreshed the data URL to v96 and service-worker cache to v101.
+- Remaining work: continue the same naturalness/variety/translation audit through the other tense groups, then perform a full bilingual pass. Automated checks do not establish native-speaker certification.
