@@ -38,6 +38,16 @@ body.card-style-standard .example{
 .lesson .lesson-contrast{color:#b9d7ff}
 .lesson .lesson-tip{color:#b8c4d9;font-size:12px;margin-top:10px}
 .lesson .lesson-forms{line-height:2.05;white-space:pre-wrap;margin-top:4px;margin-bottom:8px;padding:2px 0;}
+.pronoun-reference{margin:12px 0 18px;padding:16px;border:1px solid #465574;border-radius:18px;background:linear-gradient(145deg,#202b40,#171e2c)}
+.pronoun-reference h2{font-size:18px;margin:0 0 14px}
+.pronoun-table-wrap{overflow-x:auto;margin:12px 0 18px}
+.pronoun-table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left}
+.pronoun-table th{font-size:14px;color:#aebfe9;font-weight:750;padding:10px 8px;border-bottom:1px solid #465574}
+.pronoun-table td{padding:10px 8px;border-bottom:1px solid #35425b;vertical-align:top;overflow-wrap:anywhere}
+.pronoun-table td b{display:block;font-size:18px;line-height:1.35}
+.pronoun-table td small{display:block;color:#aebbd0;font-size:12px;line-height:1.4;margin-top:3px}
+.pronoun-reference-note{font-size:12px;line-height:1.6;color:#bac7df;margin:8px 0 0}
+
 </style>
 <script src="./shared-language-data.js?v=3"></script>
 
@@ -52,6 +62,44 @@ body.card-style-standard .example{
 <select id="structureCategoryFilter" aria-label="Temel yapı kategorisini seç" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm temel yapılar</option><option>İstek ve tercihler</option><option>İhtiyaç ve zorunluluk</option><option>Yetenek ve olasılık</option><option>Rica ve teklifler</option><option>Plan ve kararlar</option><option>Alışkanlık ve deneyim</option><option>Fiilden sonra gelen yapılar</option><option>Düşünce ve iletişim</option></select>
 <select id="pronounTypeFilter" aria-label="Zamir türünü seç" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm zamir türleri</option></select>
 <section id="pronounLesson" class="lesson" style="display:none" aria-live="polite"></section>
+<section id="pronounReference" class="pronoun-reference" style="display:none" aria-label="Zamir tabloları">
+ <h2>Zamirlerin karşılaştırmalı tablosu</h2>
+ <div class="pronoun-table-wrap">
+  <table class="pronoun-table"><thead><tr><th>Özne zamiri</th><th>Nesne zamiri</th></tr></thead><tbody>
+   <tr><td><b>I</b><small>ben</small></td><td><b>me</b><small>beni / bana</small></td></tr>
+   <tr><td><b>you</b><small>sen / siz</small></td><td><b>you</b><small>seni / sana / sizi / size</small></td></tr>
+   <tr><td><b>he</b><small>o (erkek)</small></td><td><b>him</b><small>onu / ona (erkek)</small></td></tr>
+   <tr><td><b>she</b><small>o (kadın)</small></td><td><b>her</b><small>onu / ona (kadın)</small></td></tr>
+   <tr><td><b>it</b><small>o (cansız / hayvan)</small></td><td><b>it</b><small>onu / ona</small></td></tr>
+   <tr><td><b>we</b><small>biz</small></td><td><b>us</b><small>bizi / bize</small></td></tr>
+   <tr><td><b>they</b><small>onlar</small></td><td><b>them</b><small>onları / onlara</small></td></tr>
+  </tbody></table>
+ </div>
+ <div class="pronoun-table-wrap">
+  <table class="pronoun-table"><thead><tr><th>İyelik sıfatı</th><th>İyelik zamiri</th></tr></thead><tbody>
+   <tr><td><b>my</b><small>benim</small></td><td><b>mine</b><small>benimki</small></td></tr>
+   <tr><td><b>your</b><small>senin / sizin</small></td><td><b>yours</b><small>seninki / sizinki</small></td></tr>
+   <tr><td><b>his</b><small>onun (erkek)</small></td><td><b>his</b><small>onunki (erkek)</small></td></tr>
+   <tr><td><b>her</b><small>onun (kadın)</small></td><td><b>hers</b><small>onunki (kadın)</small></td></tr>
+   <tr><td><b>its</b><small>onun (cansız / hayvan)</small></td><td><b>—</b><small>Yaygın, bağımsız iyelik zamiri yoktur.</small></td></tr>
+   <tr><td><b>our</b><small>bizim</small></td><td><b>ours</b><small>bizimki</small></td></tr>
+   <tr><td><b>their</b><small>onların</small></td><td><b>theirs</b><small>onlarınki</small></td></tr>
+  </tbody></table>
+ </div>
+ <div class="pronoun-table-wrap">
+  <table class="pronoun-table"><thead><tr><th>Dönüşlülük zamiri</th><th>Türkçe karşılığı</th></tr></thead><tbody>
+   <tr><td><b>myself</b></td><td>kendim</td></tr>
+   <tr><td><b>yourself</b></td><td>kendin / kendiniz (tekil)</td></tr>
+   <tr><td><b>himself</b></td><td>kendisi (erkek)</td></tr>
+   <tr><td><b>herself</b></td><td>kendisi (kadın)</td></tr>
+   <tr><td><b>itself</b></td><td>kendisi (cansız / hayvan)</td></tr>
+   <tr><td><b>ourselves</b></td><td>kendimiz</td></tr>
+   <tr><td><b>yourselves</b></td><td>kendiniz (çoğul)</td></tr>
+   <tr><td><b>themselves</b></td><td>kendileri</td></tr>
+  </tbody></table>
+ </div>
+ <p class="pronoun-reference-note">Not: İlk iki tabloda aynı satırdaki biçimler kişi bakımından eşleşir. İyelik sıfatından sonra isim gelir (my bag); iyelik zamiri ise ismin yerini tek başına tutar (the bag is mine).</p>
+</section>
 <select id="dailyLevelFilter" aria-label="İfade ve kalıp seviyesini seç" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm seviyeler</option><option value="A2">A2</option><option value="B1">B1</option></select>
 <select id="phraseCategoryFilter" aria-label="İfade ve kalıp kategorisini seç" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm başlıklar</option><option value="Sohbet ve Günlük İletişim">Sohbet ve Günlük İletişim</option><option value="Rica ve Nezaket">Rica ve Nezaket</option><option value="Anlama ve İletişim">Anlama ve İletişim</option><option value="Fikirler ve Tepkiler">Fikirler ve Tepkiler</option><option value="Planlar ve Zaman">Planlar ve Zaman</option><option value="Seyahat ve Günlük İhtiyaçlar">Seyahat ve Günlük İhtiyaçlar</option><option value="Bağlaçlar ve Bağlayıcı Yapılar">Bağlaçlar ve Bağlayıcı Yapılar</option><option value="Sabit İfadeler ve Edat Kalıpları">Sabit İfadeler ve Edat Kalıpları</option><option value="Cümle Kurma Yapıları">Cümle Kurma Yapıları</option></select>
 
@@ -256,8 +304,9 @@ body.card-style-standard .example{
   
   function renderPronounLesson(){
    const panel=$('pronounLesson');
-   if(deck!=='pronouns'){panel.style.display='none';panel.innerHTML='';return;}
-   panel.style.display='block';
+   const reference=$('pronounReference');
+   if(deck!=='pronouns'){panel.style.display='none';panel.innerHTML='';reference.style.display='none';return;}
+   panel.style.display='block';reference.style.display='block';
    const selected=$('pronounTypeFilter').value;
    const lessons=Array.isArray(window.PRONOUN_LESSONS)?window.PRONOUN_LESSONS:[];
    const lesson=lessons.find(x=>x.name===selected);
