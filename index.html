@@ -94,10 +94,10 @@ body.card-style-standard .example{
   const legacySentenceCards=originalSentences.filter(c=>!phraseIndexByFront.has(normalize(c.front)));
   const legacyAppendedDaily=dailyPhraseCards.filter(c=>!originalSentenceFronts.has(normalize(c.front)));
   decks.phrases=phraseCards;
-  decks.structures=basicStructureCards.map(c=>({...c}));
+  decks.structures=basicStructureCards.filter(c=>!phraseIndexByFront.has(normalize(c.front))).map(c=>({...c}));
   const tenseNames=['Simple Present','Present Continuous','Simple Past','Past Continuous','Present Perfect','Present Perfect Continuous','Past Perfect','Past Perfect Continuous','Future Simple (will)','Be going to','Future Continuous','Future Perfect','Future Perfect Continuous'];
   decks.tenses=originalSentences.filter(c=>tenseNames.includes((c.meaning||'').split(' — ')[0]));
-  decks.sentences=originalSentences.filter(c=>!tenseNames.includes((c.meaning||'').split(' — ')[0]));
+  decks.sentences=originalSentences.filter(c=>!tenseNames.includes((c.meaning||'').split(' — ')[0])&&!phraseIndexByFront.has(normalize(c.front)));
   const sentenceIndexByFront=new Map(decks.sentences.map((c,i)=>[normalize(c.front),i]));
   const tenseIndexByFront=new Map(decks.tenses.map((c,i)=>[normalize(c.front),i]));
   function categoryOf(card,source,index){
