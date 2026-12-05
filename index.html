@@ -13,11 +13,11 @@
 <body>
 <main>
 <div class="head"><div><strong>İngilizce Kartlarım</strong><div class="muted">Britanya İngilizcesi · günlük yaşam ve seyahat</div></div><span class="muted">A2</span></div>
-<div class="tabs" id="tabs"><button type="button" class="active" data-deck="words">1. Kelimeler</button><button type="button" data-deck="sentences">2. Cümleler</button></div>
+<div class="tabs" id="tabs"><button type="button" class="active" data-deck="words">1. Kelimeler</button><button type="button" data-deck="sentences">2. Cümleler</button><button type="button" data-deck="phrases">3. İfade ve Kalıplar</button></div>
 <div class="stats"><span id="counter">1 / 1.000</span><span id="learned">Öğrenilen: 0</span></div>
 <select id="categoryFilter" aria-label="Kelime türüne göre filtrele" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm kelime türleri</option><option value="noun">İsimler</option><option value="verb">Fiiller</option><option value="adjective">Sıfatlar</option><option value="adverb">Zarflar</option><option value="preposition">Edatlar</option><option value="phrasal">Phrasal verbs</option><option value="grammar">Dilbilgisi yapıları</option><option value="other">Diğer kelimeler</option></select>
-<select id="dailyLevelFilter" aria-label="Günlük kalıp seviyesini seç" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm seviyeler</option><option value="A2">A2</option><option value="B1">B1 başlangıç</option></select>
-<select id="dailyTopicFilter" aria-label="Günlük kalıp konusunu seç" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm konular</option></select>
+<select id="dailyLevelFilter" aria-label="İfade ve kalıp seviyesini seç" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm seviyeler</option><option value="A2">A2</option><option value="B1">B1</option></select>
+<select id="phraseCategoryFilter" aria-label="İfade ve kalıp kategorisini seç" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm başlıklar</option><option value="Sohbet ve Günlük İletişim">Sohbet ve Günlük İletişim</option><option value="Rica ve Nezaket">Rica ve Nezaket</option><option value="Anlama ve İletişim">Anlama ve İletişim</option><option value="Fikirler ve Tepkiler">Fikirler ve Tepkiler</option><option value="Planlar ve Zaman">Planlar ve Zaman</option><option value="Seyahat ve Günlük İhtiyaçlar">Seyahat ve Günlük İhtiyaçlar</option><option value="Bağlaçlar ve Bağlayıcı Yapılar">Bağlaçlar ve Bağlayıcı Yapılar</option><option value="Sabit İfadeler ve Edat Kalıpları">Sabit İfadeler ve Edat Kalıpları</option></select>
 <select id="tenseFilter" aria-label="Zamana göre filtrele" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm zamanlar</option></select>
 <input id="cardSearch" class="search" type="search" aria-label="Kelime veya fiil ara" placeholder="Kelime veya fiil ara..." autocomplete="off" style="width:100%;margin:8px 0;display:none">
 <select id="alphaFilter" aria-label="Alfabetik harf filtresi" style="width:100%;margin:0 0 8px;display:none"><option value="all">Tüm harfler (A–Z)</option></select>
@@ -30,7 +30,7 @@
 <div class="note" id="note">İçerikler yükleniyor…</div>
 </main>
 <script src="./data.js?v=94"></script>
-<script src="./daily-patterns.js?v=16"></script>
+<script src="./daily-patterns.js?v=17"></script>
 <script>
 (function(){
  'use strict';
@@ -40,8 +40,8 @@
   if(!decks||!Array.isArray(decks.words)||!Array.isArray(decks.sentences)||!Array.isArray(decks.verbs)){
    $('note').textContent='Kart verileri yüklenemedi. Sayfayı yeniden açın.';return;
   }
-  // Ana yapı: Kelimeler ve Cümleler; cümlelerde 13 zaman ve zamansız günlük kalıplar.
-  const originalWords=decks.words.slice(),originalVerbs=decks.verbs.slice();
+  // Üç ayrı çalışma destesi: kelimeler, tam cümleler ve bağımsız ifade/kalıplar.
+  const originalWords=decks.words.slice(),originalVerbs=decks.verbs.slice(),originalSentences=decks.sentences.slice();
   const normalize=s=>String(s||'').trim().toLocaleLowerCase('en');
   const combined=[],combinedIndex=new Map(),sourceMap={words:[],verbs:[]};
   function addCard(card,source,index){
@@ -49,14 +49,19 @@
    if(target===undefined){target=combined.length;combinedIndex.set(key,target);combined.push({...card});}
    sourceMap[source][index]=target;
   }
-  originalWords.forEach((c,i)=>addCard(c,'words',i));
   const dailyPhraseCards=Array.isArray(window.DAILY_PATTERNS)?window.DAILY_PATTERNS:[];
   const dailyPhraseFronts=new Set(dailyPhraseCards.map(c=>normalize(c.front)));
+  originalWords.forEach((c,i)=>addCard(c,'words',i));
+  // İfade ve kalıplar destesine taşınan yapılar kelime/fiil destesindeki tekrarları oluşturmaz.
   originalVerbs.forEach((c,i)=>{if(!dailyPhraseFronts.has(normalize(c.front)))addCard(c,'verbs',i)});
-  // Zaman etiketi taşımayan temel cümleler zamansız günlük kalıplar filtresinde gösterilir.
-  decks.sentences.forEach(c=>{if(!(c.meaning||'').includes(' — '))c.meaning='Günlük Kalıplar — '+(c.meaning||'')});
-  const existingSentenceIndex=new Map(decks.sentences.map((c,i)=>[normalize(c.front),i]));
-  dailyPhraseCards.forEach(c=>{const found=existingSentenceIndex.get(normalize(c.front));const daily={...c,meaning:'Günlük Kalıplar — '+c.meaning};if(found===undefined){existingSentenceIndex.set(normalize(c.front),decks.sentences.length);decks.sentences.push(daily)}else{decks.sentences[found]={...decks.sentences[found],...daily}}});
+  const phraseCards=dailyPhraseCards.map(c=>({...c}));
+  const phraseIndexByFront=new Map(phraseCards.map((c,i)=>[normalize(c.front),i]));
+  const originalSentenceFronts=new Set(originalSentences.map(c=>normalize(c.front)));
+  // Aynı ifade tam cümleler destesindeyse yalnızca ifade destesindeki kartı tut.
+  decks.sentences=originalSentences.filter(c=>!phraseIndexByFront.has(normalize(c.front)));
+  const sentenceIndexByFront=new Map(decks.sentences.map((c,i)=>[normalize(c.front),i]));
+  const legacyAppendedDaily=dailyPhraseCards.filter(c=>!originalSentenceFronts.has(normalize(c.front)));
+  decks.phrases=phraseCards;
   function categoryOf(card,source,index){
    if(['noun','verb','adjective','adverb','preposition','phrasal','grammar','other'].includes(card.category))return card.category;
    const key=normalize(card.front),parts=key.split(/\s+/);
@@ -87,28 +92,67 @@
   const names=['Simple Present','Present Continuous','Simple Past','Past Continuous','Present Perfect','Present Perfect Continuous','Past Perfect','Past Perfect Continuous','Future Simple (will)','Be going to','Future Continuous','Future Perfect','Future Perfect Continuous'];
   const tr={'Simple Present':'Geniş Zaman','Present Continuous':'Şimdiki Zaman','Simple Past':'Geçmiş Zaman','Past Continuous':'Geçmişte Devam Eden Zaman','Present Perfect':'Geçmişin Bugünle Bağlantısı','Present Perfect Continuous':'Geçmişten Bugüne Süreklilik','Past Perfect':'Geçmişin Öncesi','Past Perfect Continuous':'Geçmişte Süreklilik','Future Simple (will)':'Gelecek Zaman (will)','Be going to':'Planlı Gelecek Zaman','Future Continuous':'Gelecekte Devam Eden Zaman','Future Perfect':'Gelecekte Tamamlanmış Zaman','Future Perfect Continuous':'Gelecekte Süreklilik'};
   function progress(){
-   let raw=null;try{raw=JSON.parse(localStorage.getItem('ik-progress-two-section')||'null')}catch(e){}
-   if(raw&&Array.isArray(raw.words)&&Array.isArray(raw.sentences))return {words:raw.words.filter(n=>Number.isInteger(n)&&n>=0&&n<decks.words.length),sentences:raw.sentences.filter(n=>Number.isInteger(n)&&n>=0&&n<decks.sentences.length),verbs:[]};
-   let old={};try{old=JSON.parse(localStorage.getItem('ik-progress')||'{}')||{}}catch(e){}
-   const mapped=new Set();
-   (Array.isArray(old.words)?old.words:[]).forEach(n=>{if(Number.isInteger(n)&&sourceMap.words[n]!==undefined)mapped.add(sourceMap.words[n])});
-   (Array.isArray(old.verbs)?old.verbs:[]).forEach(n=>{if(Number.isInteger(n)&&sourceMap.verbs[n]!==undefined)mapped.add(sourceMap.verbs[n])});
-   const out={words:[...mapped],sentences:Array.isArray(old.sentences)?old.sentences.filter(n=>Number.isInteger(n)&&n>=0&&n<decks.sentences.length):[],verbs:[]};
-   try{localStorage.setItem('ik-progress-two-section',JSON.stringify(out))}catch(e){}
-   return out;
+   const valid=(a,max)=>Array.isArray(a)?a.filter(n=>Number.isInteger(n)&&n>=0&&n<max):[];
+   let current=null;try{current=JSON.parse(localStorage.getItem('ik-progress-three-section')||'null')}catch(e){}
+   if(current&&Array.isArray(current.words)&&Array.isArray(current.sentences)&&Array.isArray(current.phrases))
+    return {words:valid(current.words,decks.words.length),sentences:valid(current.sentences,decks.sentences.length),phrases:valid(current.phrases,decks.phrases.length)};
+   const migrated={words:[],sentences:[],phrases:[]},phraseDone=new Set(),sentenceDone=new Set();
+   function migrateOldSentenceIndices(indices){
+    (Array.isArray(indices)?indices:[]).forEach(n=>{
+     if(!Number.isInteger(n)||n<0)return;
+     const card=n<originalSentences.length?originalSentences[n]:legacyAppendedDaily[n-originalSentences.length];
+     if(!card)return;
+     const key=normalize(card.front);
+     if(phraseIndexByFront.has(key))phraseDone.add(phraseIndexByFront.get(key));
+     else if(sentenceIndexByFront.has(key))sentenceDone.add(sentenceIndexByFront.get(key));
+    });
+   }
+   let two=null;try{two=JSON.parse(localStorage.getItem('ik-progress-two-section')||'null')}catch(e){}
+   if(two&&Array.isArray(two.words)&&Array.isArray(two.sentences)){
+    migrated.words=valid(two.words,decks.words.length);migrateOldSentenceIndices(two.sentences);
+   }else{
+    let old={};try{old=JSON.parse(localStorage.getItem('ik-progress')||'{}')||{}}catch(e){}
+    const mapped=new Set();
+    (Array.isArray(old.words)?old.words:[]).forEach(n=>{if(Number.isInteger(n)&&sourceMap.words[n]!==undefined)mapped.add(sourceMap.words[n])});
+    (Array.isArray(old.verbs)?old.verbs:[]).forEach(n=>{if(Number.isInteger(n)&&sourceMap.verbs[n]!==undefined)mapped.add(sourceMap.verbs[n])});
+    migrated.words=[...mapped];migrateOldSentenceIndices(old.sentences);
+   }
+   migrated.sentences=[...sentenceDone];migrated.phrases=[...phraseDone];save(migrated);return migrated;
   }
-  function save(p){try{localStorage.setItem('ik-progress-two-section',JSON.stringify({words:p.words||[],sentences:p.sentences||[]}))}catch(e){}}
+  function save(p){try{localStorage.setItem('ik-progress-three-section',JSON.stringify({words:p.words||[],sentences:p.sentences||[],phrases:p.phrases||[]}))}catch(e){}}
   function norm(s){return String(s||'').toLocaleLowerCase('tr').replace(/ı/g,'i').normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
   // Kelime kartları, fiil destesindeki aynı kelime yüzünden gizlenmez. İki deste ayrı çalışma hedefidir.
-  function setup(){const f=$('tenseFilter'),q=$('cardSearch'),a=$('alphaFilter'),cat=$('categoryFilter'),lv=$('dailyLevelFilter'),tp=$('dailyTopicFilter');f.innerHTML='<option value="all">Tüm cümleler</option>';names.forEach(n=>{const o=document.createElement('option');o.value=n;o.textContent=n;f.appendChild(o)});const dailyOption=document.createElement('option');dailyOption.value='daily-patterns';dailyOption.textContent='Günlük Kalıplar ve İfadeler';f.appendChild(dailyOption);f.style.display=deck==='sentences'?'block':'none';lv.style.display=deck==='sentences'&&f.value==='daily-patterns'?'block':'none';tp.style.display=deck==='sentences'&&f.value==='daily-patterns'?'block':'none';cat.style.display=deck==='words'?'block':'none';q.style.display=deck==='words'?'block':'none';a.style.display=deck==='words'?'block':'none';q.value='';cat.value='all';a.innerHTML='<option value="all">Tüm harfler (A–Z)</option>';const letterSource=decks[deck];const letters=[...new Set(letterSource.map(c=>norm((c.front||'').trim()).charAt(0).toUpperCase()).filter(ch=>/^[A-Z]$/.test(ch)))].sort();letters.forEach(ch=>{const o=document.createElement('option');o.value=ch;o.textContent=ch;a.appendChild(o)});a.value='all';const topics=[...new Set((window.DAILY_PATTERNS||[]).map(c=>c.topic).filter(Boolean))];tp.innerHTML='<option value="all">Tüm konular</option>';topics.forEach(t=>{const o=document.createElement('option');o.value=t;o.textContent=t;tp.appendChild(o)});lv.value='all';tp.value='all'}
-  function visibleCards(){const base=decks[deck];if(deck==='words'){const q=norm($('cardSearch').value.trim()),letter=$('alphaFilter').value,category=$('categoryFilter').value;return base.map((c,i)=>({c,i})).filter(x=>{const key=norm(x.c.front);return (!q||norm(JSON.stringify(x.c)).includes(q))&&(letter==='all'||key.charAt(0).toUpperCase()===letter)&&(category==='all'||x.c.category===category)}).map(x=>x.i)}const selected=$('tenseFilter').value;if(selected==='all')return base.map((c,i)=>({c,i})).filter(x=>!(x.c.meaning||'').startsWith('Günlük Kalıplar — ')).map(x=>x.i);if(selected==='daily-patterns'){const level=$('dailyLevelFilter').value,topic=$('dailyTopicFilter').value;return base.map((c,i)=>({c,i})).filter(x=>(x.c.meaning||'').startsWith('Günlük Kalıplar — ')&&(level==='all'||x.c.level===level)&&(topic==='all'||x.c.topic===topic)).map(x=>x.i);}return base.map((c,i)=>({c,i})).filter(x=>(x.c.meaning||'').split(' — ')[0]===selected).map(x=>x.i)}
-  function render(){const base=decks[deck];visible=visibleCards();const picker=$('picker');picker.innerHTML='';visible.forEach(n=>{const o=document.createElement('option');o.value=String(n);o.textContent=(n+1)+'. '+base[n].front;picker.appendChild(o)});picker.style.display=(deck==='sentences'||$('cardSearch').value.trim()||$('alphaFilter').value!=='all')?'block':'none';if(!visible.length){$('front').textContent='Bu filtrede kart bulunamadı';$('meaning').textContent='';$('example').textContent='';$('translation').textContent='';$('counter').textContent='0 / 0';$('learned').textContent='Öğrenilen: 0';$('progress').style.width='0';$('inner').classList.remove('flip');return}if(!visible.includes(idx))idx=visible[0];const pos=visible.indexOf(idx),c=base[idx],p=progress(),done=p[deck],learned=visible.filter(n=>done.includes(n)).length,isSentence=deck==='sentences',isCover=isSentence&&$('tenseFilter').value!=='all'&&$('tenseFilter').value!=='daily-patterns'&&pos===0;picker.value=String(idx);$('coverTitle').textContent=isCover?(c.meaning||'').split(' — ')[0]:'';$('coverTitle').style.display=isCover?'block':'none';$('coverTurkish').textContent=isCover?(tr[(c.meaning||'').split(' — ')[0]]||''):'';$('coverTurkish').style.display=isCover?'block':'none';$('front').textContent=c.front;$('backTitle').textContent=c.front;$('audio').textContent=isCover?'🔊 Cümleyi dinle':'🔊 Dinle';let backMeaning=c.meaning||'';if(isSentence){backMeaning=backMeaning.replace(/^Günlük Kalıplar — /,'');if($('tenseFilter').value!=='daily-patterns')backMeaning=backMeaning.replace(/^(?:Simple Present|Present Continuous|Simple Past|Past Continuous|Present Perfect|Present Perfect Continuous|Past Perfect|Past Perfect Continuous|Future Simple \(will\)|Be going to|Future Continuous|Future Perfect|Future Perfect Continuous)\s*—\s*/,'');}$('meaning').textContent=backMeaning;$('meaning').style.display=backMeaning?'block':'none';$('example').textContent=c.example||'';const repeatedExample=isSentence&&norm(c.example)===norm(c.front);$('example').style.display=c.example?'block':'none';$('exampleAudio').textContent=repeatedExample?'🔊 Cümleyi dinle':'🔊 Örneği dinle';$('translation').textContent=c.translation||'';$('counter').textContent=(pos+1)+' / '+(visible.length).toLocaleString('tr-TR');$('learned').textContent='Öğrenilen: '+learned;$('progress').style.width=(learned/visible.length*100)+'%';$('inner').classList.remove('flip');$('note').textContent=deck==='sentences'&&$('tenseFilter').value==='daily-patterns'?'Günlük konuşma kalıpları ve ifadeler · '+visible.length.toLocaleString('tr-TR')+' kart · A2 ve B1 başlangıç seviyeleri':'Toplam '+decks.words.length.toLocaleString('tr-TR')+' kelime/fiil kartı · '+decks.sentences.length.toLocaleString('tr-TR')+' cümle kartı. İlerleme bu cihazda saklanır.'}
+  function setup(){
+   const f=$('tenseFilter'),q=$('cardSearch'),a=$('alphaFilter'),cat=$('categoryFilter'),lv=$('dailyLevelFilter'),pc=$('phraseCategoryFilter');
+   f.innerHTML='<option value="all">Tüm cümleler</option>';names.forEach(n=>{const o=document.createElement('option');o.value=n;o.textContent=n;f.appendChild(o)});
+   f.style.display=deck==='sentences'?'block':'none';lv.style.display=deck==='phrases'?'block':'none';pc.style.display=deck==='phrases'?'block':'none';
+   cat.style.display=deck==='words'?'block':'none';q.style.display=deck==='words'?'block':'none';a.style.display=deck==='words'?'block':'none';
+   q.value='';cat.value='all';a.innerHTML='<option value="all">Tüm harfler (A–Z)</option>';
+   const letters=[...new Set(decks.words.map(c=>norm((c.front||'').trim()).charAt(0).toUpperCase()).filter(ch=>/^[A-Z]$/.test(ch)))].sort();
+   letters.forEach(ch=>{const o=document.createElement('option');o.value=ch;o.textContent=ch;a.appendChild(o)});
+   a.value='all';lv.value='all';pc.value='all';
+  }
+  function visibleCards(){
+   const base=decks[deck];
+   if(deck==='words'){
+    const q=norm($('cardSearch').value.trim()),letter=$('alphaFilter').value,category=$('categoryFilter').value;
+    return base.map((c,i)=>({c,i})).filter(x=>{const key=norm(x.c.front);return (!q||norm(JSON.stringify(x.c)).includes(q))&&(letter==='all'||key.charAt(0).toUpperCase()===letter)&&(category==='all'||x.c.category===category)}).map(x=>x.i);
+   }
+   if(deck==='phrases'){
+    const category=$('phraseCategoryFilter').value,level=$('dailyLevelFilter').value;
+    return base.map((c,i)=>({c,i})).filter(x=>(category==='all'||x.c.category===category)&&(level==='all'||x.c.level===level)).map(x=>x.i);
+   }
+   const selected=$('tenseFilter').value;
+   if(selected==='all')return base.map((_,i)=>i);
+   return base.map((c,i)=>({c,i})).filter(x=>(x.c.meaning||'').split(' — ')[0]===selected).map(x=>x.i);
+  }
+  function render(){const base=decks[deck];visible=visibleCards();const picker=$('picker');picker.innerHTML='';visible.forEach(n=>{const o=document.createElement('option');o.value=String(n);o.textContent=(n+1)+'. '+base[n].front;picker.appendChild(o)});picker.style.display=(deck==='sentences'||deck==='phrases'||$('cardSearch').value.trim()||$('alphaFilter').value!=='all')?'block':'none';if(!visible.length){$('front').textContent='Bu filtrede kart bulunamadı';$('meaning').textContent='';$('example').textContent='';$('translation').textContent='';$('counter').textContent='0 / 0';$('learned').textContent='Öğrenilen: 0';$('progress').style.width='0';$('inner').classList.remove('flip');return}if(!visible.includes(idx))idx=visible[0];const pos=visible.indexOf(idx),c=base[idx],p=progress(),done=p[deck],learned=visible.filter(n=>done.includes(n)).length,isSentence=deck==='sentences',isPhrase=deck==='phrases',isCover=isSentence&&$('tenseFilter').value!=='all'&&pos===0;picker.value=String(idx);$('coverTitle').textContent=isCover?(c.meaning||'').split(' — ')[0]:'';$('coverTitle').style.display=isCover?'block':'none';$('coverTurkish').textContent=isCover?(tr[(c.meaning||'').split(' — ')[0]]||''):'';$('coverTurkish').style.display=isCover?'block':'none';$('front').textContent=c.front;$('backTitle').textContent=c.front;$('audio').textContent=isCover?'🔊 Cümleyi dinle':'🔊 Dinle';let backMeaning=c.meaning||'';if(isSentence)backMeaning=backMeaning.replace(/^(?:Simple Present|Present Continuous|Simple Past|Past Continuous|Present Perfect|Present Perfect Continuous|Past Perfect|Past Perfect Continuous|Future Simple \(will\)|Be going to|Future Continuous|Future Perfect|Future Perfect Continuous)\s*—\s*/,'');$('meaning').textContent=backMeaning;$('meaning').style.display=backMeaning?'block':'none';$('example').textContent=c.example||'';const repeatedExample=(isSentence||isPhrase)&&norm(c.example)===norm(c.front);$('example').style.display=c.example?'block':'none';$('exampleAudio').textContent=repeatedExample?'🔊 Cümleyi dinle':'🔊 Örneği dinle';$('translation').textContent=c.translation||'';$('counter').textContent=(pos+1)+' / '+(visible.length).toLocaleString('tr-TR');$('learned').textContent='Öğrenilen: '+learned;$('progress').style.width=(learned/visible.length*100)+'%';$('inner').classList.remove('flip');$('note').textContent=isPhrase?'Günlük İngilizcede kullanılan ifade ve kalıplar · '+visible.length.toLocaleString('tr-TR')+' kart · 8 ana başlık':isSentence?'Tam cümleler ve 13 zaman · '+visible.length.toLocaleString('tr-TR')+' kart':'Kelimeler ve fiil kalıpları · '+visible.length.toLocaleString('tr-TR')+' kart. İlerleme bu cihazda saklanır.'}
   function move(step){if(!visible.length)return;let p=visible.indexOf(idx);if(p<0)p=0;idx=visible[(p+step+visible.length)%visible.length];render()}
   const speechLanguage='en-GB';function chooseEnglishVoice(){const voices=window.speechSynthesis.getVoices(),matching=voices.filter(v=>/^en-GB$/i.test(v.lang));return matching.find(v=>v.default)||matching[0]||voices.find(v=>/^en-/i.test(v.lang))||null}let cardSpeechRun=0;function say(text){if(!('speechSynthesis'in window))return;const run=++cardSpeechRun;window.speechSynthesis.cancel();const parts=text.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[text];const voice=chooseEnglishVoice();let i=0;function next(){if(run!==cardSpeechRun||i>=parts.length)return;const part=parts[i++].trim();if(!part){next();return;}const u=new SpeechSynthesisUtterance(part);u.lang=speechLanguage;u.rate=.88;u.pitch=1;if(voice)u.voice=voice;u.onend=()=>{if(run===cardSpeechRun&&i<parts.length)setTimeout(next,650)};window.speechSynthesis.speak(u)}next()}
   $('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-deck]');if(!b)return;deck=b.dataset.deck;idx=0;document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('active',x===b));setup();render()});
   $('next').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();move(1)});$('prev').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();move(-1)});
   $('picker').addEventListener('change',()=>{idx=Number($('picker').value);render()});
-  $('tenseFilter').addEventListener('change',()=>{const daily=$('tenseFilter').value==='daily-patterns';$('dailyLevelFilter').style.display=daily?'block':'none';$('dailyTopicFilter').style.display=daily?'block':'none';idx=0;render()});$('dailyLevelFilter').addEventListener('change',()=>{idx=0;render()});$('dailyTopicFilter').addEventListener('change',()=>{idx=0;render()});$('categoryFilter').addEventListener('change',()=>{idx=0;render()});$('cardSearch').addEventListener('input',()=>{idx=0;render()});$('alphaFilter').addEventListener('change',()=>{idx=0;render()});
+  $('tenseFilter').addEventListener('change',()=>{idx=0;render()});$('dailyLevelFilter').addEventListener('change',()=>{idx=0;render()});$('phraseCategoryFilter').addEventListener('change',()=>{idx=0;render()});$('categoryFilter').addEventListener('change',()=>{idx=0;render()});$('cardSearch').addEventListener('input',()=>{idx=0;render()});$('alphaFilter').addEventListener('change',()=>{idx=0;render()});
   let suppressCardClickUntil=0;
   $('card').addEventListener('click',e=>{
    if(Date.now()<suppressCardClickUntil)return;
@@ -129,6 +173,7 @@
   },{passive:true});
   $('tabs').querySelector('[data-deck="words"]').textContent='1. Kelimeler';
   $('tabs').querySelector('[data-deck="sentences"]').textContent='2. Cümleler';
+  $('tabs').querySelector('[data-deck="phrases"]').textContent='3. İfade ve Kalıplar';
   setup();render();
   if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').catch(()=>{});}
  }
