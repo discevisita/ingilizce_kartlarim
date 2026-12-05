@@ -1,0 +1,104 @@
+# Content Standard — British Everyday English
+
+## Purpose
+
+Build the learning content around two complementary needs:
+
+1. **Everyday British English:** words, short expressions, discourse markers, common verb patterns and collocations that occur naturally in ordinary conversation in the UK.
+2. **English needed by a Turkish visitor to the UK:** airport and border control, transport, hotels, restaurants, cafés, shopping, directions, sightseeing, bookings, payments, complaints and asking for help.
+
+The app's existing two-tab structure, card behaviour and filters are product invariants. Content improvements must not remove or silently rename them.
+
+## Evidence base
+
+### Primary: contemporary spoken British English
+
+Use the Spoken British National Corpus 2014 (Spoken BNC2014) as the primary frequency and usage reference. It contains approximately 11.5 million words of transcribed informal conversations from 1,251 conversations and 672 speakers across the UK, recorded between 2012 and 2016. It is a much better reference for ordinary spoken British English than a list based only on written texts.
+
+- Lancaster University / BNC2014: https://corpora.lancs.ac.uk/bnc2014/
+- Lancaster University's CASS overview: https://cass.lancs.ac.uk/cass-projects/spoken-bnc2014/
+
+### Secondary: frequency, dispersion and multi-word expressions
+
+Use the Lancaster LancsLex resources and the *Frequency Dictionary of British English* (2024) to check core vocabulary, frequency and dispersion. Use the *Frequency Dictionary of Multi-Word Expressions in British English* (2026) to check common chunks, collocations and multi-word patterns.
+
+- LancsLex: https://lancslex.lancaster.ac.uk/
+
+The downloadable LancsLex wordlists are marked CC BY-NC-ND. Treat them as research benchmarks; do not copy or adapt the lists wholesale into the app. App examples and Turkish explanations must be independently authored.
+
+## How to select content
+
+A literal list of “the words one British person says in one average day” does not exist: daily vocabulary changes with the speaker, setting, job, age and topic. The defensible target is a **representative spoken core**, checked against a real British conversation corpus and supplemented with the situations a UK visitor is likely to encounter.
+
+For editorial prioritisation, assess each candidate on:
+
+- Frequency in informal spoken British English.
+- Dispersion: whether it appears across many speakers and conversations, rather than in one narrow topic.
+- Practical value in ordinary conversation.
+- Value to a Turkish learner: useful meanings, common patterns and likely communication needs.
+
+Do not invent exact corpus ranks or describe a hand-curated list as the exact “top 1,000” unless the underlying ranked source data has been checked.
+
+## Content architecture
+
+### Word cards
+
+- Prefer one lexical item per card.
+- Put multi-word expressions such as **instead of**, **according to** and **in case** in the daily-expression section, not among single-word entries.
+- Include important senses, common grammatical patterns and prepositions where they change meaning.
+- Distinguish meanings that Turkish learners often confuse.
+- Use British spelling consistently where there is a UK/US difference (for example, *colour, favourite, organised*).
+- Keep examples complete, idiomatic and plausible in everyday speech.
+
+### Verb and phrasal-verb cards
+
+- Show the construction, not just a Turkish gloss: for example, **insist on + noun / -ing**.
+- Explain separability and object placement where relevant.
+- Include common particles and prepositions with their distinct meanings.
+- Do not label every verb-plus-preposition combination as a phrasal verb; classify it accurately.
+
+### Daily expressions and sentences
+
+- Prioritise natural conversational chunks: greetings, responses, polite requests, clarification, agreement, disagreement, reassurance and everyday reactions.
+- Add UK visitor scenarios without allowing travel vocabulary to crowd out ordinary conversation.
+- Keep the 13 tense filters separate from non-tense expressions. Expressions such as *even if* or *in case* are structures, not tenses.
+- Use level and topic labels only when they help the learner choose appropriate practice.
+
+## Translation standard for Turkish
+
+Every translation must preserve the English sentence's:
+
+- subject and person;
+- tense and aspect;
+- positive, negative or question form;
+- modality, obligation, possibility and certainty;
+- object, time, place and other essential details;
+- tone and register (polite, neutral, informal or emphatic).
+
+Turkish should sound natural, not like word-for-word English. Do not add information that is absent from the English, omit important details, or reuse a generic translation for a different sentence. When a word has several common senses, explain the sense used in that particular example.
+
+## Quality assurance
+
+For every content release:
+
+1. Check that every card has a front, Turkish meaning, natural English example and faithful Turkish translation.
+2. Check for duplicate fronts and repeated examples.
+3. Check that multi-word expressions are in the correct section.
+4. Check British spelling and natural UK usage.
+5. Check all 13 tense groups for correct auxiliaries, word order, objects and time references.
+6. Check that all records are reachable through the existing filters and search.
+7. Run a JavaScript syntax check and verify the published cache version.
+8. Manually review translations in batches; automated checks cannot prove semantic accuracy.
+
+## Current audit snapshot
+
+- Word records: 1,109; all are now loaded rather than silently limiting the app to the first 1,000.
+- Verb and verb-pattern records: 547.
+- Sentence records: 1,266.
+- Daily-expression records: 312.
+- Duplicate English fronts: none within each of the four content collections at the last structural check.
+- Missing required fields: none at the last structural check.
+- The 13 tense filters remain intact: 50 examples in each group except Past Perfect Continuous, which has 30.
+- A first 280-example tense-content pass replaced mechanical or incomplete constructions with fuller contexts and corresponding Turkish translations.
+
+**Important remaining work:** the structural checks above do not mean every one of the 1,109 word meanings and 1,266 sentence translations has already received a full human bilingual review. The full frequency ranking also remains a separate verification task; until the ranked corpus data is checked item by item, the collection should be described as a source-informed core plus practical supplement, not an exact corpus-ranked top-1,000 list.
