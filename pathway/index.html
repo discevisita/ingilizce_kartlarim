@@ -83,14 +83,23 @@ function startPlacement(){
 }
 function finishPlacement(){
  let answered=0,correct=0;const areas={Dilbilgisi:{right:0,total:0},Kelime:{right:0,total:0},Okuma:{right:0,total:0}};
- placementItems.forEach((q,i)=>{const box=document.querySelector('[data-pq="'+i+'"]'),sel=box.querySelector(".option.selected");areas[q.area].total++;if(sel){answered++;if(Number(sel.dataset.panswer)===q.a){correct++;areas[q.area].right++;}}});
+ const answers=[];
+ placementItems.forEach((q,i)=>{
+  const box=document.querySelector('[data-pq="'+i+'"]'),sel=box.querySelector(".option.selected");
+  areas[q.area].total++;
+  const selectedIndex=sel?Number(sel.dataset.panswer):null;
+  if(sel){answered++;if(selectedIndex===q.a){correct++;areas[q.area].right++;}}
+  answers.push({number:i+1,area:q.area,question:q.q,options:q.o,selectedIndex,correctIndex:q.a,explanation:q.why});
+ });
  if(answered!==placementItems.length){$("placementResult").innerHTML='<p class="feedback">Lütfen tüm soruları yanıtla. Boş bırakılan soru: '+(placementItems.length-answered)+'</p>';return;}
  const pct=Math.round(correct/placementItems.length*100);
  const level=pct<40?"A1 tekrar ve pekiştirme":pct<67?"A1+ / A2 başlangıcı":pct<87?"A2 gelişim aşaması":"A2+ başlangıç";
- const report={date:new Date().toISOString(),score:pct,correct,total:placementItems.length,areas,indicativeLevel:level};
+ const report={date:new Date().toISOString(),score:pct,correct,total:placementItems.length,areas,indicativeLevel:level,answers};
  localStorage.setItem("pathway_placement_v1",JSON.stringify(report));
  $("placementQuestions").style.display="none";
- $("placementResult").innerHTML='<div class="example"><b>Sonuç: '+correct+' / '+placementItems.length+' · '+pct+'%</b><span>Ön değerlendirme: '+level+'</span></div><h3>Alan bazında sonuçlar</h3>'+Object.keys(areas).map(k=>'<div class="barline" style="margin:10px 0"><span>'+k+'</span><div class="track"><i style="width:'+(areas[k].total?areas[k].right/areas[k].total*100:0)+'%"></i></div><b>'+areas[k].right+'/'+areas[k].total+'</b></div>').join("")+'<p class="feedback">Bu sonuç yazma, konuşma ve dinleme becerilerini henüz ölçmez; bu nedenle resmî CEFR seviyesi değildir. Sonraki aşamada kısa yazma ve konuşma değerlendirmesiyle tamamlayacağız.</p><button class="btn ghost" id="retryPlacement">Sınavı yeniden çöz</button>';
+ const wrong=answers.filter(x=>x.selectedIndex!==x.correctIndex);
+ const wrongHtml=wrong.length?wrong.map(x=>'<div class="example" style="margin:10px 0"><div class="meta">SORU '+x.number+' · '+x.area+'</div><b>'+x.question+'</b><p style="color:var(--gold);margin:8px 0">Senin yanıtın: '+x.options[x.selectedIndex]+'</p><p style="color:var(--green);margin:8px 0">Doğru yanıt: '+x.options[x.correctIndex]+'</p><p class="meta">Açıklama: '+x.explanation+'</p></div>').join(""):'<p class="feedback">Tebrikler! Yanlış yanıtın yok.</p>';
+ $("placementResult").innerHTML='<div class="example"><b>Sonuç: '+correct+' / '+placementItems.length+' · '+pct+'%</b><span>Ön değerlendirme: '+level+'</span></div><h3>Alan bazında sonuçlar</h3>'+Object.keys(areas).map(k=>'<div class="barline" style="margin:10px 0"><span>'+k+'</span><div class="track"><i style="width:'+(areas[k].total?areas[k].right/areas[k].total*100:0)+'%"></i></div><b>'+areas[k].right+'/'+areas[k].total+'</b></div>').join("")+'<h3>Yanlışlarını incele ('+wrong.length+')</h3>'+wrongHtml+'<p class="feedback">Bu sonuç yazma, konuşma ve dinleme becerilerini henüz ölçmez; bu nedenle resmî CEFR seviyesi değildir.</p><button class="btn ghost" id="retryPlacement">Sınavı yeniden çöz</button>';
  $("retryPlacement").onclick=()=>{$("placementIntro").style.display="block";$("placementQuestions").style.display="none";$("placementResult").innerHTML="";};
 }
 $("placementQuestions").addEventListener("click",function(ev){const b=ev.target.closest("button[data-panswer]");if(!b)return;ev.preventDefault();const box=b.closest(".q");if(!box)return;box.querySelectorAll("button[data-panswer]").forEach(x=>{x.classList.remove("selected");x.setAttribute("aria-pressed","false");});b.classList.add("selected");b.setAttribute("aria-pressed","true");});
