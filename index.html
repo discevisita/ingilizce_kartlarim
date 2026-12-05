@@ -349,7 +349,18 @@ body.card-style-standard .example{
    startX=null;startY=null;
    if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)){suppressCardClickUntil=Date.now()+500;move(dx<0?1:-1)}
   },{passive:true});
-  setup();render();
+  try {
+   setup();
+   render();
+  } catch(error) {
+   const note=document.getElementById('note');
+   if(note) note.textContent='LEXIS açılış hatası: '+(error&&error.message?error.message:String(error));
+   console.error('LEXIS startup error',error);
+  }
+  window.addEventListener('error',event=>{
+   const note=document.getElementById('note');
+   if(note) note.textContent='LEXIS JavaScript hatası: '+(event.message||'Bilinmeyen hata');
+  });
   if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').catch(()=>{});}
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
