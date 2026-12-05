@@ -238,3 +238,13 @@ The first learning app now has four primary sections: 1,532 word/verb cards, 404
 - Checked the combined source collections for these 15 target words: none is missing; the spoken supplement has no duplicate fronts or incomplete required fields.
 - Refreshed the data script reference to v105 and the service-worker cache to v114. Repository-level source validation passed. A live iPhone/browser interaction test is still separate.
 - These are editorially selected high-utility additions, not claimed exact frequency ranks from BNC2014.
+
+### Subtitle-frequency vocabulary expansion — 5 December 2026
+
+- Added 100 previously absent single-word cards to the spoken vocabulary supplement. Selection was informed by the SUBTLEX-UK subtitle-frequency dataset, which contains 160,022 word types and provides frequency (Zipf), contextual-diversity (CD) and dominant part-of-speech information.
+- Candidates were sorted by subtitle frequency and contextual diversity, reduced to useful lexical headwords, checked against the app's existing word, verb, sentence and spoken-supplement fronts, and selected from the high-frequency portion. This is a curated selection from the ranked source, not a claim that the 100 items are the corpus's literal top 100 words.
+- The new cards include natural examples and Turkish explanations/translations. British forms include **mum**, **centre** and **football**. Category labels were checked against the app's existing word filters; the pronoun **nobody** is assigned to the existing “other” filter so it remains visible.
+- Source dataset: SUBTLEX-UK, based on British television subtitles; van Heuven, W. J. B., Mandera, P., Keuleers, E. & Brysbaert, M. (2014), *A new and improved word frequency database for British English*, Quarterly Journal of Experimental Psychology, 67(6), 1176–1190. Dataset details and availability: https://journals.sagepub.com/doi/10.1080/17470218.2013.850521 and https://shiny.psychology.nottingham.ac.uk/lpzwjv/SUBTLEX-UK/.
+- Broader spoken-British-English reference: Spoken BNC2014, an 11.5-million-word corpus of informal UK conversations: https://corpora.lancs.ac.uk/bnc2014/.
+- Structural QA: 100 records, 100 unique fronts, zero overlap with existing fronts, and no missing front/meaning/example/translation/category fields. Data script reference refreshed to v106; service-worker cache refreshed to v115. Live iPhone/browser interaction remains to be tested.
+- The subtitle list is a frequency signal, not a guarantee that every word is equally useful in every film genre or conversation. Examples and Turkish explanations are independently authored; the source frequency table is not copied into the app.
