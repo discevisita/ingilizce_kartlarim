@@ -1,4 +1,4 @@
-window.DAILY_PATTERNS = [
+window.DAILY_PATTERNS=[
   {
     "front": "Would you mind...?",
     "meaning": "... yapmanızın sakıncası var mı?",
@@ -2461,7 +2461,7 @@ window.DAILY_PATTERNS = [
     "example": "Even if it rains, we'll still go for a walk.",
     "translation": "Yağmur yağsa bile yine de yürüyüşe çıkacağız.",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Bağlaçlar ve yapılar"
   },
   {
     "front": "Could I get a coffee, please?",
@@ -2493,7 +2493,7 @@ window.DAILY_PATTERNS = [
     "example": "Take a jumper in case it gets cold.",
     "translation": "Hava soğursa diye yanına bir kazak al.",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Bağlaçlar ve yapılar"
   },
   {
     "front": "I have a UK eVisa.",
