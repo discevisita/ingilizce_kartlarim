@@ -169,6 +169,8 @@ body.card-style-standard .example{
   }
   originalWords.forEach((c,i)=>{const target=sourceMap.words[i];if(target!==undefined)combined[target].category=categoryOf(c,'words',i)});
   originalVerbs.forEach((c,i)=>{const target=sourceMap.verbs[i];if(target!==undefined&&(combined[target].category==='other'||combined[target].category===undefined))combined[target].category=categoryOf(c,'verbs',i)});
+  // Bağlaç ve ünlem kartları ayrı filtre yerine Diğer kelimeler grubunda tutulur.
+  combined.forEach(c=>{if(['conjunction','interjection'].includes(c.category))c.category='other';});
   decks.words=combined;decks.verbs=[];
   // Sekme toplamlarını sabit yazmak yerine oluşturulan gerçek destelerden hesapla.
   const deckTabLabels={words:'1. Kelimeler',pronouns:'2. Zamirler ve Belirleyiciler',structures:'3. Cümle Kurma Yapıları',tenses:'4. Zamanlar',phrases:'5. İfadeler ve Kalıplar',sentences:'6. En Çok Kullanılan Cümleler'};
