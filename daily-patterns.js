@@ -1011,7 +1011,7 @@ window.DAILY_PATTERNS = [
     "front": "Where should I get off?",
     "meaning": "Nerede inmeliyim?",
     "example": "Where should I get off for the museum?",
-    "translation": "Müze için nerede inmeliyim?",
+    "translation": "Müzeye gitmek için hangi durakta inmeliyim?",
     "level": "A2",
     "topic": "Ulaşım ve şehir gezisi"
   },
@@ -2259,7 +2259,7 @@ window.DAILY_PATTERNS = [
     "front": "Here's my contact number.",
     "meaning": "İletişim numaram burada.",
     "example": "Here's my contact number in case you need to reach me.",
-    "translation": "Bana ulaşmanız gerekirse diye iletişim numaram burada.",
+    "translation": "Gerekirse bana ulaşabilmeniz için iletişim numaramı bırakıyorum.",
     "level": "A2",
     "topic": "Sorunlar ve acil durumlar"
   },
@@ -2506,8 +2506,8 @@ window.DAILY_PATTERNS = [
   {
     "front": "Here you are.",
     "meaning": "Buyurun; bir şeyi birine uzatırken veya teslim ederken kullanılan doğal ve yaygın bir ifadedir.",
-    "example": "Here's your coffee. Here you are.",
-    "translation": "Kahveniz. Buyurun.",
+    "example": "Of course. Here you are.",
+    "translation": "Elbette. Buyurun.",
     "level": "A2",
     "topic": "Restoran ve kafe"
   },
