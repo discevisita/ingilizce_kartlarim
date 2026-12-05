@@ -47,6 +47,7 @@ body.card-style-standard .example{
 <select id="categoryFilter" aria-label="Kelime türüne göre filtrele" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm kelime türleri</option><option value="noun">İsimler</option><option value="verb">Fiiller</option><option value="adjective">Sıfatlar</option><option value="adverb">Zarflar</option><option value="preposition">Edatlar</option><option value="phrasal">Phrasal verbs</option><option value="grammar">Dilbilgisi yapıları</option><option value="other">Diğer kelimeler</option></select>
 <select id="structureCategoryFilter" aria-label="Temel yapı kategorisini seç" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm temel yapılar</option><option>İstek ve tercihler</option><option>İhtiyaç ve zorunluluk</option><option>Yetenek ve olasılık</option><option>Rica ve teklifler</option><option>Plan ve kararlar</option><option>Alışkanlık ve deneyim</option><option>Fiilden sonra gelen yapılar</option><option>Düşünce ve iletişim</option></select>
 <select id="structureLevelFilter" aria-label="Temel yapı seviyesini seç" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm seviyeler</option><option value="A1">A1</option><option value="A2">A2</option><option value="B1">B1</option></select>
+<select id="pronounTypeFilter" aria-label="Zamir türünü seç" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm zamir türleri</option></select>
 <select id="dailyLevelFilter" aria-label="İfade ve kalıp seviyesini seç" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm seviyeler</option><option value="A2">A2</option><option value="B1">B1</option></select>
 <select id="phraseCategoryFilter" aria-label="İfade ve kalıp kategorisini seç" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm başlıklar</option><option value="Sohbet ve Günlük İletişim">Sohbet ve Günlük İletişim</option><option value="Rica ve Nezaket">Rica ve Nezaket</option><option value="Anlama ve İletişim">Anlama ve İletişim</option><option value="Fikirler ve Tepkiler">Fikirler ve Tepkiler</option><option value="Planlar ve Zaman">Planlar ve Zaman</option><option value="Seyahat ve Günlük İhtiyaçlar">Seyahat ve Günlük İhtiyaçlar</option><option value="Bağlaçlar ve Bağlayıcı Yapılar">Bağlaçlar ve Bağlayıcı Yapılar</option><option value="Sabit İfadeler ve Edat Kalıpları">Sabit İfadeler ve Edat Kalıpları</option><option value="Cümle Kurma Yapıları">Cümle Kurma Yapıları</option></select>
 
@@ -71,6 +72,7 @@ body.card-style-standard .example{
 <script src="./data.js?v=107"></script>
 <script src="./daily-patterns.js?v=21"></script>
 <script src="./basic-structures.js?v=1"></script>
+<script src="./pronoun-cards.js?v=1"></script>
 <script src="./tense-lessons.js?v=1"></script>
 <script>
 (function(){
@@ -121,6 +123,8 @@ body.card-style-standard .example{
   const phraseFrontSet=new Set(phraseCards.map(c=>normalize(c.front)));
   const structureCards=basicStructureCards.filter(c=>!phraseFrontSet.has(normalize(c.front))).map(c=>({...c,structureCategory:c.category,category:"Cümle Kurma Yapıları"}));
   phraseCards.push(...structureCards);
+  const pronounCards=(Array.isArray(window.PRONOUN_CARDS)?window.PRONOUN_CARDS:[]).map(c=>({...c,category:"Kişi Zamirleri ve İyelik"}));
+  phraseCards.push(...pronounCards);
   const phraseIndexByFront=new Map(phraseCards.map((c,i)=>[normalize(c.front),i]));
   const originalSentenceFronts=new Set(originalSentences.map(c=>normalize(c.front)));
   // Aynı ifade tam cümleler destesindeyse yalnızca ifade destesindeki kartı tut.
@@ -207,16 +211,19 @@ body.card-style-standard .example{
    [...new Set(dailyPhraseCards.map(c=>c.level).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'en')).forEach(level=>{const o=document.createElement('option');o.value=level;o.textContent=level;lv.appendChild(o)});
    pc.innerHTML='<option value="all">Tüm başlıklar</option>';
    phraseCategories.forEach(category=>{const o=document.createElement('option');o.value=category;o.textContent=category;pc.appendChild(o)});
-   const structureGroup=document.createElement('optgroup');structureGroup.label='Ayrı çalışma grubu';
-   const structureOption=document.createElement('option');structureOption.value='__structures';structureOption.textContent='Cümle Kurma Yapıları';structureGroup.appendChild(structureOption);pc.appendChild(structureGroup);
+   const structureGroup=document.createElement('optgroup');structureGroup.label='Ayrı çalışma grupları';
+   const structureOption=document.createElement('option');structureOption.value='__structures';structureOption.textContent='Cümle Kurma Yapıları';structureGroup.appendChild(structureOption);
+   const pronounOption=document.createElement('option');pronounOption.value='__pronouns';pronounOption.textContent='Kişi Zamirleri ve İyelik';structureGroup.appendChild(pronounOption);pc.appendChild(structureGroup);
    sc.innerHTML='<option value="all">Tüm yapı türleri</option>';
    [...new Set(structureCards.map(c=>c.structureCategory).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'tr')).forEach(category=>{const o=document.createElement('option');o.value=category;o.textContent=category;sc.appendChild(o)});
+   const pronounFilter=$('pronounTypeFilter');pronounFilter.innerHTML='<option value="all">Tüm zamir türleri</option>';
+   [...new Set(pronounCards.map(c=>c.pronounType).filter(Boolean))].forEach(category=>{const o=document.createElement('option');o.value=category;o.textContent=category;pronounFilter.appendChild(o)});
    cat.style.display=deck==='words'?'block':'none';q.style.display=deck==='words'?'block':'none';a.style.display=deck==='words'?'block':'none';sentenceTopicSelect.style.display=deck==='sentences'?'block':'none';sentenceTopicSelect.innerHTML='<option value="all">Tüm konular</option>';sentenceTopics.forEach(topic=>{const o=document.createElement('option');o.value=topic;o.textContent=topic;sentenceTopicSelect.appendChild(o)});sentenceTopicSelect.value='all';
    $('sentenceSearch').style.display=deck==='sentences'?'block':'none';$('sentenceSearch').value='';
    q.value='';cat.value='all';a.innerHTML='<option value="all">Tüm harfler (A–Z)</option>';
    const letters=[...new Set(decks.words.map(c=>norm((c.front||'').trim()).charAt(0).toUpperCase()).filter(ch=>/^[A-Z]$/.test(ch)))].sort();
    letters.forEach(ch=>{const o=document.createElement('option');o.value=ch;o.textContent=ch;a.appendChild(o)});
-   a.value='all';lv.value='all';pc.value='all';sc.value='all';sl.value='all';sc.style.display='none';sl.style.display='none';lv.style.display=deck==='phrases'?'block':'none';
+   a.value='all';lv.value='all';pc.value='all';sc.value='all';sl.value='all';$('pronounTypeFilter').value='all';$('pronounTypeFilter').style.display='none';sc.style.display='none';sl.style.display='none';lv.style.display=deck==='phrases'?'block':'none';
   }
   
   function renderTenseLesson(){
@@ -275,7 +282,11 @@ body.card-style-standard .example{
      const structureCategory=$('structureCategoryFilter').value,structureLevel=$('structureLevelFilter').value;
      return base.map((c,i)=>({c,i})).filter(x=>x.c.category==='Cümle Kurma Yapıları'&&(structureCategory==='all'||x.c.structureCategory===structureCategory)&&(structureLevel==='all'||x.c.level===structureLevel)).map(x=>x.i);
     }
-    return base.map((c,i)=>({c,i})).filter(x=>x.c.category!=='Cümle Kurma Yapıları'&&(category==='all'||x.c.category===category)&&(level==='all'||x.c.level===level)).map(x=>x.i);
+    if(category==='__pronouns'){
+     const pronounType=$('pronounTypeFilter').value;
+     return base.map((c,i)=>({c,i})).filter(x=>x.c.category==='Kişi Zamirleri ve İyelik'&&(pronounType==='all'||x.c.pronounType===pronounType)).map(x=>x.i);
+    }
+    return base.map((c,i)=>({c,i})).filter(x=>!['Cümle Kurma Yapıları','Kişi Zamirleri ve İyelik'].includes(x.c.category)&&(category==='all'||x.c.category===category)&&(level==='all'||x.c.level===level)).map(x=>x.i);
    }
    if(deck==='tenses'){const selected=$('tenseFilter').value;return base.map((c,i)=>({c,i})).filter(x=>selected==='all'||(x.c.meaning||'').split(' — ')[0]===selected).map(x=>x.i);}
    if(deck==='sentences'){const q=norm($('sentenceSearch').value.trim()),topic=$('sentenceTopicFilter').value;return base.map((c,i)=>({c,i})).filter(x=>(topic==='all'||sentenceTopic(x.c)===topic)&&(!q||norm([x.c.front,x.c.meaning,x.c.example,x.c.translation].join(' ')).includes(q))).map(x=>x.i);}
@@ -287,7 +298,7 @@ body.card-style-standard .example{
   $('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-deck]');if(!b)return;deck=b.dataset.deck;idx=0;document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('active',x===b));setup();render()});
   $('next').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();move(1)});$('prev').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();move(-1)});
   $('picker').addEventListener('change',()=>{idx=Number($('picker').value);render()});
-  $('tenseFilter').addEventListener('change',()=>{idx=0;render()});$('dailyLevelFilter').addEventListener('change',()=>{idx=0;render()});$('phraseCategoryFilter').addEventListener('change',()=>{idx=0;const structures=$('phraseCategoryFilter').value==='__structures';$('dailyLevelFilter').style.display=structures?'none':'block';$('structureCategoryFilter').style.display=structures?'block':'none';$('structureLevelFilter').style.display=structures?'block':'none';render()});$('structureCategoryFilter').addEventListener('change',()=>{idx=0;render()});$('structureLevelFilter').addEventListener('change',()=>{idx=0;render()});$('categoryFilter').addEventListener('change',()=>{idx=0;render()});$('cardSearch').addEventListener('input',()=>{idx=0;render()});$('alphaFilter').addEventListener('change',()=>{idx=0;render()});$('sentenceTopicFilter').addEventListener('change',()=>{idx=0;render()});$('sentenceSearch').addEventListener('input',()=>{idx=0;render()});
+  $('tenseFilter').addEventListener('change',()=>{idx=0;render()});$('dailyLevelFilter').addEventListener('change',()=>{idx=0;render()});$('phraseCategoryFilter').addEventListener('change',()=>{idx=0;const selected=$('phraseCategoryFilter').value,structures=selected==='__structures',pronouns=selected==='__pronouns';$('dailyLevelFilter').style.display=structures||pronouns?'none':'block';$('structureCategoryFilter').style.display=structures?'block':'none';$('structureLevelFilter').style.display=structures?'block':'none';$('pronounTypeFilter').style.display=pronouns?'block':'none';render()});$('structureCategoryFilter').addEventListener('change',()=>{idx=0;render()});$('structureLevelFilter').addEventListener('change',()=>{idx=0;render()});$('pronounTypeFilter').addEventListener('change',()=>{idx=0;render()});$('categoryFilter').addEventListener('change',()=>{idx=0;render()});$('cardSearch').addEventListener('input',()=>{idx=0;render()});$('alphaFilter').addEventListener('change',()=>{idx=0;render()});$('sentenceTopicFilter').addEventListener('change',()=>{idx=0;render()});$('sentenceSearch').addEventListener('input',()=>{idx=0;render()});
   let suppressCardClickUntil=0;
   $('card').addEventListener('click',e=>{
    if(Date.now()<suppressCardClickUntil)return;
