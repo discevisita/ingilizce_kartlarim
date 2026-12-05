@@ -152,3 +152,5 @@ The 546 records are not all phrasal verbs. Their meaning notes now identify the 
 ### Targeted UK border-control expansion — 5 December 2026
 
 Added seven practical A2 cards covering the purpose of the visit, length of stay, accommodation, travel companions, passport request, customs declaration and a natural hotel-accommodation answer. Examples include a family-travel response and a concise customs exchange. These additions fill core visitor-interview gaps without duplicating existing fronts.
+
+- Follow-up bilingual edit: clarified the Turkish instruction for asking where to get off, made the lost-contact-number response more natural, and replaced the repetitive “Here's your coffee. Here you are.” example with a natural handover exchange.
