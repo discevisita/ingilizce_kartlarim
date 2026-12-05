@@ -125,3 +125,7 @@ This review is being performed in controlled batches. Structural validation is n
 - The changes above are targeted semantic corrections, not a completed line-by-line human review of every record.
 - Remaining work: review all remaining word senses and collocations; distinguish lexical verbs from phrasal verbs and verb-preposition patterns; check every sentence translation for person, tense, polarity, modality and meaning; and review every daily expression for naturalness and register.
 - Corpus-frequency ranking is still not claimed. BNC2014 is the reference for contemporary British usage, but a frequency-ranked deck requires checking actual wordlist data and dispersion, not merely selecting plausible words.
+
+
+### Verb-deck classification
+The 546 records are not all phrasal verbs. Their meaning notes now identify the record type: basic verb, verb-particle/preposition pattern, verb-noun collocation, auxiliary/grammar structure, gerund/infinitive pattern, conjunction/preposition phrase, travel expression, or fixed conversational chunk. This prevents learners from treating every multi-word item as a phrasal verb.
