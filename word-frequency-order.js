@@ -1,4 +1,4 @@
-// Full ordering for the 1,736-card word deck.
+// Full ordering for the 1,760-card word deck.
 // Single-word cards: SUBTLEX-UK Zipf frequency, then contextual diversity.
 // Multi-word verb/pattern cards: frequency of the leading lexical verb; unmatched forms follow.
 // Source: SUBTLEX-UK (van Heuven et al., 2014), British TV subtitle corpus.
