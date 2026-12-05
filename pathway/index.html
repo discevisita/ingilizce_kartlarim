@@ -72,6 +72,66 @@ const placementItems=[
 ];
 const labels={grammar:"Dilbilgisi",vocabulary:"Kelime",reading:"Okuma",listening:"Dinleme",speaking:"Konuşma",writing:"Yazma"};
 const key="pathway_progress_v1";let progress={};try{progress=JSON.parse(localStorage.getItem(key)||"{}")}catch(e){}
+
+// Her alt konu için birbirinden bağımsız anlatım, kalıp ve örnekler.
+const topicDetails={
+"a1-01":[
+["I, you, we, they ile fiilin yalın hâli; he, she, it ile olumlu cümlede -s/-es kullanılır.","I / You / We / They + V1 · He / She / It + V-s",["I work in a bank. — Bir bankada çalışırım.","They live near the station. — İstasyonun yakınında yaşarlar."]],
+["Çoğu fiile -s, -ch/-sh/-ss/-x/-o ile bitenlere genellikle -es eklenir. Sessiz harf + y, -ies olur.","work → works · watch → watches · study → studies",["She watches TV after dinner. — Akşam yemeğinden sonra televizyon izler.","He studies English every day. — Her gün İngilizce çalışır."]],
+["Olumsuzda don't/doesn't, soruda do/does kullanılır. Does geldiğinde ana fiil -s almaz.","Subject + don't/doesn't + V1 · Do/Does + subject + V1?",["He doesn't like tea. — Çayı sevmez.","Does your sister work here? — Kız kardeşin burada mı çalışıyor?"]]
+],
+"a1-02":[
+["am, is, are özneye göre seçilir; eylem fiiline -ing eklenir. Yazım değişikliklerine dikkat et: make → making, run → running.","I am · He/She/It is · You/We/They are + V-ing",["I'm waiting for the bus. — Otobüsü bekliyorum.","They're having lunch. — Öğle yemeği yiyorlar."]],
+["Olumsuzda be + not, soruda be öznenin önüne gelir. Kısa cevaplarda da be korunur.","Subject + am/is/are + not + V-ing · Am/Is/Are + subject + V-ing?",["She isn't working today. — Bugün çalışmıyor.","Are you listening? — Dinliyor musun?"]],
+["Present Simple alışkanlıkları; Present Continuous şu anki veya geçici eylemleri anlatır. Usually ve now gibi zaman ifadeleri ipucu verir.","routine → Present Simple · happening now → Present Continuous",["I usually drive, but I'm walking today. — Genellikle araba kullanırım ama bugün yürüyorum.","He works in London, but he's staying in Leeds this week. — Londra'da çalışır ama bu hafta Leeds'te kalıyor."]]
+],
+"a1-03":[
+["I/he/she/it ile was; you/we/they ile were kullanılır. Geçmişteki durum, yer ve kimlik bildirilir.","I/He/She/It was · You/We/They were",["I was at home. — Evdeydim.","They were very happy. — Çok mutluydular."]],
+["Olumsuz yapmak için was not / were not kullanılır. Kısaltmaları wasn't ve weren't biçimindedir.","wasn't = was not · weren't = were not",["He wasn't ready. — Hazır değildi.","We weren't late. — Geç kalmamıştık."]],
+["Was/were soru başına geçer. Kısa cevapta özneyle uyumlu was veya were tekrarlanır.","Was/Were + subject ...? · Yes, I was. / No, they weren't.",["Was the hotel expensive? — Otel pahalı mıydı?","Were you tired after the flight? — Uçuştan sonra yorgun muydun?"]]
+],
+"a1-04":[
+["Düzenli fiillerin çoğu -ed alır. Fiilin son harfine göre yazım değişebilir: live → lived, study → studied.","Subject + regular verb-ed",["We visited the museum. — Müzeyi ziyaret ettik.","She studied last night. — Dün gece ders çalıştı."]],
+["Düzensiz fiillerin ikinci hâli ayrı öğrenilir; tek bir -ed kuralı yoktur. go/went, see/saw, buy/bought gibi sık fiilleri kalıp içinde öğren.","V1 → V2 · go → went · see → saw · buy → bought",["I went to the airport. — Havaalanına gittim.","He bought a new phone. — Yeni bir telefon aldı."]],
+["Olumsuz ve soru cümlelerinde did kullanılır; bu nedenle ana fiil V1'e döner.","didn't + V1 · Did + subject + V1?",["She didn't call me. — Beni aramadı.","Did you enjoy the trip? — Yolculuktan keyif aldın mı?"]]
+],
+"a2-01":[
+["Plan ve niyetlerde özneye göre am/is/are + going to + fiilin yalın hâli kullanılır.","Subject + am/is/are + going to + V1",["I'm going to book a room. — Bir oda ayırtacağım.","They're going to visit us. — Bizi ziyaret edecekler."]],
+["Olumsuzda be + not kullanılır; soruda am/is/are öznenin önüne gelir. Going to'dan sonra fiil yalın kalır.","am not/isn't/aren't going to + V1 · Am/Is/Are + subject + going to + V1?",["We aren't going to drive. — Araba kullanmayacağız.","Is he going to apply for a visa? — Vizeye başvuracak mı?"]],
+["Be going to önceden oluşmuş plan ve görünen kanıta dayalı tahminlerde; will ise anlık karar ve genel tahminlerde sık kullanılır.","plan/evidence → be going to · instant decision → will",["I've bought the tickets. I'm going to fly on Friday. — Biletleri aldım. Cuma uçacağım.","The phone is ringing. I'll answer it. — Telefon çalıyor. Ben açarım."]]
+],
+"a2-02":[
+["Tek heceli birçok sıfata -er eklenir. Sonu -e ise yalnız -r; kısa ünlü + ünsüz ise son harf çiftlenebilir.","small → smaller · nice → nicer · big → bigger",["This room is smaller. — Bu oda daha küçük.","The new road is wider than the old one. — Yeni yol eskisinden daha geniş."]],
+["Uzun sıfatların önüne more gelir. Sıfatın kendisi değişmeden kalır.","more + adjective + than",["This route is more convenient than the other one. — Bu rota diğerinden daha kullanışlı.","The second test was more difficult. — İkinci sınav daha zordu."]],
+["Karşılaştırılan ikinci unsurdan önce than gelir. Good → better, bad → worse biçimleri düzensizdir.","comparative + than · good → better · bad → worse",["My English is better than last year. — İngilizcem geçen yıldan daha iyi.","This seat is worse than that one. — Bu koltuk onunkinden daha kötü."]]
+],
+"a2-03":[
+["Sayılabilen isimlerin tekilinde a/an, çoğulunda -s/-es kullanılır. Uncountable isimler normalde çoğul yapılmaz.","a/an + singular countable · two + plural countable",["I'd like an apple. — Bir elma istiyorum.","We bought three bottles. — Üç şişe aldık."]],
+["Some çoğunlukla olumlu cümlelerde; any soru ve olumsuzlarda kullanılır. Teklif ve rica sorularında some görülebilir.","some + noun · any + noun",["There is some cheese. — Biraz peynir var.","Do you have any luggage? — Bagajınız var mı?"]],
+["Many sayılabilen çoğullarla, much sayılamayanlarla kullanılır. A lot of her ikisiyle de kullanılabilir.","many + plural · much + uncountable · a lot of + both",["How many days are you staying? — Kaç gün kalıyorsun?","We don't have much time. — Çok vaktimiz yok."]]
+],
+"a2-04":[
+["Can yetenek/izin; could geçmiş yetenek veya daha nazik rica anlatabilir. Modal fiilden sonra to'suz yalın fiil gelir.","can/could + V1",["Can you swim? — Yüzebilir misin?","Could you repeat that, please? — Lütfen tekrar edebilir misiniz?"]],
+["Should tavsiye veya beklenti bildirir. Olumsuz biçimi shouldn't; ardından fiilin yalın hâli gelir.","should/shouldn't + V1",["You should check your passport. — Pasaportunu kontrol etmelisin.","You shouldn't skip breakfast. — Kahvaltıyı atlamamalısın."]],
+["Must güçlü zorunluluk; mustn't yasak bildirir. Mustn't ile don't have to aynı anlama gelmez: biri yasak, diğeri zorunlu değil demektir.","must + V1 · mustn't + V1 · don't have to + V1",["You must wear a seat belt. — Emniyet kemeri takmalısın.","You mustn't use your phone here. — Burada telefon kullanmamalısın/yasak."]]
+],
+"a2p-01":[
+["Have/has + V3 kurulur. I/you/we/they ile have; he/she/it ile has kullanılır.","Subject + have/has + past participle (V3)",["I've lost my key. — Anahtarımı kaybettim.","She has finished the report. — Raporu bitirdi."]],
+["Ever soru cümlelerinde yaşam deneyimini sorar; never deneyimin hiç yaşanmadığını belirtir.","Have/Has + subject + ever + V3? · have/has never + V3",["Have you ever flown business class? — Hiç business class uçtun mu?","I've never tried this food. — Bu yemeği hiç denemedim."]],
+["Just çok kısa süre önce; already beklenenden önce/tamamlanmış; yet soru ve olumsuzlarda henüz anlamı verir.","have/has + just/already + V3 · yet (usually at end)",["We've just arrived. — Az önce vardık.","Has the taxi arrived yet? — Taksi henüz geldi mi?"]]
+],
+"a2p-02":[
+["Yesterday, last week, in 2020 ve ago gibi bitmiş zaman ifadeleri Past Simple gerektirir.","finished time + V2",["I saw him yesterday. — Onu dün gördüm.","They moved here in 2020. — 2020'de buraya taşındılar."]],
+["Ever, never ve so far gibi ifadeler bugüne uzanan deneyim veya dönemi anlatır; Present Perfect ile sık kullanılır.","Have/Has + ever/never/so far + V3",["Have you ever visited Spain? — Hiç İspanya'yı ziyaret ettin mi?","We've had three lessons so far. — Şimdiye kadar üç ders yaptık."]],
+["Zamanı belirli, bitmiş olayda Past Simple; zamanı belirtilmeyen deneyim veya bugünkü sonuçta Present Perfect seçilir.","when exactly? → Past Simple · experience/result → Present Perfect",["I lost my wallet yesterday. — Cüzdanımı dün kaybettim.","I've lost my wallet. — Cüzdanımı kaybettim (şu an bende değil)."]]
+],
+"b1-01":[
+["If bölümünde koşul Present Simple ile kurulur. Gelecek anlamı olsa da bu bölümde genellikle will kullanılmaz.","If + Present Simple, ...",["If I have time, ... — Vaktim olursa ...","If she doesn't feel well, ... — Kendini iyi hissetmezse ..."]],
+["Sonuç bölümünde çoğunlukla will + yalın fiil kullanılır. If cümlesi başta değilse virgül genellikle kullanılmaz.","..., will + V1",["If it rains, we'll take a taxi. — Yağmur yağarsa taksiye bineriz.","You'll miss the train if you don't hurry. — Acele etmezsen treni kaçırırsın."]],
+["If koşul ihtimalini, when ise gerçekleşmesi beklenen zamanı vurgular. Bu yapıda ikisinin ardından da Present Simple gelebilir.","if = if it happens · when = at the time it happens",["If I see Anna, I'll tell her. — Anna'yı görürsem ona söylerim.","When I arrive, I'll call you. — Vardığımda seni arayacağım."]]
+]
+};
+
 let topicFilter="all",activeLesson=null;
 const $=id=>document.getElementById(id);
 function save(){localStorage.setItem(key,JSON.stringify(progress))}
@@ -86,9 +146,10 @@ function openLesson(id){
  $("lessonDetail").classList.add("open");
  $("lessonDetail").innerHTML='<div class="detail-head"><span class="pill">'+l.level+' · '+l.minutes+' dk</span><button type="button" class="btn ghost" id="closeLesson">Kapat</button></div><div class="eyebrow">'+labels[l.category]+' · LESSON</div><h2>'+l.title+'</h2><p><b>Ders hedefi:</b> '+l.goal+'</p><h3>Konular</h3><div class="filters lesson-topic-filters" id="lessonTopicFilters">'+topicButtons+'</div><div id="lessonTopicContent"></div><div class="quiz"><h3>Ders sonu kontrolü</h3><p>Her soruda doğru seçeneği işaretle. Sonuç kaydedilir; dersi tamamlamak için en az %70 başarı gerekir.</p><div id="quizQuestions">'+l.quiz.map((q,i)=>'<div class="q" data-q="'+i+'"><p>'+(i+1)+'. '+q.q+'</p>'+q.opts.map((o,j)=>'<button type="button" class="option" data-answer="'+j+'">'+o+'</button>').join("")+'<div class="feedback" id="feedback'+i+'"></div></div>').join("")+'</div><button type="button" class="btn primary" id="checkQuiz">Yanıtları değerlendir</button><div id="quizResult" class="feedback"></div></div>';
  function showTopic(index){
-  const topic=l.topics[index];
+  const topic=l.topics[index], detail=topicDetails[l.id]?.[index];
   $("lessonTopicFilters").querySelectorAll("[data-lesson-topic]").forEach(x=>x.classList.toggle("active",Number(x.dataset.lessonTopic)===index));
-  $("lessonTopicContent").innerHTML='<div class="example"><div class="eyebrow">KONU '+(index+1)+' / '+l.topics.length+'</div><h3>'+topic+'</h3><p>'+l.explain+'</p><b class="formula">'+l.formula+'</b></div><h3>Örnek cümleler</h3>'+l.examples.map(e=>'<div class="example"><b>'+e[0]+'</b><span>'+e[1]+'</span></div>').join("");
+  if(!detail){$("lessonTopicContent").innerHTML='<p class="feedback">Bu konu için içerik hazırlanıyor.</p>';return;}
+  $("lessonTopicContent").innerHTML='<div class="example"><div class="eyebrow">KONU '+(index+1)+' / '+l.topics.length+'</div><h3>'+topic+'</h3><p>'+detail[0]+'</p><b class="formula">'+detail[1]+'</b></div><h3>Örnek cümleler</h3>'+detail[2].map(e=>'<div class="example"><b>'+e.split(" — ")[0]+'</b><span>'+e.split(" — ").slice(1).join(" — ")+'</span></div>').join("");
  }
  showTopic(0);
  $("lessonDetail").scrollIntoView({behavior:"smooth",block:"start"});
@@ -131,6 +192,6 @@ $("startPlacement").onclick=startPlacement;
 $("courseGrid").addEventListener("click",e=>{const b=e.target.closest("[data-open]");if(b)openLesson(b.dataset.open)});
 
 $("lessonDetail").addEventListener("click",e=>{const b=e.target.closest("[data-answer]");if(!b)return;const box=b.closest(".q");box.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));b.classList.add("selected")});
-renderTopicFilters();renderCourses();
+renderCourses();
 </script>
 </body></html>
