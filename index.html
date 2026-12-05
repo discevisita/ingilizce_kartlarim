@@ -16,7 +16,7 @@
  <select id="voiceFilter" aria-label="İngilizce aksanını seç" style="width:100%;margin:12px 0 4px"><option value="en-GB">Ses aksanı: Britanya İngilizcesi (UK)</option><option value="en-US">Ses aksanı: Amerikan İngilizcesi (US)</option></select>
 <div class="tabs" id="tabs"><button type="button" class="active" data-deck="words">1. Kelimeler</button><button type="button" data-deck="sentences">2. Cümleler</button></div>
 <div class="stats"><span id="counter">1 / 1.000</span><span id="learned">Öğrenilen: 0</span></div>
-<select id="categoryFilter" aria-label="Kelime türüne göre filtrele" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm kelime türleri</option><option value="noun">İsimler</option><option value="verb">Fiiller</option><option value="adjective">Sıfatlar</option><option value="adverb">Zarflar</option><option value="preposition">Edatlar</option><option value="phrasal">Phrasal verbs</option><option value="other">Diğer kelimeler</option></select>
+<select id="categoryFilter" aria-label="Kelime türüne göre filtrele" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm kelime türleri</option><option value="noun">İsimler</option><option value="verb">Fiiller</option><option value="adjective">Sıfatlar</option><option value="adverb">Zarflar</option><option value="preposition">Edatlar</option><option value="phrasal">Phrasal verbs</option><option value="grammar">Dilbilgisi yapıları</option><option value="other">Diğer kelimeler</option></select>
 <select id="dailyLevelFilter" aria-label="Günlük kalıp seviyesini seç" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm seviyeler</option><option value="A2">A2</option><option value="B1">B1 başlangıç</option></select>
 <select id="dailyTopicFilter" aria-label="Günlük kalıp konusunu seç" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm konular</option></select>
 <select id="tenseFilter" aria-label="Zamana göre filtrele" style="width:100%;margin:8px 0;display:none"><option value="all">Tüm zamanlar</option></select>
@@ -30,8 +30,8 @@
 
 <div class="note" id="note">İçerikler yükleniyor…</div>
 </main>
-<script src="./data.js?v=92"></script>
-<script src="./daily-patterns.js?v=12"></script>
+<script src="./data.js?v=93"></script>
+<script src="./daily-patterns.js?v=13"></script>
 <script>
 (function(){
  'use strict';
@@ -59,7 +59,7 @@
   const existingSentenceIndex=new Map(decks.sentences.map((c,i)=>[normalize(c.front),i]));
   dailyPhraseCards.forEach(c=>{const found=existingSentenceIndex.get(normalize(c.front));const daily={...c,meaning:'Günlük Kalıplar — '+c.meaning};if(found===undefined){existingSentenceIndex.set(normalize(c.front),decks.sentences.length);decks.sentences.push(daily)}else{decks.sentences[found]={...decks.sentences[found],...daily}}});
   function categoryOf(card,source,index){
-   if(['noun','verb','adjective','adverb','preposition','phrasal','other'].includes(card.category))return card.category;
+   if(['noun','verb','adjective','adverb','preposition','phrasal','grammar','other'].includes(card.category))return card.category;
    const key=normalize(card.front),parts=key.split(/\s+/);
    const speech=new Set(["would you mind...?","do you mind if...?","could you possibly...?","would you like to...?","shall we...?","why don't we...?","let me...","how about...?","what if...?","as far as i know","to be honest","it depends on","by the way","would it be possible to...?","could you tell me...?","i would appreciate it if..."]);
    const prep=new Set(["to","of","in","for","on","with","at","by","from","about","above","across","after","against","along","among","around","before","behind","below","beneath","beside","between","beyond","despite","down","during","except","inside","into","near","off","onto","opposite","outside","over","past","since","through","throughout","till","toward","towards","under","underneath","until","up","upon","via","within","without","as"]);
