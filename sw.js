@@ -1,5 +1,5 @@
-const CACHE='ik-pwa-v106';
-const FILES=['./','./index.html','./data.js?v=97','./daily-patterns.js?v=17','./basic-structures.js?v=1','./tense-lessons.js?v=1','./manifest.webmanifest'];
+const CACHE='ik-pwa-v107';
+const FILES=['./','./index.html','./data.js?v=98','./daily-patterns.js?v=17','./basic-structures.js?v=1','./tense-lessons.js?v=1','./manifest.webmanifest'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ik-pwa-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{if(event.request.method!=='GET'||new URL(event.request.url).origin!==self.location.origin)return;const u=new URL(event.request.url);const app=u.pathname.endsWith('/')||u.pathname.endsWith('/index.html')||u.pathname.endsWith('/data.js')||u.pathname.endsWith('/daily-patterns.js')||u.pathname.endsWith('/tense-lessons.js')||u.pathname.endsWith('/sw.js');if(app){event.respondWith(fetch(event.request,{cache:'no-store'}).then(r=>{if(r.ok){const c=r.clone();caches.open(CACHE).then(x=>x.put(event.request,c));}return r;}).catch(()=>caches.match(event.request).then(r=>r||Response.error())));return;}event.respondWith(caches.match(event.request).then(r=>r||fetch(event.request)));});
