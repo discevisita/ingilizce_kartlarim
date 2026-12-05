@@ -51,9 +51,16 @@
   }
   const dailyPhraseCards=Array.isArray(window.DAILY_PATTERNS)?window.DAILY_PATTERNS:[];
   const dailyPhraseFronts=new Set(dailyPhraseCards.map(c=>normalize(c.front)));
-  originalWords.forEach((c,i)=>addCard(c,'words',i));
-  // İfade ve kalıplar destesine taşınan yapılar kelime/fiil destesindeki tekrarları oluşturmaz.
+  // İfade kartı olarak ayrılan tek sözcüklü bağlayıcılar kelime destesinden çıkarılır.
+  originalWords.forEach((c,i)=>{if(!dailyPhraseFronts.has(normalize(c.front)))addCard(c,'words',i)});
+  // Aynı kalıplar fiil destesinden de çıkarılır; tek yerde, ifade destesine taşınır.
   originalVerbs.forEach((c,i)=>{if(!dailyPhraseFronts.has(normalize(c.front)))addCard(c,'verbs',i)});
+  // Önceki sürümdeki iki bölümlü sayaçları doğru eşlemek için eski kart sırası korunur.
+  const legacyDailyFronts=new Set(dailyPhraseCards.slice(0,321).map(c=>normalize(c.front)));
+  const legacyCombined=[],legacySeen=new Set();
+  [...originalWords,...originalVerbs.filter(c=>!legacyDailyFronts.has(normalize(c.front)))].forEach(c=>{
+   const key=normalize(c.front);if(!legacySeen.has(key)){legacySeen.add(key);legacyCombined.push(key);}
+  });
   const phraseCards=dailyPhraseCards.map(c=>({...c}));
   const phraseIndexByFront=new Map(phraseCards.map((c,i)=>[normalize(c.front),i]));
   const originalSentenceFronts=new Set(originalSentences.map(c=>normalize(c.front)));
@@ -96,7 +103,15 @@
    let current=null;try{current=JSON.parse(localStorage.getItem('ik-progress-three-section')||'null')}catch(e){}
    if(current&&Array.isArray(current.words)&&Array.isArray(current.sentences)&&Array.isArray(current.phrases))
     return {words:valid(current.words,decks.words.length),sentences:valid(current.sentences,decks.sentences.length),phrases:valid(current.phrases,decks.phrases.length)};
-   const migrated={words:[],sentences:[],phrases:[]},phraseDone=new Set(),sentenceDone=new Set();
+   const migrated={words:[],sentences:[],phrases:[]},wordDone=new Set(),phraseDone=new Set(),sentenceDone=new Set();
+   function migrateOldWordIndices(indices){
+    (Array.isArray(indices)?indices:[]).forEach(n=>{
+     if(!Number.isInteger(n)||n<0||n>=legacyCombined.length)return;
+     const key=legacyCombined[n];
+     if(phraseIndexByFront.has(key))phraseDone.add(phraseIndexByFront.get(key));
+     else if(combinedIndex.has(key))wordDone.add(combinedIndex.get(key));
+    });
+   }
    function migrateOldSentenceIndices(indices){
     (Array.isArray(indices)?indices:[]).forEach(n=>{
      if(!Number.isInteger(n)||n<0)return;
@@ -109,15 +124,17 @@
    }
    let two=null;try{two=JSON.parse(localStorage.getItem('ik-progress-two-section')||'null')}catch(e){}
    if(two&&Array.isArray(two.words)&&Array.isArray(two.sentences)){
-    migrated.words=valid(two.words,decks.words.length);migrateOldSentenceIndices(two.sentences);
+    migrateOldWordIndices(two.words);migrateOldSentenceIndices(two.sentences);
    }else{
     let old={};try{old=JSON.parse(localStorage.getItem('ik-progress')||'{}')||{}}catch(e){}
     const mapped=new Set();
     (Array.isArray(old.words)?old.words:[]).forEach(n=>{if(Number.isInteger(n)&&sourceMap.words[n]!==undefined)mapped.add(sourceMap.words[n])});
     (Array.isArray(old.verbs)?old.verbs:[]).forEach(n=>{if(Number.isInteger(n)&&sourceMap.verbs[n]!==undefined)mapped.add(sourceMap.verbs[n])});
-    migrated.words=[...mapped];migrateOldSentenceIndices(old.sentences);
+    (Array.isArray(old.words)?old.words:[]).forEach(n=>{if(Number.isInteger(n)&&sourceMap.words[n]!==undefined)wordDone.add(sourceMap.words[n]);else if(Number.isInteger(n)&&originalWords[n]&&phraseIndexByFront.has(normalize(originalWords[n].front)))phraseDone.add(phraseIndexByFront.get(normalize(originalWords[n].front)))});
+    (Array.isArray(old.verbs)?old.verbs:[]).forEach(n=>{if(Number.isInteger(n)&&sourceMap.verbs[n]!==undefined)wordDone.add(sourceMap.verbs[n]);else if(Number.isInteger(n)&&originalVerbs[n]&&phraseIndexByFront.has(normalize(originalVerbs[n].front)))phraseDone.add(phraseIndexByFront.get(normalize(originalVerbs[n].front)))});
+    migrateOldSentenceIndices(old.sentences);
    }
-   migrated.sentences=[...sentenceDone];migrated.phrases=[...phraseDone];save(migrated);return migrated;
+   migrated.words=[...wordDone];migrated.sentences=[...sentenceDone];migrated.phrases=[...phraseDone];save(migrated);return migrated;
   }
   function save(p){try{localStorage.setItem('ik-progress-three-section',JSON.stringify({words:p.words||[],sentences:p.sentences||[],phrases:p.phrases||[]}))}catch(e){}}
   function norm(s){return String(s||'').toLocaleLowerCase('tr').replace(/ı/g,'i').normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
