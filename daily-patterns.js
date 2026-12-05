@@ -1,4 +1,4 @@
-window.DAILY_PATTERNS = [
+window.DAILY_PATTERNS =[
   {
     "front": "Would you mind...?",
     "meaning": "... yapmanızın sakıncası var mı?",
@@ -3382,5 +3382,122 @@ window.DAILY_PATTERNS = [
     "level": "B1",
     "topic": "Sohbet ve Günlük İletişim",
     "category": "Sohbet ve Günlük İletişim"
+  },
+  {
+    "front": "calm down",
+    "meaning": "Sakinleşmek; birini sakinleştirmek.",
+    "example": "Take a deep breath and calm down. Everything is going to be fine.",
+    "translation": "Derin bir nefes al ve sakinleş. Her şey yoluna girecek.",
+    "level": "A2",
+    "topic": "Duygular ve Tepkiler",
+    "category": "Duygular ve Tepkiler"
+  },
+  {
+    "front": "make it",
+    "meaning": "Yetişmek; gelebilmek; başarmak. Bağlama göre değişir.",
+    "example": "I won't be able to make it to dinner tonight.",
+    "translation": "Bu akşam yemeğe gelemeyeceğim.",
+    "level": "B1",
+    "topic": "Planlar ve Zaman",
+    "category": "Planlar ve Zaman"
+  },
+  {
+    "front": "let me know",
+    "meaning": "Bana haber ver; bildirmek.",
+    "example": "Let me know when you get home safely.",
+    "translation": "Eve sağ salim vardığında bana haber ver.",
+    "level": "A2",
+    "topic": "Sohbet ve Günlük İletişim",
+    "category": "Sohbet ve Günlük İletişim"
+  },
+  {
+    "front": "in the end",
+    "meaning": "Sonunda; nihayetinde (bir sürecin sonucu).",
+    "example": "We couldn't find a taxi, so we walked home in the end.",
+    "translation": "Taksi bulamadık, bu yüzden sonunda eve yürüdük.",
+    "level": "A2",
+    "topic": "Zaman ve Anlatım",
+    "category": "Zaman ve Anlatım"
+  },
+  {
+    "front": "at all",
+    "meaning": "Hiç; hiçbir şekilde. Özellikle olumsuz cümlelerde ve sorularda kullanılır.",
+    "example": "I don't understand this part at all.",
+    "translation": "Bu kısmı hiç anlamıyorum.",
+    "level": "A2",
+    "topic": "Anlama ve İletişim",
+    "category": "Anlama ve İletişim"
+  },
+  {
+    "front": "I feel like ...",
+    "meaning": "Canı ... istemek; ... yapmak istiyor gibi hissetmek. Ardından isim veya fiil-ing gelir.",
+    "example": "I feel like going for a walk. Do you want to come?",
+    "translation": "Canım yürüyüşe çıkmak istiyor. Sen de gelmek ister misin?",
+    "level": "B1",
+    "topic": "Duygular ve İstekler",
+    "category": "Duygular ve İstekler"
+  },
+  {
+    "front": "I can't stand ...",
+    "meaning": "Hiç tahammül edemem; katlanamamak. Ardından isim veya fiil-ing gelir.",
+    "example": "I can't stand waiting in long queues.",
+    "translation": "Uzun kuyruklarda beklemeye hiç tahammül edemem.",
+    "level": "B1",
+    "topic": "Duygular ve Tepkiler",
+    "category": "Duygular ve Tepkiler"
+  },
+  {
+    "front": "Not really.",
+    "meaning": "Pek sayılmaz; aslında hayır. Yumuşak ve doğal bir olumsuz cevap.",
+    "example": "Do you like horror films? Not really.",
+    "translation": "Korku filmlerini sever misin? Pek sayılmaz.",
+    "level": "A2",
+    "topic": "Kısa Cevaplar",
+    "category": "Kısa Cevaplar"
+  },
+  {
+    "front": "I suppose so.",
+    "meaning": "Sanırım öyle; herhalde. Tam emin olmadan kabul etmeyi anlatır.",
+    "example": "Is this the right platform? I suppose so.",
+    "translation": "Doğru peron burası mı? Sanırım öyle.",
+    "level": "B1",
+    "topic": "Kısa Cevaplar",
+    "category": "Kısa Cevaplar"
+  },
+  {
+    "front": "That's too bad.",
+    "meaning": "Bu çok kötü olmuş; üzücü. Kötü bir habere empatiyle tepki verir.",
+    "example": "You missed the last bus? That's too bad.",
+    "translation": "Son otobüsü mü kaçırdın? Çok kötü olmuş.",
+    "level": "A2",
+    "topic": "Duygular ve Tepkiler",
+    "category": "Duygular ve Tepkiler"
+  },
+  {
+    "front": "Guess what!",
+    "meaning": "Tahmin et bakalım! Heyecan verici bir haber vermeden önce kullanılır.",
+    "example": "Guess what! I've passed my driving test.",
+    "translation": "Tahmin et bakalım! Ehliyet sınavını geçtim.",
+    "level": "A2",
+    "topic": "Sohbet ve Günlük İletişim",
+    "category": "Sohbet ve Günlük İletişim"
+  },
+  {
+    "front": "What's going on?",
+    "meaning": "Neler oluyor?; ne oluyor? Durumu anlamak veya şaşkınlık belirtmek için.",
+    "example": "What's going on here? Why is everyone waiting?",
+    "translation": "Burada neler oluyor? Herkes neden bekliyor?",
+    "level": "A2",
+    "topic": "Anlama ve İletişim",
+    "category": "Anlama ve İletişim"
+  },
+  {
+    "front": "Are you sure?",
+    "meaning": "Emin misin?; emin misiniz?",
+    "example": "Are you sure this is the right train?",
+    "translation": "Bunun doğru tren olduğundan emin misin?",
+    "level": "A2",
+    "topic": "Anlama ve İletişim",
+    "category": "Anlama ve İletişim"
   }
 ];
