@@ -116,7 +116,7 @@ A model-assisted, record-by-record semantic pass has now been completed across a
 - 1,109 word cards: meanings, example fit, common multiple senses, register and selected British/US distinctions.
 - 546 verb and multi-word pattern cards: pattern meaning, required prepositions/particles, gerund/infinitive complements, example fit and Turkish equivalents.
 - 1,266 sentence cards: English/Turkish alignment, including person, tense/aspect, negation, modality, time references and omitted/added details.
-- 314 daily expressions: naturalness, politeness, register and travel-context fit.
+- 321 daily expressions: naturalness, politeness, register and travel-context fit.
 
 ### Corrections made
 - Replaced unrelated Turkish sample text in tense metadata with accurate, reusable explanations of each tense.
@@ -131,7 +131,7 @@ A model-assisted, record-by-record semantic pass has now been completed across a
 - Added **Here you are** as a natural A2 expression used when handing something to another person, with a restaurant/café example.
 
 ### Validation result
-- Counts: 1,109 words, 546 verb/pattern cards, 1,266 sentences and 314 daily expressions.
+- Counts: 1,109 words, 546 verb/pattern cards, 1,266 sentences and 321 daily expressions.
 - Exact duplicate card fronts: zero in each collection.
 - Missing required fields: zero in each collection.
 - All 13 tense groups are present; 50 examples in 12 groups and 30 in Past Perfect Continuous.
@@ -143,7 +143,7 @@ A model-assisted, record-by-record semantic pass has now been completed across a
 
 
 ### App runtime deck totals
-After cross-deck duplicate handling, the two visible tabs currently contain 1,541 word/verb cards and 1,578 sentence/expression cards. The latter includes 1,266 sentence records plus 314 daily-expression records, with two shared fronts merged.
+After cross-deck duplicate handling, the two visible tabs currently contain 1,541 word/verb cards and 1,578 sentence/expression cards. The latter includes 1,266 sentence records plus 321 daily-expression records, with two shared fronts merged.
 
 ### Verb-deck classification
 The 546 records are not all phrasal verbs. Their meaning notes now identify the record type: basic verb, verb-particle/preposition pattern, verb-noun collocation, auxiliary/grammar structure, gerund/infinitive pattern, conjunction/preposition phrase, travel expression, or fixed conversational chunk. This prevents learners from treating every multi-word item as a phrasal verb.
