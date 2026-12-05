@@ -92,13 +92,15 @@ body.phrase-style-preview .example{
   const originalSentenceFronts=new Set(originalSentences.map(c=>normalize(c.front)));
   // Aynı ifade tam cümleler destesindeyse yalnızca ifade destesindeki kartı tut.
   decks.sentences=originalSentences.filter(c=>!phraseIndexByFront.has(normalize(c.front)));
-  const sentenceIndexByFront=new Map(decks.sentences.map((c,i)=>[normalize(c.front),i]));
+  const legacySentenceCards=originalSentences.filter(c=>!phraseIndexByFront.has(normalize(c.front)));
   const legacyAppendedDaily=dailyPhraseCards.filter(c=>!originalSentenceFronts.has(normalize(c.front)));
   decks.phrases=phraseCards;
   decks.structures=basicStructureCards.map(c=>({...c}));
   const tenseNames=['Simple Present','Present Continuous','Simple Past','Past Continuous','Present Perfect','Present Perfect Continuous','Past Perfect','Past Perfect Continuous','Future Simple (will)','Be going to','Future Continuous','Future Perfect','Future Perfect Continuous'];
   decks.tenses=originalSentences.filter(c=>tenseNames.includes((c.meaning||'').split(' — ')[0]));
   decks.sentences=originalSentences.filter(c=>!tenseNames.includes((c.meaning||'').split(' — ')[0]));
+  const sentenceIndexByFront=new Map(decks.sentences.map((c,i)=>[normalize(c.front),i]));
+  const tenseIndexByFront=new Map(decks.tenses.map((c,i)=>[normalize(c.front),i]));
   function categoryOf(card,source,index){
    if(['noun','verb','adjective','adverb','preposition','phrasal','grammar','other'].includes(card.category))return card.category;
    const key=normalize(card.front),parts=key.split(/\s+/);
@@ -129,41 +131,31 @@ body.phrase-style-preview .example{
   const names=['Simple Present','Present Continuous','Simple Past','Past Continuous','Present Perfect','Present Perfect Continuous','Past Perfect','Past Perfect Continuous','Future Simple (will)','Be going to','Future Continuous','Future Perfect','Future Perfect Continuous'];
   const tr={'Simple Present':'Geniş Zaman','Present Continuous':'Şimdiki Zaman','Simple Past':'Geçmiş Zaman','Past Continuous':'Geçmişte Devam Eden Zaman','Present Perfect':'Geçmişin Bugünle Bağlantısı','Present Perfect Continuous':'Geçmişten Bugüne Süreklilik','Past Perfect':'Geçmişin Öncesi','Past Perfect Continuous':'Geçmişte Süreklilik','Future Simple (will)':'Gelecek Zaman (will)','Be going to':'Planlı Gelecek Zaman','Future Continuous':'Gelecekte Devam Eden Zaman','Future Perfect':'Gelecekte Tamamlanmış Zaman','Future Perfect Continuous':'Gelecekte Süreklilik'};
   function progress(){
+   const keys=['words','phrases','structures','tenses','sentences'];
    const valid=(a,max)=>Array.isArray(a)?a.filter(n=>Number.isInteger(n)&&n>=0&&n<max):[];
-   let current=null;try{current=JSON.parse(localStorage.getItem('ik-progress-three-section')||'null')}catch(e){}
-   if(current&&Array.isArray(current.words)&&Array.isArray(current.sentences)&&Array.isArray(current.phrases))
-    return {words:valid(current.words,decks.words.length),sentences:valid(current.sentences,decks.sentences.length),phrases:valid(current.phrases,decks.phrases.length)};
-   const migrated={words:[],sentences:[],phrases:[]},wordDone=new Set(),phraseDone=new Set(),sentenceDone=new Set();
-   function migrateOldWordIndices(indices){
-    (Array.isArray(indices)?indices:[]).forEach(n=>{
-     if(!Number.isInteger(n)||n<0||n>=legacyCombined.length)return;
-     const key=legacyCombined[n];
-     if(phraseIndexByFront.has(key))phraseDone.add(phraseIndexByFront.get(key));
-     else if(combinedIndex.has(key))wordDone.add(combinedIndex.get(key));
+   const sizes={words:decks.words.length,phrases:decks.phrases.length,structures:decks.structures.length,tenses:decks.tenses.length,sentences:decks.sentences.length};
+   let current=null;try{current=JSON.parse(localStorage.getItem('ik-progress-five-section')||'null')}catch(e){}
+   if(current&&keys.every(k=>Array.isArray(current[k])))return Object.fromEntries(keys.map(k=>[k,valid(current[k],sizes[k])]));
+   const done={words:new Set(),phrases:new Set(),structures:new Set(),tenses:new Set(),sentences:new Set()};
+   let prior=null;try{prior=JSON.parse(localStorage.getItem('ik-progress-three-section')||'null')}catch(e){}
+   const oldWordCards=combined;
+   if(prior){
+    (prior.words||[]).forEach(n=>{if(oldWordCards[n])done.words.add(n)});
+    (prior.phrases||[]).forEach(n=>{if(phraseCards[n])done.phrases.add(n)});
+    (prior.sentences||[]).forEach(n=>{
+     const card=legacySentenceCards[n];if(!card)return;const key=normalize(card.front);
+     if(tenseIndexByFront.has(key))done.tenses.add(tenseIndexByFront.get(key));
+     else if(sentenceIndexByFront.has(key))done.sentences.add(sentenceIndexByFront.get(key));
     });
-   }
-   function migrateOldSentenceIndices(indices){
-    (Array.isArray(indices)?indices:[]).forEach(n=>{
-     if(!Number.isInteger(n)||n<0)return;
-     const card=n<originalSentences.length?originalSentences[n]:legacyAppendedDaily[n-originalSentences.length];
-     if(!card)return;
-     const key=normalize(card.front);
-     if(phraseIndexByFront.has(key))phraseDone.add(phraseIndexByFront.get(key));
-     else if(sentenceIndexByFront.has(key))sentenceDone.add(sentenceIndexByFront.get(key));
-    });
-   }
-   let two=null;try{two=JSON.parse(localStorage.getItem('ik-progress-two-section')||'null')}catch(e){}
-   if(two&&Array.isArray(two.words)&&Array.isArray(two.sentences)){
-    migrateOldWordIndices(two.words);migrateOldSentenceIndices(two.sentences);
    }else{
     let old={};try{old=JSON.parse(localStorage.getItem('ik-progress')||'{}')||{}}catch(e){}
-    (Array.isArray(old.words)?old.words:[]).forEach(n=>{if(Number.isInteger(n)&&sourceMap.words[n]!==undefined)wordDone.add(sourceMap.words[n]);else if(Number.isInteger(n)&&originalWords[n]&&phraseIndexByFront.has(normalize(originalWords[n].front)))phraseDone.add(phraseIndexByFront.get(normalize(originalWords[n].front)))});
-    (Array.isArray(old.verbs)?old.verbs:[]).forEach(n=>{if(Number.isInteger(n)&&sourceMap.verbs[n]!==undefined)wordDone.add(sourceMap.verbs[n]);else if(Number.isInteger(n)&&originalVerbs[n]&&phraseIndexByFront.has(normalize(originalVerbs[n].front)))phraseDone.add(phraseIndexByFront.get(normalize(originalVerbs[n].front)))});
-    migrateOldSentenceIndices(old.sentences);
+    (old.words||[]).forEach(n=>{if(sourceMap.words[n]!==undefined)done.words.add(sourceMap.words[n])});
+    (old.verbs||[]).forEach(n=>{if(sourceMap.verbs[n]!==undefined)done.words.add(sourceMap.verbs[n])});
+    (old.sentences||[]).forEach(n=>{const c=originalSentences[n];if(!c)return;const key=normalize(c.front);if(tenseIndexByFront.has(key))done.tenses.add(tenseIndexByFront.get(key));else if(sentenceIndexByFront.has(key))done.sentences.add(sentenceIndexByFront.get(key));});
    }
-   migrated.words=[...wordDone];migrated.sentences=[...sentenceDone];migrated.phrases=[...phraseDone];save(migrated);return migrated;
+   const migrated=Object.fromEntries(keys.map(k=>[k,[...done[k]]]));save(migrated);return migrated;
   }
-  function save(p){try{localStorage.setItem('ik-progress-three-section',JSON.stringify({words:p.words||[],sentences:p.sentences||[],phrases:p.phrases||[]}))}catch(e){}}
+  function save(p){try{localStorage.setItem('ik-progress-five-section',JSON.stringify(p))}catch(e){}}
   function norm(s){return String(s||'').toLocaleLowerCase('tr').replace(/ı/g,'i').normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
   // Kelime kartları, fiil destesindeki aynı kelime yüzünden gizlenmez. İki deste ayrı çalışma hedefidir.
   function setup(){
