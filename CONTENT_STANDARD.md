@@ -7,7 +7,7 @@ Build the learning content around two complementary needs:
 1. **Everyday British English:** words, short expressions, discourse markers, common verb patterns and collocations that occur naturally in ordinary conversation in the UK.
 2. **English needed by a Turkish visitor to the UK:** airport and border control, transport, hotels, restaurants, cafés, shopping, directions, sightseeing, bookings, payments, complaints and asking for help.
 
-The app's existing two-tab structure, card behaviour and filters are product invariants. Content improvements must not remove or silently rename them.
+The app has three primary decks—Kelimeler, Cümleler, and İfade ve Kalıplar. Preserve the card behaviour and keep each content type in its correct deck.
 
 ## Evidence base
 
@@ -57,12 +57,19 @@ Do not invent exact corpus ranks or describe a hand-curated list as the exact �
 - Include common particles and prepositions with their distinct meanings.
 - Do not label every verb-plus-preposition combination as a phrasal verb; classify it accurately.
 
-### Daily expressions and sentences
+### Full-sentence cards
 
-- Prioritise natural conversational chunks: greetings, responses, polite requests, clarification, agreement, disagreement, reassurance and everyday reactions.
-- Add UK visitor scenarios without allowing travel vocabulary to crowd out ordinary conversation.
-- Keep the 13 tense filters separate from non-tense expressions. Expressions such as *even if* or *in case* are structures, not tenses.
-- Use level and topic labels only when they help the learner choose appropriate practice.
+- Keep complete, natural English sentences in the sentence deck, including all 13 tense groups and useful non-tense examples.
+- Do not move every sentence without a tense label into the expression deck. A sentence is still a sentence even when it contains a conjunction or a conversational phrase.
+- Remove only exact duplicate fronts when the same standalone expression is represented in the expression deck.
+
+### Expression and pattern cards
+
+- Keep standalone conjunctions, discourse markers, fixed expressions, polite chunks and reusable travel patterns in the separate expression deck.
+- Use eight filters: conversation and everyday communication; requests and politeness; understanding and communication; opinions and reactions; plans and time; travel and everyday needs; conjunctions and linking structures; fixed expressions and prepositional patterns.
+- Every expression card must include a Turkish meaning, a natural example sentence and a faithful Turkish translation.
+- Prioritise contemporary British usage and label formal or less conversational connectors clearly in the meaning note.
+- Do not duplicate expression fronts in the word/verb or full-sentence decks.
 
 ## Translation standard for Turkish
 
@@ -95,8 +102,8 @@ For every content release:
 - Word records: 1,131; all are now loaded rather than silently limiting the app to the first 1,000.
 - Verb and verb-pattern records: 546.
 - Sentence records: 1,266.
-- Daily-expression records: 321.
-- Duplicate English fronts: none within each of the four content collections at the last structural check.
+- Daily-expression records: 355, now displayed in a dedicated third deck.
+- Duplicate English fronts: none within the 355-card expression collection; exact overlaps are removed between the visible decks.
 - Missing required fields: none at the last structural check.
 - The 13 tense filters remain intact: 50 examples in each group except Past Perfect Continuous, which has 30.
 - A first 280-example tense-content pass replaced mechanical or incomplete constructions with fuller contexts and corresponding Turkish translations.
@@ -116,7 +123,7 @@ A model-assisted, record-by-record semantic pass has now been completed across a
 - 1,131 word cards: meanings, example fit, common multiple senses, register and selected British/US distinctions.
 - 546 verb and multi-word pattern cards: pattern meaning, required prepositions/particles, gerund/infinitive complements, example fit and Turkish equivalents.
 - 1,266 sentence cards: English/Turkish alignment, including person, tense/aspect, negation, modality, time references and omitted/added details.
-- 321 daily expressions: naturalness, politeness, register and travel-context fit.
+- 355 expression cards: the original 321 plus 34 additional examples, with naturalness, politeness, register and travel-context fit reviewed during the restructuring.
 
 ### Corrections made
 - Replaced unrelated Turkish sample text in tense metadata with accurate, reusable explanations of each tense.
@@ -131,7 +138,7 @@ A model-assisted, record-by-record semantic pass has now been completed across a
 - Added **Here you are** as a natural A2 expression used when handing something to another person, with a restaurant/café example.
 
 ### Validation result
-- Counts: 1,131 words, 546 verb/pattern cards, 1,266 sentences and 321 daily expressions.
+- Source counts: 1,131 word records, 546 verb/pattern records, 1,266 sentence records and 355 expression records.
 - Exact duplicate card fronts: zero in each collection.
 - Missing required fields: zero in each collection.
 - All 13 tense groups are present; 50 examples in 12 groups and 30 in Past Perfect Continuous.
@@ -143,7 +150,7 @@ A model-assisted, record-by-record semantic pass has now been completed across a
 
 
 ### App runtime deck totals
-After cross-deck duplicate handling, the two visible tabs currently contain 1,546 word/verb cards and 1,578 sentence/expression cards. The latter includes 1,266 sentence records plus 321 daily-expression records, with two shared fronts merged.
+After cross-deck duplicate handling, the three visible decks contain 1,532 word/verb cards, 1,264 full-sentence cards and 355 expression/pattern cards. Eight standalone conjunction words, 24 verb-pattern duplicates and two exact sentence fronts are excluded from the other decks. The expression deck has eight categories, each with at least 20 cards.
 
 ### Verb-deck classification
 The 546 records are not all phrasal verbs. Their meaning notes now identify the record type: basic verb, verb-particle/preposition pattern, verb-noun collocation, auxiliary/grammar structure, gerund/infinitive pattern, conjunction/preposition phrase, travel expression, or fixed conversational chunk. This prevents learners from treating every multi-word item as a phrasal verb.
@@ -161,6 +168,14 @@ Added seven practical A2 cards covering the purpose of the visit, length of stay
 Added 22 high-utility words and expressions to the word collection: mate, cheers, queue, loo, lift, flat, rubbish, brilliant, knackered, fancy, takeaway, chemist's, postcode, petrol, motorway, roundabout, lovely, anyway, maybe, stuff, pretty and properly. Entries include UK-specific usage/register notes where relevant and original English examples with Turkish translations. This is a practical British-English supplement, not a claim that these items occupy exact corpus frequency ranks.
 
 
-### Sentence and expression separation — 5 December 2026
+### Three-deck restructuring — 5 December 2026
 
-The default “Tüm cümleler” view now excludes records tagged as “Günlük Kalıplar”, preventing standalone expressions and conjunctions from appearing mixed into full-sentence tense practice. These records remain accessible through the separate “Günlük Kalıplar ve İfadeler” filter. “in case” and “even if” are classified under “Bağlaçlar ve yapılar”; “I mean” and “Fair enough” under “Günlük konuşma”.
+Added the primary “İfade ve Kalıplar” button and separated the expression library from full-sentence practice. The 355 expression cards are organised under eight filters, with 20–180 cards per category. The 34 new cards expand plans/time and conjunction/linking structures; every new card has a Turkish explanation, a natural example and a Turkish example translation.
+
+- The full-sentence deck retains complete non-tense sentences instead of misclassifying every record without a tense label as a daily expression.
+- Two exact fronts shared by the sentence and expression collections are shown only in the expression deck.
+- Eight single-word conjunctions and 24 overlapping verb/pattern fronts are removed from the word/verb deck when represented as expression cards.
+- Existing progress is migrated by card front when possible; the service-worker cache and data version are refreshed.
+- Structural checks: all 355 expression cards have required fields, no duplicate expression fronts, all eight categories have at least 20 cards, and the inline JavaScript syntax check passes.
+
+The app now has three primary decks: 1,532 word/verb cards, 1,264 full sentences and 355 expressions/patterns. This is a structural and content-organisation validation, not a native-speaker certification of every translation.
