@@ -76,7 +76,9 @@ function checkQuiz(l){let correct=0,answered=0;l.quiz.forEach((q,i)=>{const box=
 function startPlacement(){
  $("placementIntro").style.display="none";$("placementResult").innerHTML="";
  $("placementQuestions").style.display="block";
- $("placementQuestions").innerHTML=placementItems.map((q,i)=>'<div class="q" data-pq="'+i+'">'+(q.text?'<div class="meta" style="margin-bottom:8px">READ THE TEXT<br>'+q.text+'</div>':'')+'<p>'+(i+1)+'. '+q.q+'</p>'+q.o.map((o,j)=>'<button type="button" class="option" aria-pressed="false" data-panswer="'+j+'">'+o+'</button>').join("")+'</div>').join("")+'<button class="btn primary" id="submitPlacement">Sınavı bitir ve değerlendir</button>';
+ const passages=[...new Set(placementItems.filter(q=>q.text).map(q=>q.text))];
+ const readingBlock=passages.map((passage,i)=>'<div class="example" style="margin:12px 0 16px"><div class="eyebrow">READING TEXT '+(i+1)+'</div><p>'+passage+'</p></div>').join("");
+ $("placementQuestions").innerHTML=readingBlock+placementItems.map((q,i)=>'<div class="q" data-pq="'+i+'"><p>'+(i+1)+'. '+q.q+'</p>'+q.o.map((o,j)=>'<button type="button" class="option" aria-pressed="false" data-panswer="'+j+'">'+o+'</button>').join("")+'</div>').join("")+'<button class="btn primary" id="submitPlacement">Sınavı bitir ve değerlendir</button>';
  $("submitPlacement").onclick=finishPlacement;
 }
 function finishPlacement(){
