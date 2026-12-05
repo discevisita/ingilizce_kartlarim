@@ -211,21 +211,24 @@ body.card-style-standard .example{
    add('Dikkat edilmesi gereken nokta',lesson.note,'lesson-note');
    add('Karıştırılan zamanla farkı',lesson.contrast,'lesson-contrast');
   }
-  // Cümle konuları: İngilizce ve Türkçe alanlar birlikte taranır; daha özel seyahat bağlamları önce değerlendirilir.
+  // Cümle konuları: İngilizce sözcük sınırları ve Türkçe sözcük token'ları ayrı taranır.
   const sentenceTopics=['Havaalanı ve Uçuş','Konaklama ve Otel','Restoran ve Yiyecek','Ulaşım ve Yol Tarifi','Alışveriş ve Ödeme','İş ve Eğitim','Sağlık ve Acil Durum','Ev ve Aile','Seyahat ve Gezi','Dil Öğrenimi','Zaman ve Planlama','Günlük İletişim'];
   function sentenceTopic(card){
    const s=[card.front,card.meaning,card.example,card.translation].join(' ');
-   if(/\b(flight|airport|boarding|luggage|baggage|passport|passport control|security|gate|terminal|check-in|check in|departure|arrival|delayed|airline|plane|customs)\b|uçuş|havaalan|havaliman|pasaport|bagaj|uçağ|gümrük/i.test(s))return 'Havaalanı ve Uçuş';
-   if(/\b(hotel|room|reception|reservation|booking|booked|check-out|check-in|key card|accommodation|guest|single room|double room|breakfast included)\b|otel|konaklama|resepsiyon|rezervasyon|oda/i.test(s))return 'Konaklama ve Otel';
-   if(/\b(restaurant|menu|bill|dish|meal|breakfast|lunch|dinner|coffee|tea|food|drink|table|waiter|order|dessert|allergic|nuts|tip|pay separately|split the bill)\b|restoran|menü|hesap|yemek|kahvaltı|öğle|akşam|kahve|çay|masa|garson|sipariş|tatlı|alerji|bahşiş/i.test(s))return 'Restoran ve Yiyecek';
-   if(/\b(train|station|bus|taxi|underground|platform|street|road|turn left|turn right|straight|directions|map|walk|drive|ticket|stop|city centre|museum|nearby|distance)\b|tren|istasyon|otobüs|taksi|metro|peron|sokak|cadde|yol tarifi|yürü|bilet|durak|şehir merkezi|müze|yakın/i.test(s))return 'Ulaşım ve Yol Tarifi';
-   if(/\b(shop|shopping|buy|purchase|price|cost|cash|card|refund|receipt|discount|size|exchange|supermarket|groceries|pharmacy|wallet|jacket|scarf|expensive)\b|alışveriş|satın|fiyat|nakit|kartla|iade|fiş|indirim|beden|değişim|market|eczane|cüzdan|ceket|pahalı/i.test(s))return 'Alışveriş ve Ödeme';
-   if(/\b(work|office|job|manager|meeting|file|email|task|project|colleague|school|lesson|teacher|student|homework|course|study|exam|university)\b|iş|ofis|müdür|toplantı|dosya|e-posta|görev|proje|iş arkadaşı|okul|ders|öğretmen|öğrenci|ödev|kurs|sınav|üniversite/i.test(s))return 'İş ve Eğitim';
-   if(/\b(doctor|hospital|medicine|pain|ill|sick|emergency|pharmacy|allergy|allergic|injury|ambulance)\b|doktor|hastane|ilaç|ağrı|hasta|acil|alerji|yaralanma|ambulans/i.test(s))return 'Sağlık ve Acil Durum';
-   if(/\b(home|house|family|mother|father|parent|child|children|son|daughter|wife|husband|kitchen|bedroom|clean|cook|wake up|shower|garden)\b|ev|aile|anne|baba|ebeveyn|çocuk|oğul|kızım|eşim|mutfak|yatak odası|temizle|yemek pişir|uyan|duş|bahçe/i.test(s))return 'Ev ve Aile';
-   if(/\b(journey|trip|travel|holiday|suitcase|pack(ed)?|photo(s)?|sightseeing|visit this place|cinema|birthday party)\b|yolculuk|seyahat|gezi|tatil|bavul|valiz|fotoğraf|ziyaret|gez/i.test(s))return 'Seyahat ve Gezi';
-   if(/\b(pronunciation|pronounce|grammar|word|phrase|sentence|english|turkish|exercise|lesson|meaning|vocabulary)\b|telaffuz|okunuş|dilbilgisi|kelime|kalıp|cümle|ingilizce|türkçe|alıştırma|ders|anlam/i.test(s))return 'Dil Öğrenimi';
-   if(/\b(time|today|tomorrow|yesterday|tonight|weekend|schedule|plan|later|soon|early|late|appointment|on time|minute|hour|date|weather|calendar)\b|saat|bugün|yarın|dün|bu akşam|hafta sonu|program|plan|sonra|yakında|erken|geç|randevu|zaman|dakika|tarih|hava|takvim/i.test(s))return 'Zaman ve Planlama';
+   const tr=s.toLocaleLowerCase('tr');
+   const tokens=new Set(tr.match(/[a-zçğıöşü]+/g)||[]);
+   const hasTr=(...terms)=>terms.some(term=>term.includes(' ')?tr.includes(term):tokens.has(term));
+   if(/\b(flight|airport|boarding|luggage|baggage|passport|passport control|security|gate|terminal|check-in|check in|departure|arrival|delayed|airline|plane|customs)\b/i.test(s)||hasTr('uçuş','havaalanı','havalimanı','pasaport','bagaj','uçak','gümrük'))return 'Havaalanı ve Uçuş';
+   if(/\b(hotel|room|reception|reservation|booking|booked|check-out|check-in|key card|accommodation|guest|single room|double room|breakfast included)\b/i.test(s)||hasTr('otel','konaklama','resepsiyon','rezervasyon','oda'))return 'Konaklama ve Otel';
+   if(/\b(restaurant|menu|bill|dish|meal|breakfast|lunch|dinner|coffee|tea|food|drink|table|waiter|order|dessert|allergic|nuts|tip|pay separately|split the bill)\b/i.test(s)||hasTr('restoran','menü','hesap','yemek','kahvaltı','öğle','akşam','kahve','çay','masa','garson','sipariş','tatlı','alerji','bahşiş'))return 'Restoran ve Yiyecek';
+   if(/\b(train|station|bus|taxi|underground|platform|street|road|turn left|turn right|straight|directions|map|walk|drive|ticket|stop|city centre|museum|nearby|distance)\b/i.test(s)||hasTr('tren','istasyon','otobüs','taksi','metro','peron','sokak','cadde','yol','bilet','durak','müze','yakın'))return 'Ulaşım ve Yol Tarifi';
+   if(/\b(shop|shopping|buy|purchase|price|cost|cash|card|refund|receipt|discount|size|exchange|supermarket|groceries|pharmacy|wallet|jacket|scarf|expensive)\b/i.test(s)||hasTr('alışveriş','satın','fiyat','nakit','kart','iade','fiş','indirim','beden','değişim','market','eczane','cüzdan','ceket','pahalı'))return 'Alışveriş ve Ödeme';
+   if(/\b(work|office|job|manager|meeting|file|email|task|project|colleague|school|lesson|teacher|student|homework|course|study|exam|university)\b/i.test(s)||hasTr('iş','ofis','müdür','toplantı','dosya','görev','proje','okul','ders','öğretmen','öğrenci','ödev','kurs','sınav','üniversite'))return 'İş ve Eğitim';
+   if(/\b(doctor|hospital|medicine|pain|ill|sick|emergency|pharmacy|allergy|allergic|injury|ambulance)\b/i.test(s)||hasTr('doktor','hastane','ilaç','ağrı','hasta','acil','alerji','yaralanma','ambulans'))return 'Sağlık ve Acil Durum';
+   if(/\b(home|house|family|mother|father|parent|child|children|son|daughter|wife|husband|kitchen|bedroom|clean|cook|wake up|shower|garden)\b/i.test(s)||hasTr('ev','aile','anne','baba','ebeveyn','çocuk','oğul','kızım','eşim','mutfak','temizle','uyan','duş','bahçe'))return 'Ev ve Aile';
+   if(/\b(journey|trip|travel|holiday|suitcase|packed|packing|photos|photo|sightseeing|visit this place|cinema|birthday party)\b/i.test(s)||hasTr('yolculuk','seyahat','gezi','tatil','bavul','valiz','fotoğraf','ziyaret'))return 'Seyahat ve Gezi';
+   if(/\b(pronunciation|pronounce|grammar|word|phrase|sentence|english|turkish|exercise|lesson|meaning|vocabulary)\b/i.test(s)||hasTr('telaffuz','okunuş','dilbilgisi','kelime','kalıp','cümle','ingilizce','türkçe','alıştırma','anlam'))return 'Dil Öğrenimi';
+   if(/\b(time|today|tomorrow|yesterday|tonight|weekend|schedule|plan|later|soon|early|late|appointment|on time|minute|hour|date|weather|calendar)\b/i.test(s)||hasTr('saat','bugün','yarın','dün','hafta','program','plan','sonra','yakında','erken','geç','randevu','zaman','dakika','tarih','hava','takvim'))return 'Zaman ve Planlama';
    return 'Günlük İletişim';
   }
   function visibleCards(){
