@@ -209,3 +209,13 @@ The first learning app now has four primary sections: 1,532 word/verb cards, 404
 - Added live bilingual text search to the “En Çok Kullanılan Cümleler” section. Search checks the English front, Turkish meaning, English example and Turkish translation without modifying the underlying sentence records.
 - Added tense-lessons.js to the app and service-worker cache (v99).
 - Structural checks are separate from manual proofing; device-level interaction and voice playback still require a real browser/iPhone test.
+
+
+### Targeted tense audit and correction — 5 December 2026
+
+- Rechecked all 630 tense cards across the 13 tense/aspect filters (50 cards in 12 groups; 30 in Past Perfect Continuous).
+- Confirmed that every tense card's displayed front matches its English example, all required fields are present, and there are no duplicate English fronts within a tense group.
+- Corrected one genuine tense mismatch: the stative sentence “The kitchen smells wonderful” was in Present Continuous. Replaced it with a natural action in the same tense: “The chef is smelling the soup to check whether it needs more salt,” with a faithful Turkish translation.
+- Improved 49 pairs of third-person He/She examples across Present Perfect, Present Perfect Continuous, Past Perfect, Be going to and Future Continuous. Turkish does not mark grammatical gender, so identical translations hid whether the English subject was “he” or “she”. The translations now name Ahmet/Ayşe to make the subject distinction explicit and reduce duplicate-looking cards.
+- Refreshed the data script query version and service-worker cache to v100.
+- Automated structural checks passed after the edits. These checks verify structure and targeted consistency; they do not replace a full human bilingual review of all 630 translations or device-level testing.
