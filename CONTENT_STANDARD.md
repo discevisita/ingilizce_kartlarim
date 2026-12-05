@@ -229,3 +229,12 @@ The first learning app now has four primary sections: 1,532 word/verb cards, 404
 - Kept the grammatical target and Turkish translation aligned in each edited card; front and example remain identical.
 - Refreshed the data URL to v96 and service-worker cache to v101.
 - Remaining work: continue the same naturalness/variety/translation audit through the other tense groups, then perform a full bilingual pass. Automated checks do not establish native-speaker certification.
+
+### Spoken vocabulary expansion — 5 December 2026 (follow-up)
+
+- Strengthened the existing **prove**, **provide** and **protect** verb records with common constructions, more useful contextual examples and clearer Turkish explanations. These words were already present in the combined runtime word deck through the verb source and/or base word source; they were not added as duplicate cards.
+- Added 12 previously missing everyday verbs to the spoken supplement: **prevent, pretend, remind, survive, arrange, count, fit, press, push, reply, shut** and **worry**.
+- Each new card has a Turkish meaning/use note, a natural English example and a matching Turkish translation. Common patterns are explicitly noted where useful (for example, *prevent someone from doing*, *remind someone to do*, *count on*, *reply to* and *worry about*).
+- Checked the combined source collections for these 15 target words: none is missing; the spoken supplement has no duplicate fronts or incomplete required fields.
+- Refreshed the data script reference to v105 and the service-worker cache to v114. Repository-level source validation passed. A live iPhone/browser interaction test is still separate.
+- These are editorially selected high-utility additions, not claimed exact frequency ranks from BNC2014.
