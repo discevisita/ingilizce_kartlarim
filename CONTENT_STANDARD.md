@@ -95,7 +95,7 @@ For every content release:
 - Word records: 1,109; all are now loaded rather than silently limiting the app to the first 1,000.
 - Verb and verb-pattern records: 546.
 - Sentence records: 1,266.
-- Daily-expression records: 314.
+- Daily-expression records: 321.
 - Duplicate English fronts: none within each of the four content collections at the last structural check.
 - Missing required fields: none at the last structural check.
 - The 13 tense filters remain intact: 50 examples in each group except Past Perfect Continuous, which has 30.
@@ -105,7 +105,7 @@ For every content release:
 
 ## Pronunciation and accent setting
 
-The card audio defaults to British English (`en-GB`) to match the app's UK-learning focus. Learners can switch to American English (`en-US`) from the accent selector; the choice is saved on the device. Actual voice quality and available voice names depend on the voices installed and exposed by the learner's browser or iOS device. The app requests the selected locale, but cannot guarantee that every device provides the same native voice.
+The card audio is fixed to British English (`en-GB`) to match the app's UK-learning focus. There is no accent selector. Actual voice quality and available voice names depend on the voices installed and exposed by the learner's browser or iOS device. The app requests the British locale, but cannot guarantee that every device provides the same native voice.
 
 
 ## Semantic review log — 5 December 2026
@@ -147,3 +147,8 @@ After cross-deck duplicate handling, the two visible tabs currently contain 1,54
 
 ### Verb-deck classification
 The 546 records are not all phrasal verbs. Their meaning notes now identify the record type: basic verb, verb-particle/preposition pattern, verb-noun collocation, auxiliary/grammar structure, gerund/infinitive pattern, conjunction/preposition phrase, travel expression, or fixed conversational chunk. This prevents learners from treating every multi-word item as a phrasal verb.
+
+
+### Targeted UK border-control expansion — 5 December 2026
+
+Added seven practical A2 cards covering the purpose of the visit, length of stay, accommodation, travel companions, passport request, customs declaration and a natural hotel-accommodation answer. Examples include a family-travel response and a concise customs exchange. These additions fill core visitor-interview gaps without duplicating existing fronts.
