@@ -117,7 +117,7 @@ The card audio is fixed to British English (`en-GB`) to match the app's UK-learn
 
 ## Semantic review log — 5 December 2026
 
-A model-assisted, record-by-record semantic pass has now been completed across all four content collections. This is separate from structural validation and does not amount to certification by a professional human translator or a UK native-speaker panel.
+A model-assisted semantic review has been conducted across the four source collections (words, verbs/patterns, sentences and expressions). This is separate from structural validation and does not amount to certification by a professional human translator or a UK native-speaker panel.
 
 ### Scope reviewed
 - 1,131 word cards: meanings, example fit, common multiple senses, register and selected British/US distinctions.
