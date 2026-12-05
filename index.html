@@ -56,10 +56,11 @@
   // Aynı kalıplar fiil destesinden de çıkarılır; tek yerde, ifade destesine taşınır.
   originalVerbs.forEach((c,i)=>{if(!dailyPhraseFronts.has(normalize(c.front)))addCard(c,'verbs',i)});
   // Önceki sürümdeki iki bölümlü sayaçları doğru eşlemek için eski kart sırası korunur.
-  const legacyDailyFronts=new Set(dailyPhraseCards.slice(0,321).map(c=>normalize(c.front)));
+  const legacyNormalize=s=>String(s||'').trim().toLocaleLowerCase('en');
+  const legacyDailyFronts=new Set(dailyPhraseCards.slice(0,321).map(c=>legacyNormalize(c.front)));
   const legacyCombined=[],legacySeen=new Set();
-  [...originalWords,...originalVerbs.filter(c=>!legacyDailyFronts.has(normalize(c.front)))].forEach(c=>{
-   const key=normalize(c.front);if(!legacySeen.has(key)){legacySeen.add(key);legacyCombined.push(key);}
+  [...originalWords,...originalVerbs.filter(c=>!legacyDailyFronts.has(legacyNormalize(c.front)))].forEach(c=>{
+   const key=legacyNormalize(c.front);if(!legacySeen.has(key)){legacySeen.add(key);legacyCombined.push(key);}
   });
   const phraseCards=dailyPhraseCards.map(c=>({...c}));
   const phraseIndexByFront=new Map(phraseCards.map((c,i)=>[normalize(c.front),i]));
