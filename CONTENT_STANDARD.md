@@ -7,7 +7,7 @@ Build the learning content around two complementary needs:
 1. **Everyday British English:** words, short expressions, discourse markers, common verb patterns and collocations that occur naturally in ordinary conversation in the UK.
 2. **English needed by a Turkish visitor to the UK:** airport and border control, transport, hotels, restaurants, cafés, shopping, directions, sightseeing, bookings, payments, complaints and asking for help.
 
-The app has three primary decks—Kelimeler, Cümleler, and İfade ve Kalıplar. Preserve the card behaviour and keep each content type in its correct deck.
+The first learning app has five primary decks in this order: Kelimeler, İfade ve Kalıplar, Temel Yapılar, Zamanlar, Cümleler. Reading and Alıştırma/Test belong to the separate second practice app. Preserve card behaviour and keep each content type in its correct deck.
 
 ## Evidence base
 
@@ -57,6 +57,17 @@ Do not invent exact corpus ranks or describe a hand-curated list as the exact �
 - Include common particles and prepositions with their distinct meanings.
 - Do not label every verb-plus-preposition combination as a phrasal verb; classify it accurately.
 
+### Basic structure cards
+
+- Teach reusable sentence-building patterns in a dedicated deck, separate from standalone expressions and complete sentences.
+- Each card includes the pattern, a precise Turkish explanation, one natural British-English example, a faithful Turkish translation, CEFR level and category.
+- Avoid exact duplicate fronts across decks; where a phrase already exists as a standalone expression, do not repeat it as a structure card.
+
+### Tense cards
+
+- Keep the 13 tense/aspect groups in their own deck, separate from complete non-tense sentences.
+- Preserve tense filters and ensure the English example and Turkish translation match in person, time and aspect.
+
 ### Full-sentence cards
 
 - Keep complete, natural English sentences in the sentence deck, including all 13 tense groups and useful non-tense examples.
@@ -101,7 +112,7 @@ For every content release:
 
 - Word records: 1,131; all are now loaded rather than silently limiting the app to the first 1,000.
 - Verb and verb-pattern records: 546.
-- Sentence records: 1,266.
+- Source sentence records: 1,266.
 - Daily-expression records: 355, now displayed in a dedicated third deck.
 - Duplicate English fronts: none within the 355-card expression collection; exact overlaps are removed between the visible decks.
 - Missing required fields: none at the last structural check.
@@ -178,4 +189,16 @@ Added the primary “İfade ve Kalıplar” button and separated the expression 
 - Existing progress is migrated by card front when possible; the service-worker cache and data version are refreshed.
 - Structural checks: all 355 expression cards have required fields, no duplicate expression fronts, all eight categories have at least 20 cards, and the inline JavaScript syntax check passes.
 
-The app now has three primary decks: 1,532 word/verb cards, 1,264 full sentences and 355 expressions/patterns. This is a structural and content-organisation validation, not a native-speaker certification of every translation.
+The first learning app now has five primary decks: 1,532 word/verb cards, 355 expressions/patterns, 49 basic-structure cards, 630 tense cards and 634 complete non-tense sentence cards. Exact duplicate fronts are removed across the five visible decks. This is a structural and content-organisation validation, not a native-speaker certification of every translation.
+
+
+### Five-deck learning architecture — 5 December 2026
+
+- Ordered tabs: 1. Kelimeler; 2. İfade ve Kalıplar; 3. Temel Yapılar; 4. Zamanlar; 5. Cümleler.
+- The 1,266 source sentence records are split into 630 tense cards and 636 non-tense sentences; two exact expression overlaps are excluded from the visible sentence deck, leaving 634.
+- A first 52-card basic-structure set was added with eight categories and A1–B1 labels. Three exact fronts already represented in the expression deck are excluded at runtime, leaving 49 visible structure cards.
+- Visible counts: 1,532 words/verbs, 355 expressions, 49 structures, 630 tenses, 634 full sentences. Cross-deck exact-front check: zero overlaps.
+- The approved three-line back design (unboxed italic Turkish meaning; boxed standard-size English example; unboxed italic Turkish translation) is applied consistently across all five decks.
+- The first app retains the dark theme, 24 px front English text, 310 px card height, horizontal 3D flip, swipe navigation, previous/next controls, counters, learned counts, progress bar, deck filters and British English speech; it prefers the previously approved Lily voice when the device exposes it.
+- Progress is migrated from the previous three-deck storage where the original card fronts can be matched.
+- JavaScript syntax check passed; all referenced DOM IDs exist; service-worker cache is v97. Public iPhone runtime verification remains outstanding.
