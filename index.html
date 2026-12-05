@@ -110,19 +110,24 @@
   $('next').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();move(1)});$('prev').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();move(-1)});
   $('picker').addEventListener('change',()=>{idx=Number($('picker').value);render()});
   $('tenseFilter').addEventListener('change',()=>{const daily=$('tenseFilter').value==='daily-patterns';$('dailyLevelFilter').style.display=daily?'block':'none';$('dailyTopicFilter').style.display=daily?'block':'none';idx=0;render()});$('dailyLevelFilter').addEventListener('change',()=>{idx=0;render()});$('dailyTopicFilter').addEventListener('change',()=>{idx=0;render()});$('categoryFilter').addEventListener('change',()=>{idx=0;render()});$('cardSearch').addEventListener('input',()=>{idx=0;render()});$('alphaFilter').addEventListener('change',()=>{idx=0;render()});
+  let suppressCardClickUntil=0;
   $('card').addEventListener('click',e=>{
+   if(Date.now()<suppressCardClickUntil)return;
    if(e.target.closest('button,select,input,a'))return;
-   const rect=$('card').getBoundingClientRect();
-   const x=e.clientX-rect.left;
-   if(x<rect.width*0.25){move(-1);return;}
-   if(x>rect.width*0.75){move(1);return;}
    $('inner').classList.toggle('flip');
   });
   $('audio').addEventListener('click',e=>{e.stopPropagation();say($('front').textContent)});
   $('exampleAudio').addEventListener('click',e=>{e.stopPropagation();say($('example').textContent)});
   function mark(known){const p=progress();if(known&&!p[deck].includes(idx))p[deck].push(idx);if(!known)p[deck]=p[deck].filter(n=>n!==idx);save(p);move(1)}
   $('know').addEventListener('click',()=>mark(true));$('miss').addEventListener('click',()=>mark(false));
-  let startX=null;$('card').addEventListener('touchstart',e=>{startX=e.touches[0].clientX},{passive:true});$('card').addEventListener('touchend',e=>{if(startX===null)return;const dx=e.changedTouches[0].clientX-startX;startX=null;if(Math.abs(dx)>55)move(dx<0?1:-1)},{passive:true});
+  let startX=null,startY=null;
+  $('card').addEventListener('touchstart',e=>{startX=e.touches[0].clientX;startY=e.touches[0].clientY},{passive:true});
+  $('card').addEventListener('touchend',e=>{
+   if(startX===null||startY===null)return;
+   const dx=e.changedTouches[0].clientX-startX,dy=e.changedTouches[0].clientY-startY;
+   startX=null;startY=null;
+   if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)){suppressCardClickUntil=Date.now()+500;move(dx<0?1:-1)}
+  },{passive:true});
   $('tabs').querySelector('[data-deck="words"]').textContent='1. Kelimeler';
   $('tabs').querySelector('[data-deck="sentences"]').textContent='2. Cümleler';
   setup();render();
