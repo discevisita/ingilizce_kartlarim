@@ -1,11 +1,12 @@
-window.DAILY_PATTERNS=[
+window.DAILY_PATTERNS = [
   {
     "front": "Would you mind...?",
     "meaning": "... yapmanızın sakıncası var mı?",
     "example": "Would you mind opening the window?",
     "translation": "Pencereyi açmanızın sakıncası var mı?",
     "level": "A2",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "Do you mind if...?",
@@ -13,7 +14,8 @@ window.DAILY_PATTERNS=[
     "example": "Do you mind if I sit here?",
     "translation": "Buraya oturmamın sakıncası var mı?",
     "level": "A2",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "Could you possibly...?",
@@ -21,7 +23,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you possibly help me with my luggage?",
     "translation": "Acaba valizlerime yardım edebilir misiniz?",
     "level": "B1",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "Would you like to...?",
@@ -29,7 +32,8 @@ window.DAILY_PATTERNS=[
     "example": "Would you like to join us for dinner?",
     "translation": "Akşam yemeğinde bize katılmak ister misiniz?",
     "level": "A2",
-    "topic": "Fikir ve öneriler"
+    "topic": "Fikir ve öneriler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "Shall we...?",
@@ -37,7 +41,8 @@ window.DAILY_PATTERNS=[
     "example": "Shall we take a taxi?",
     "translation": "Taksiye binelim mi?",
     "level": "A2",
-    "topic": "Fikir ve öneriler"
+    "topic": "Fikir ve öneriler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "Why don't we...?",
@@ -45,7 +50,8 @@ window.DAILY_PATTERNS=[
     "example": "Why don't we visit the museum?",
     "translation": "Neden müzeyi ziyaret etmiyoruz?",
     "level": "A2",
-    "topic": "Fikir ve öneriler"
+    "topic": "Fikir ve öneriler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "Let me...",
@@ -53,7 +59,8 @@ window.DAILY_PATTERNS=[
     "example": "Let me check your reservation.",
     "translation": "Rezervasyonunuzu kontrol edeyim.",
     "level": "A2",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "How about...?",
@@ -61,7 +68,8 @@ window.DAILY_PATTERNS=[
     "example": "How about having lunch outside?",
     "translation": "Dışarıda öğle yemeği yemeye ne dersin?",
     "level": "A2",
-    "topic": "Fikir ve öneriler"
+    "topic": "Fikir ve öneriler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "What if...?",
@@ -69,7 +77,8 @@ window.DAILY_PATTERNS=[
     "example": "What if we miss the train?",
     "translation": "Ya treni kaçırırsak?",
     "level": "B1",
-    "topic": "Fikir ve öneriler"
+    "topic": "Fikir ve öneriler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "As far as I know",
@@ -77,7 +86,8 @@ window.DAILY_PATTERNS=[
     "example": "As far as I know, the museum is closed on Mondays.",
     "translation": "Bildiğim kadarıyla müze pazartesi günleri kapalı.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "To be honest",
@@ -85,7 +95,8 @@ window.DAILY_PATTERNS=[
     "example": "To be honest, I don't really like this hotel.",
     "translation": "Açıkçası bu oteli pek sevmiyorum.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "It depends on...",
@@ -93,7 +104,8 @@ window.DAILY_PATTERNS=[
     "example": "It depends on the weather.",
     "translation": "Hava durumuna bağlı.",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "By the way",
@@ -101,7 +113,8 @@ window.DAILY_PATTERNS=[
     "example": "By the way, what time is breakfast?",
     "translation": "Bu arada kahvaltı saat kaçta?",
     "level": "A2",
-    "topic": "Sohbet ve iletişim"
+    "topic": "Sohbet ve iletişim",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "Would it be possible to...?",
@@ -109,7 +122,8 @@ window.DAILY_PATTERNS=[
     "example": "Would it be possible to have a late check-out?",
     "translation": "Geç çıkış yapmamız mümkün olur mu?",
     "level": "B1",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "Could you tell me...?",
@@ -117,7 +131,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you tell me where the nearest station is?",
     "translation": "En yakın istasyonun nerede olduğunu söyleyebilir misiniz?",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "I would appreciate it if...",
@@ -125,7 +140,8 @@ window.DAILY_PATTERNS=[
     "example": "I would appreciate it if you could send me the details.",
     "translation": "Detayları bana gönderirseniz memnun olurum.",
     "level": "B1",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "How's it going?",
@@ -133,7 +149,8 @@ window.DAILY_PATTERNS=[
     "example": "Hi, Alex. How's it going?",
     "translation": "Merhaba Alex. Nasıl gidiyor?",
     "level": "A2",
-    "topic": "Sohbet ve iletişim"
+    "topic": "Sohbet ve iletişim",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "Long time no see.",
@@ -141,7 +158,8 @@ window.DAILY_PATTERNS=[
     "example": "Long time no see! How have you been?",
     "translation": "Uzun zamandır görüşmedik! Nasılsın?",
     "level": "A2",
-    "topic": "Sohbet ve iletişim"
+    "topic": "Sohbet ve iletişim",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "It's nice to meet you.",
@@ -149,7 +167,8 @@ window.DAILY_PATTERNS=[
     "example": "It's nice to meet you. I'm David.",
     "translation": "Tanıştığıma memnun oldum. Ben David.",
     "level": "A2",
-    "topic": "Sohbet ve iletişim"
+    "topic": "Sohbet ve iletişim",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "What brings you here?",
@@ -157,7 +176,8 @@ window.DAILY_PATTERNS=[
     "example": "What brings you to London?",
     "translation": "Sizi Londra'ya ne getirdi?",
     "level": "B1",
-    "topic": "Sohbet ve iletişim"
+    "topic": "Sohbet ve iletişim",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "Could you say that again, please?",
@@ -165,7 +185,8 @@ window.DAILY_PATTERNS=[
     "example": "Sorry, could you say that again, please?",
     "translation": "Üzgünüm, tekrar söyleyebilir misiniz, lütfen?",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "Could you speak more slowly?",
@@ -173,7 +194,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you speak more slowly? I'm still learning English.",
     "translation": "Daha yavaş konuşabilir misiniz? Hâlâ İngilizce öğreniyorum.",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "What does this mean?",
@@ -181,7 +203,8 @@ window.DAILY_PATTERNS=[
     "example": "What does this word mean?",
     "translation": "Bu kelime ne anlama geliyor?",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "I'm not sure I understand.",
@@ -189,7 +212,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm not sure I understand what you mean.",
     "translation": "Ne demek istediğinizi tam olarak anladığımdan emin değilim.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "I think so.",
@@ -197,7 +221,8 @@ window.DAILY_PATTERNS=[
     "example": "Is the café open? I think so.",
     "translation": "Kafe açık mı? Sanırım evet.",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "I don't think so.",
@@ -205,7 +230,8 @@ window.DAILY_PATTERNS=[
     "example": "Will it rain today? I don't think so.",
     "translation": "Bugün yağmur yağar mı? Sanırım yağmaz.",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "I'd rather...",
@@ -213,7 +239,8 @@ window.DAILY_PATTERNS=[
     "example": "I'd rather stay here and have a coffee.",
     "translation": "Burada kalıp kahve içmeyi tercih ederim.",
     "level": "A2",
-    "topic": "Fikir ve öneriler"
+    "topic": "Fikir ve öneriler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "I'm here on holiday.",
@@ -221,7 +248,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm here on holiday with my family.",
     "translation": "Ailemle tatil için buradayım.",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I'm staying for...",
@@ -229,7 +257,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm staying for a week.",
     "translation": "Bir hafta kalacağım.",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I have a return ticket.",
@@ -237,7 +266,8 @@ window.DAILY_PATTERNS=[
     "example": "Yes, I have a return ticket for Friday.",
     "translation": "Evet, cuma günü için dönüş biletim var.",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I have a reservation under the name...",
@@ -245,7 +275,8 @@ window.DAILY_PATTERNS=[
     "example": "I have a reservation under the name Yılmaz.",
     "translation": "Yılmaz adına rezervasyonum var.",
     "level": "A2",
-    "topic": "Otel"
+    "topic": "Otel",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is breakfast included?",
@@ -253,7 +284,8 @@ window.DAILY_PATTERNS=[
     "example": "Is breakfast included in the room rate?",
     "translation": "Kahvaltı oda ücretine dahil mi?",
     "level": "A2",
-    "topic": "Otel"
+    "topic": "Otel",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "What time is check-out?",
@@ -261,7 +293,8 @@ window.DAILY_PATTERNS=[
     "example": "What time is check-out tomorrow?",
     "translation": "Yarın çıkış saati kaçta?",
     "level": "A2",
-    "topic": "Otel"
+    "topic": "Otel",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "There seems to be a problem with...",
@@ -269,7 +302,8 @@ window.DAILY_PATTERNS=[
     "example": "There seems to be a problem with the air conditioning.",
     "translation": "Klima ile ilgili bir sorun var gibi görünüyor.",
     "level": "B1",
-    "topic": "Otel"
+    "topic": "Otel",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "A table for two, please.",
@@ -277,7 +311,8 @@ window.DAILY_PATTERNS=[
     "example": "Good evening. A table for two, please.",
     "translation": "İyi akşamlar. İki kişilik bir masa, lütfen.",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "What do you recommend?",
@@ -285,7 +320,8 @@ window.DAILY_PATTERNS=[
     "example": "What do you recommend for someone who doesn't eat meat?",
     "translation": "Et yemeyen birine ne tavsiye edersiniz?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we have the bill, please?",
@@ -293,7 +329,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we have the bill, please? We're ready to leave.",
     "translation": "Hesabı alabilir miyiz, lütfen? Artık kalkmaya hazırız.",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "How can I get to...?",
@@ -301,7 +338,8 @@ window.DAILY_PATTERNS=[
     "example": "How can I get to the city centre?",
     "translation": "Şehir merkezine nasıl gidebilirim?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is it within walking distance?",
@@ -309,7 +347,8 @@ window.DAILY_PATTERNS=[
     "example": "Is the museum within walking distance?",
     "translation": "Müze yürüme mesafesinde mi?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "How long does it usually take?",
@@ -317,7 +356,8 @@ window.DAILY_PATTERNS=[
     "example": "How long does it usually take to get to the airport?",
     "translation": "Havaalanına gitmek genellikle ne kadar sürer?",
     "level": "B1",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Can I pay by card?",
@@ -325,7 +365,8 @@ window.DAILY_PATTERNS=[
     "example": "Can I pay by card, or is it cash only?",
     "translation": "Kartla ödeyebilir miyim, yoksa sadece nakit mi?",
     "level": "A2",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Do you have this in a different size?",
@@ -333,7 +374,8 @@ window.DAILY_PATTERNS=[
     "example": "Do you have this in a larger size?",
     "translation": "Bunun daha büyük bir bedeni var mı?",
     "level": "A2",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I think there's been a mistake.",
@@ -341,7 +383,8 @@ window.DAILY_PATTERNS=[
     "example": "I think there's been a mistake with my booking.",
     "translation": "Sanırım rezervasyonumda bir yanlışlık oldu.",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "I'll get back to you.",
@@ -349,7 +392,8 @@ window.DAILY_PATTERNS=[
     "example": "I'll check the details and get back to you tomorrow.",
     "translation": "Detayları kontrol edip yarın size geri dönüş yapacağım.",
     "level": "B1",
-    "topic": "Sohbet ve iletişim"
+    "topic": "Sohbet ve iletişim",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "Could I...?",
@@ -357,7 +401,8 @@ window.DAILY_PATTERNS=[
     "example": "Could I use your phone for a moment?",
     "translation": "Telefonunuzu bir anlığına kullanabilir miyim?",
     "level": "A2",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "Can you show me...?",
@@ -365,7 +410,8 @@ window.DAILY_PATTERNS=[
     "example": "Can you show me how this works?",
     "translation": "Bunun nasıl çalıştığını bana gösterebilir misiniz?",
     "level": "A2",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "I'm sorry to bother you, but...",
@@ -373,7 +419,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm sorry to bother you, but could you help me?",
     "translation": "Rahatsız ettiğim için üzgünüm ama bana yardım edebilir misiniz?",
     "level": "B1",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "That's very kind of you.",
@@ -381,7 +428,8 @@ window.DAILY_PATTERNS=[
     "example": "That's very kind of you. Thank you for helping us.",
     "translation": "Çok naziksiniz. Bize yardım ettiğiniz için teşekkür ederim.",
     "level": "A2",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "I really appreciate it.",
@@ -389,7 +437,8 @@ window.DAILY_PATTERNS=[
     "example": "I really appreciate it. You've been very helpful.",
     "translation": "Gerçekten minnettarım. Çok yardımcı oldunuz.",
     "level": "B1",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "No problem at all.",
@@ -397,7 +446,8 @@ window.DAILY_PATTERNS=[
     "example": "No problem at all. I can wait.",
     "translation": "Hiç sorun değil. Bekleyebilirim.",
     "level": "A2",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "Never mind.",
@@ -405,7 +455,8 @@ window.DAILY_PATTERNS=[
     "example": "Never mind. I've found it now.",
     "translation": "Boş ver. Şimdi buldum.",
     "level": "A2",
-    "topic": "Günlük tepkiler"
+    "topic": "Günlük tepkiler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "That sounds like a good idea.",
@@ -413,7 +464,8 @@ window.DAILY_PATTERNS=[
     "example": "That sounds like a good idea. Let's do that.",
     "translation": "Kulağa iyi bir fikir gibi geliyor. Öyle yapalım.",
     "level": "A2",
-    "topic": "Günlük tepkiler"
+    "topic": "Günlük tepkiler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "Maybe some other time.",
@@ -421,7 +473,8 @@ window.DAILY_PATTERNS=[
     "example": "I can't make it tonight. Maybe some other time.",
     "translation": "Bu akşam gelemem. Belki başka zaman.",
     "level": "A2",
-    "topic": "Plan ve zaman"
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
   },
   {
     "front": "Are you free...?",
@@ -429,7 +482,8 @@ window.DAILY_PATTERNS=[
     "example": "Are you free this afternoon?",
     "translation": "Bu öğleden sonra müsait misin?",
     "level": "A2",
-    "topic": "Plan ve zaman"
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
   },
   {
     "front": "What are you up to...?",
@@ -437,7 +491,8 @@ window.DAILY_PATTERNS=[
     "example": "What are you up to this weekend?",
     "translation": "Bu hafta sonu ne yapıyorsun?",
     "level": "B1",
-    "topic": "Plan ve zaman"
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
   },
   {
     "front": "I'm looking forward to...",
@@ -445,7 +500,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm looking forward to seeing the city.",
     "translation": "Şehri görmeyi dört gözle bekliyorum.",
     "level": "B1",
-    "topic": "Plan ve zaman"
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
   },
   {
     "front": "It was nice talking to you.",
@@ -453,7 +509,8 @@ window.DAILY_PATTERNS=[
     "example": "It was nice talking to you. Enjoy the rest of your day.",
     "translation": "Sizinle konuşmak güzeldi. Gününüzün geri kalanının keyfini çıkarın.",
     "level": "B1",
-    "topic": "Sohbet ve iletişim"
+    "topic": "Sohbet ve iletişim",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "Have a safe trip.",
@@ -461,7 +518,8 @@ window.DAILY_PATTERNS=[
     "example": "Have a safe trip and see you soon.",
     "translation": "İyi yolculuklar, yakında görüşürüz.",
     "level": "A2",
-    "topic": "Sohbet ve iletişim"
+    "topic": "Sohbet ve iletişim",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "I'll be right back.",
@@ -469,7 +527,8 @@ window.DAILY_PATTERNS=[
     "example": "I'll be right back. I'm just going to get some water.",
     "translation": "Hemen döneceğim. Biraz su almaya gidiyorum.",
     "level": "A2",
-    "topic": "Günlük tepkiler"
+    "topic": "Günlük tepkiler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "I'm on my way.",
@@ -477,7 +536,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm on my way. I'll be there in ten minutes.",
     "translation": "Yoldayım. On dakika içinde orada olacağım.",
     "level": "A2",
-    "topic": "Plan ve zaman"
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
   },
   {
     "front": "Thanks for letting me know.",
@@ -485,7 +545,8 @@ window.DAILY_PATTERNS=[
     "example": "Thanks for letting me know about the change.",
     "translation": "Değişiklik hakkında bana haber verdiğiniz için teşekkürler.",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "I see what you mean.",
@@ -493,7 +554,8 @@ window.DAILY_PATTERNS=[
     "example": "I see what you mean, but there's another option.",
     "translation": "Ne demek istediğinizi anlıyorum ama başka bir seçenek var.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "Could you write it down?",
@@ -501,7 +563,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you write the address down for me?",
     "translation": "Adresi benim için yazabilir misiniz?",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "How do you pronounce this?",
@@ -509,7 +572,8 @@ window.DAILY_PATTERNS=[
     "example": "How do you pronounce this name?",
     "translation": "Bu isim nasıl telaffuz edilir?",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "Do you mean...?",
@@ -517,7 +581,8 @@ window.DAILY_PATTERNS=[
     "example": "Do you mean we need to book in advance?",
     "translation": "Önceden rezervasyon yapmamız gerektiğini mi söylüyorsunuz?",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "Let me make sure I understand.",
@@ -525,7 +590,8 @@ window.DAILY_PATTERNS=[
     "example": "Let me make sure I understand: breakfast is not included?",
     "translation": "Doğru anladığımdan emin olayım: kahvaltı dahil değil mi?",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "I didn't know that.",
@@ -533,7 +599,8 @@ window.DAILY_PATTERNS=[
     "example": "I didn't know that the museum was free.",
     "translation": "Müzenin ücretsiz olduğunu bilmiyordum.",
     "level": "A2",
-    "topic": "Günlük tepkiler"
+    "topic": "Günlük tepkiler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "That explains it.",
@@ -541,7 +608,8 @@ window.DAILY_PATTERNS=[
     "example": "The road is closed. That explains it.",
     "translation": "Yol kapalı. Demek nedeni buymuş.",
     "level": "B1",
-    "topic": "Günlük tepkiler"
+    "topic": "Günlük tepkiler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "I'm glad to hear that.",
@@ -549,7 +617,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm glad to hear that you enjoyed your stay.",
     "translation": "Konaklamanızdan keyif aldığınızı duyduğuma sevindim.",
     "level": "B1",
-    "topic": "Günlük tepkiler"
+    "topic": "Günlük tepkiler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "I hope everything goes well.",
@@ -557,7 +626,8 @@ window.DAILY_PATTERNS=[
     "example": "Good luck with your trip. I hope everything goes well.",
     "translation": "İyi yolculuklar. Umarım her şey yolunda gider.",
     "level": "A2",
-    "topic": "Günlük tepkiler"
+    "topic": "Günlük tepkiler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "Take care.",
@@ -565,7 +635,8 @@ window.DAILY_PATTERNS=[
     "example": "It was great seeing you. Take care!",
     "translation": "Seni görmek güzeldi. Kendine iyi bak!",
     "level": "A2",
-    "topic": "Sohbet ve iletişim"
+    "topic": "Sohbet ve iletişim",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "Sorry for the delay.",
@@ -573,7 +644,8 @@ window.DAILY_PATTERNS=[
     "example": "Sorry for the delay. The traffic was terrible.",
     "translation": "Gecikme için özür dilerim. Trafik çok kötüydü.",
     "level": "A2",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "There's no need to hurry.",
@@ -581,7 +653,8 @@ window.DAILY_PATTERNS=[
     "example": "There's no need to hurry. We have time.",
     "translation": "Acele etmeye gerek yok. Vaktimiz var.",
     "level": "B1",
-    "topic": "Günlük tepkiler"
+    "topic": "Günlük tepkiler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "I was wondering where...",
@@ -589,7 +662,8 @@ window.DAILY_PATTERNS=[
     "example": "I was wondering where the nearest pharmacy is.",
     "translation": "En yakın eczanenin nerede olduğunu merak ediyordum.",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Do you happen to know...?",
@@ -597,7 +671,8 @@ window.DAILY_PATTERNS=[
     "example": "Do you happen to know what time the museum closes?",
     "translation": "Acaba müzenin saat kaçta kapandığını biliyor musunuz?",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Where can I find...?",
@@ -605,7 +680,8 @@ window.DAILY_PATTERNS=[
     "example": "Where can I find a cash machine?",
     "translation": "Nerede ATM bulabilirim?",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Is there a ... nearby?",
@@ -613,7 +689,8 @@ window.DAILY_PATTERNS=[
     "example": "Is there a supermarket nearby?",
     "translation": "Yakınlarda bir süpermarket var mı?",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Could you recommend somewhere to...?",
@@ -621,7 +698,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you recommend somewhere to eat nearby?",
     "translation": "Yakınlarda yemek yiyebileceğimiz bir yer önerebilir misiniz?",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "I'd like to make a complaint.",
@@ -629,7 +707,8 @@ window.DAILY_PATTERNS=[
     "example": "I'd like to make a complaint about the noise.",
     "translation": "Gürültü hakkında şikâyette bulunmak istiyorum.",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could I speak to the manager?",
@@ -637,7 +716,8 @@ window.DAILY_PATTERNS=[
     "example": "Could I speak to the manager, please?",
     "translation": "Müdürle görüşebilir miyim, lütfen?",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "This isn't quite what I expected.",
@@ -645,7 +725,8 @@ window.DAILY_PATTERNS=[
     "example": "The room is nice, but this isn't quite what I expected.",
     "translation": "Oda güzel ama bu tam olarak beklediğim gibi değil.",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Would you mind checking again?",
@@ -653,7 +734,8 @@ window.DAILY_PATTERNS=[
     "example": "Would you mind checking the dates again?",
     "translation": "Tarihleri tekrar kontrol etmenizin sakıncası var mı?",
     "level": "B1",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "Could you keep an eye on...?",
@@ -661,7 +743,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you keep an eye on my bag for a moment?",
     "translation": "Bir anlığına çantama göz kulak olabilir misiniz?",
     "level": "B1",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "I'm just looking, thank you.",
@@ -669,7 +752,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm just looking, thank you. I'll ask if I need help.",
     "translation": "Sadece bakıyorum, teşekkürler. Yardıma ihtiyacım olursa sorarım.",
     "level": "A2",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could I try this on?",
@@ -677,7 +761,8 @@ window.DAILY_PATTERNS=[
     "example": "Could I try this jacket on?",
     "translation": "Bu ceketi deneyebilir miyim?",
     "level": "A2",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Do you have anything cheaper?",
@@ -685,7 +770,8 @@ window.DAILY_PATTERNS=[
     "example": "Do you have anything cheaper in this style?",
     "translation": "Bu modelde daha uygun fiyatlı bir şeyiniz var mı?",
     "level": "A2",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Would you be able to give me a refund?",
@@ -693,7 +779,8 @@ window.DAILY_PATTERNS=[
     "example": "Would you be able to give me a refund? The item is faulty.",
     "translation": "Para iadesi yapabilir misiniz? Ürün kusurlu.",
     "level": "B1",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I seem to have lost...",
@@ -701,7 +788,8 @@ window.DAILY_PATTERNS=[
     "example": "I seem to have lost my wallet.",
     "translation": "Galiba cüzdanımı kaybettim.",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "What should I do?",
@@ -709,7 +797,8 @@ window.DAILY_PATTERNS=[
     "example": "I've missed my train. What should I do?",
     "translation": "Trenimi kaçırdım. Ne yapmalıyım?",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Is there anything I can do?",
@@ -717,7 +806,8 @@ window.DAILY_PATTERNS=[
     "example": "Is there anything I can do to help?",
     "translation": "Yardım etmek için yapabileceğim bir şey var mı?",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "I didn't mean to...",
@@ -725,7 +815,8 @@ window.DAILY_PATTERNS=[
     "example": "I didn't mean to cause any trouble.",
     "translation": "Herhangi bir sorun çıkarmak istememiştim.",
     "level": "B1",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "Let me put it another way.",
@@ -733,7 +824,8 @@ window.DAILY_PATTERNS=[
     "example": "Let me put it another way. We need more time.",
     "translation": "Başka türlü ifade edeyim. Daha fazla zamana ihtiyacımız var.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "In other words,...",
@@ -741,7 +833,8 @@ window.DAILY_PATTERNS=[
     "example": "In other words, the ticket is valid for one day.",
     "translation": "Başka bir deyişle, bilet bir gün geçerli.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "The thing is...",
@@ -749,7 +842,8 @@ window.DAILY_PATTERNS=[
     "example": "The thing is, we don't have enough time.",
     "translation": "Şöyle ki, yeterince vaktimiz yok.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "As soon as possible",
@@ -757,7 +851,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you send the confirmation as soon as possible?",
     "translation": "Onayı mümkün olan en kısa sürede gönderebilir misiniz?",
     "level": "B1",
-    "topic": "Plan ve zaman"
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
   },
   {
     "front": "At the moment",
@@ -765,7 +860,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm busy at the moment. Can I call you later?",
     "translation": "Şu anda meşgulüm. Seni daha sonra arayabilir miyim?",
     "level": "A2",
-    "topic": "Plan ve zaman"
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
   },
   {
     "front": "So far, so good.",
@@ -773,7 +869,8 @@ window.DAILY_PATTERNS=[
     "example": "How's your trip? So far, so good.",
     "translation": "Gezin nasıl gidiyor? Şimdiye kadar her şey yolunda.",
     "level": "B1",
-    "topic": "Günlük tepkiler"
+    "topic": "Günlük tepkiler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "It doesn't matter.",
@@ -781,7 +878,8 @@ window.DAILY_PATTERNS=[
     "example": "Either day is fine. It doesn't matter to me.",
     "translation": "Her iki gün de uygun. Benim için fark etmez.",
     "level": "A2",
-    "topic": "Günlük tepkiler"
+    "topic": "Günlük tepkiler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "It makes sense.",
@@ -789,7 +887,8 @@ window.DAILY_PATTERNS=[
     "example": "Now I understand. It makes sense.",
     "translation": "Şimdi anladım. Mantıklı.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "I'm not used to...",
@@ -797,7 +896,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm not used to driving on the left.",
     "translation": "Soldan araba kullanmaya alışkın değilim.",
     "level": "B1",
-    "topic": "Günlük tepkiler"
+    "topic": "Günlük tepkiler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "I'm getting used to the local accent.",
@@ -805,7 +905,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm getting used to the local accent.",
     "translation": "Yerel aksana alışıyorum.",
     "level": "B1",
-    "topic": "Günlük tepkiler"
+    "topic": "Günlük tepkiler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "I have no idea.",
@@ -813,7 +914,8 @@ window.DAILY_PATTERNS=[
     "example": "I have no idea where the entrance is.",
     "translation": "Girişin nerede olduğu hakkında hiçbir fikrim yok.",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "From my point of view,...",
@@ -821,7 +923,8 @@ window.DAILY_PATTERNS=[
     "example": "From my point of view, this is the best option.",
     "translation": "Bana göre bu en iyi seçenek.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "I agree with you.",
@@ -829,7 +932,8 @@ window.DAILY_PATTERNS=[
     "example": "I agree with you. This is a better plan.",
     "translation": "Size katılıyorum. Bu daha iyi bir plan.",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "I'm not sure about that.",
@@ -837,7 +941,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm not sure about that. Let's check first.",
     "translation": "Bundan emin değilim. Önce kontrol edelim.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "You're absolutely right.",
@@ -845,7 +950,8 @@ window.DAILY_PATTERNS=[
     "example": "You're absolutely right. I didn't notice that.",
     "translation": "Kesinlikle haklısınız. Bunu fark etmemiştim.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "I see your point, but...",
@@ -853,7 +959,8 @@ window.DAILY_PATTERNS=[
     "example": "I see your point, but we have another option.",
     "translation": "Ne demek istediğinizi anlıyorum ama başka bir seçeneğimiz var.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "It might be better to...",
@@ -861,7 +968,8 @@ window.DAILY_PATTERNS=[
     "example": "It might be better to book a table in advance.",
     "translation": "Önceden masa ayırtmak daha iyi olabilir.",
     "level": "B1",
-    "topic": "Fikir ve öneriler"
+    "topic": "Fikir ve öneriler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "Why don't you...?",
@@ -869,7 +977,8 @@ window.DAILY_PATTERNS=[
     "example": "Why don't you ask at the information desk?",
     "translation": "Neden danışmaya sormuyorsun?",
     "level": "A2",
-    "topic": "Fikir ve öneriler"
+    "topic": "Fikir ve öneriler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "You could try...",
@@ -877,7 +986,8 @@ window.DAILY_PATTERNS=[
     "example": "You could try the bus. It's cheaper.",
     "translation": "Otobüsü deneyebilirsin. Daha ucuz.",
     "level": "A2",
-    "topic": "Fikir ve öneriler"
+    "topic": "Fikir ve öneriler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "If I were you,...",
@@ -885,7 +995,8 @@ window.DAILY_PATTERNS=[
     "example": "If I were you, I'd take a taxi.",
     "translation": "Senin yerinde olsam taksiye binerdim.",
     "level": "B1",
-    "topic": "Fikir ve öneriler"
+    "topic": "Fikir ve öneriler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "Make sure you...",
@@ -893,7 +1004,8 @@ window.DAILY_PATTERNS=[
     "example": "Make sure you keep your passport safe.",
     "translation": "Pasaportunu güvenli bir yerde tuttuğundan emin ol.",
     "level": "A2",
-    "topic": "Fikir ve öneriler"
+    "topic": "Fikir ve öneriler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "You'd better...",
@@ -901,7 +1013,8 @@ window.DAILY_PATTERNS=[
     "example": "You'd better leave now if you don't want to miss the train.",
     "translation": "Treni kaçırmak istemiyorsan şimdi çıksan iyi olur.",
     "level": "B1",
-    "topic": "Fikir ve öneriler"
+    "topic": "Fikir ve öneriler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "Could you give me a hand?",
@@ -909,7 +1022,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you give me a hand with these suitcases?",
     "translation": "Bu valizlerle bana yardım edebilir misiniz?",
     "level": "A2",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "Would you mind giving me a lift?",
@@ -917,7 +1031,8 @@ window.DAILY_PATTERNS=[
     "example": "Would you mind giving me a lift to the station?",
     "translation": "Beni istasyona arabayla bırakmanızın sakıncası var mı?",
     "level": "B1",
-    "topic": "Rica ve nezaket"
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
   },
   {
     "front": "Could you take a photo of us?",
@@ -925,7 +1040,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you take a photo of us in front of the castle?",
     "translation": "Kalenin önünde bizim fotoğrafımızı çekebilir misiniz?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Where does the tour start?",
@@ -933,7 +1049,8 @@ window.DAILY_PATTERNS=[
     "example": "Excuse me, where does the walking tour start?",
     "translation": "Affedersiniz, yürüyüş turu nerede başlıyor?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is there an audio guide?",
@@ -941,7 +1058,8 @@ window.DAILY_PATTERNS=[
     "example": "Is there an audio guide available in English?",
     "translation": "İngilizce sesli rehber var mı?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Do we need to book tickets in advance?",
@@ -949,7 +1067,8 @@ window.DAILY_PATTERNS=[
     "example": "Do we need to book tickets in advance for the exhibition?",
     "translation": "Sergi için biletleri önceden ayırtmamız gerekiyor mu?",
     "level": "B1",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you recommend a walking route?",
@@ -957,7 +1076,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you recommend a walking route around the old town?",
     "translation": "Eski şehir çevresinde bir yürüyüş güzergâhı önerebilir misiniz?",
     "level": "B1",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could I have a room with a view?",
@@ -965,7 +1085,8 @@ window.DAILY_PATTERNS=[
     "example": "Could I have a room with a view of the river?",
     "translation": "Nehir manzaralı bir oda alabilir miyim?",
     "level": "A2",
-    "topic": "Otel"
+    "topic": "Otel",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we have a quieter room?",
@@ -973,7 +1094,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we have a quieter room away from the lift?",
     "translation": "Asansörden uzakta daha sessiz bir oda alabilir miyiz?",
     "level": "B1",
-    "topic": "Otel"
+    "topic": "Otel",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you bring us some water?",
@@ -981,7 +1103,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you bring us some water, please?",
     "translation": "Bize biraz su getirebilir misiniz, lütfen?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you leave out the onions?",
@@ -989,7 +1112,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you leave out the onions, please?",
     "translation": "Soğanları koymayabilir misiniz, lütfen?",
     "level": "B1",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we have separate bills?",
@@ -997,7 +1121,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we have separate bills, please?",
     "translation": "Hesapları ayrı ayrı alabilir miyiz, lütfen?",
     "level": "B1",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Which bus should I take?",
@@ -1005,7 +1130,8 @@ window.DAILY_PATTERNS=[
     "example": "Which bus should I take to get to the station?",
     "translation": "İstasyona gitmek için hangi otobüse binmeliyim?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Where should I get off?",
@@ -1013,7 +1139,8 @@ window.DAILY_PATTERNS=[
     "example": "Where should I get off for the museum?",
     "translation": "Müzeye gitmek için hangi durakta inmeliyim?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "How often do the buses run?",
@@ -1021,7 +1148,8 @@ window.DAILY_PATTERNS=[
     "example": "How often do the buses run on Sundays?",
     "translation": "Pazar günleri otobüsler ne sıklıkla çalışıyor?",
     "level": "B1",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I have a quick question.",
@@ -1029,7 +1157,8 @@ window.DAILY_PATTERNS=[
     "example": "I have a quick question about our departure time.",
     "translation": "Kalkış saatimizle ilgili kısa bir sorum var.",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Could you confirm the booking by email?",
@@ -1037,7 +1166,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you confirm the booking by email, please?",
     "translation": "Rezervasyonu e-postayla teyit edebilir misiniz, lütfen?",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "I haven't received a confirmation email.",
@@ -1045,7 +1175,8 @@ window.DAILY_PATTERNS=[
     "example": "I haven't received a confirmation email yet.",
     "translation": "Henüz onay e-postası almadım.",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Could you tell me what happens next?",
@@ -1053,7 +1184,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you tell me what happens next with my application?",
     "translation": "Başvurumla ilgili bundan sonra ne olacağını söyleyebilir misiniz?",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Do I need to do anything else?",
@@ -1061,7 +1193,8 @@ window.DAILY_PATTERNS=[
     "example": "Do I need to do anything else after submitting the form?",
     "translation": "Formu gönderdikten sonra başka bir şey yapmam gerekiyor mu?",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Could you run through the steps?",
@@ -1069,7 +1202,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you run through the steps one more time?",
     "translation": "Adımları bir kez daha kısaca anlatabilir misiniz?",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "First of all,...",
@@ -1077,7 +1211,8 @@ window.DAILY_PATTERNS=[
     "example": "First of all, we need to check the booking.",
     "translation": "Öncelikle rezervasyonu kontrol etmemiz gerekiyor.",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "After that,...",
@@ -1085,7 +1220,8 @@ window.DAILY_PATTERNS=[
     "example": "After that, go to the departure gate.",
     "translation": "Ondan sonra biniş kapısına gidin.",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "Finally,...",
@@ -1093,7 +1229,8 @@ window.DAILY_PATTERNS=[
     "example": "Finally, show your boarding pass at the gate.",
     "translation": "Son olarak kapıda biniş kartınızı gösterin.",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "Once you've checked in,...",
@@ -1101,7 +1238,8 @@ window.DAILY_PATTERNS=[
     "example": "Once you've checked in, you can go through security.",
     "translation": "Check-in yaptıktan sonra güvenlik kontrolünden geçebilirsiniz.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "Could you explain how it works?",
@@ -1109,7 +1247,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you explain how the ticket machine works?",
     "translation": "Bilet makinesinin nasıl işlediğini açıklayabilir misiniz?",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "I'm learning English, so please be patient.",
@@ -1117,7 +1256,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm learning English, so please be patient with me.",
     "translation": "İngilizce öğreniyorum, bu yüzden lütfen bana karşı sabırlı olun.",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "Could you use simpler words?",
@@ -1125,7 +1265,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you use simpler words? I'm learning English.",
     "translation": "Daha basit kelimeler kullanabilir misiniz? İngilizce öğreniyorum.",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "I know what I want to say, but...",
@@ -1133,7 +1274,8 @@ window.DAILY_PATTERNS=[
     "example": "I know what I want to say, but I can't find the right word.",
     "translation": "Ne söylemek istediğimi biliyorum ama doğru kelimeyi bulamıyorum.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "Does that sound natural?",
@@ -1141,7 +1283,8 @@ window.DAILY_PATTERNS=[
     "example": "Does that sound natural in this situation?",
     "translation": "Bu durumda bu kulağa doğal geliyor mu?",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "I'm trying to think in English.",
@@ -1149,7 +1292,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm trying to think in English instead of translating every sentence.",
     "translation": "Her cümleyi çevirmek yerine İngilizce düşünmeye çalışıyorum.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "Let's role-play a hotel check-in.",
@@ -1157,7 +1301,8 @@ window.DAILY_PATTERNS=[
     "example": "Let's role-play a hotel check-in in English.",
     "translation": "İngilizce otele giriş yapma rol oyunu yapalım.",
     "level": "A2",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "I need a moment to find the right words.",
@@ -1165,7 +1310,8 @@ window.DAILY_PATTERNS=[
     "example": "I need a moment to find the right words in English.",
     "translation": "İngilizcede doğru kelimeleri bulmak için bir dakikaya ihtiyacım var.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "Let me start again.",
@@ -1173,7 +1319,8 @@ window.DAILY_PATTERNS=[
     "example": "That came out wrong. Let me start again.",
     "translation": "Yanlış ifade ettim. Yeniden başlayayım.",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "Does that make sense?",
@@ -1181,7 +1328,8 @@ window.DAILY_PATTERNS=[
     "example": "We need to change trains here. Does that make sense?",
     "translation": "Burada tren değiştirmemiz gerekiyor. Anlaşılır oldu mu?",
     "level": "B1",
-    "topic": "Anlama ve iletişim"
+    "topic": "Anlama ve iletişim",
+    "category": "Anlama ve İletişim"
   },
   {
     "front": "Could you walk me through it?",
@@ -1189,7 +1337,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you walk me through the online booking process?",
     "translation": "İnternet rezervasyon sürecini bana adım adım anlatabilir misiniz?",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "I need to think it through.",
@@ -1197,7 +1346,8 @@ window.DAILY_PATTERNS=[
     "example": "It's an important decision. I need to think it through.",
     "translation": "Bu önemli bir karar. İyice düşünmem gerekiyor.",
     "level": "B1",
-    "topic": "Fikir ve öneriler"
+    "topic": "Fikir ve öneriler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "Let's make the most of our time.",
@@ -1205,7 +1355,8 @@ window.DAILY_PATTERNS=[
     "example": "We only have one day, so let's make the most of our time.",
     "translation": "Sadece bir günümüz var, bu yüzden zamanımızı en iyi şekilde değerlendirelim.",
     "level": "B1",
-    "topic": "Fikir ve öneriler"
+    "topic": "Fikir ve öneriler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "We should allow extra time for passport control.",
@@ -1213,7 +1364,8 @@ window.DAILY_PATTERNS=[
     "example": "We should allow extra time for passport control at the airport.",
     "translation": "Havaalanında pasaport kontrolü için fazladan zaman ayırmalıyız.",
     "level": "B1",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you let us know when the room is ready?",
@@ -1221,7 +1373,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you let us know when the room is ready? We'll wait in the lobby.",
     "translation": "Oda hazır olduğunda bize haber verebilir misiniz? Lobide bekleyeceğiz.",
     "level": "A2",
-    "topic": "Otel"
+    "topic": "Otel",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "We'd like to leave our bags after check-out.",
@@ -1229,7 +1382,8 @@ window.DAILY_PATTERNS=[
     "example": "We'd like to leave our bags here after check-out.",
     "translation": "Check-out'tan sonra çantalarımızı burada bırakmak istiyoruz.",
     "level": "B1",
-    "topic": "Otel"
+    "topic": "Otel",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is there a family room available?",
@@ -1237,7 +1391,8 @@ window.DAILY_PATTERNS=[
     "example": "Is there a family room available for tonight?",
     "translation": "Bu gece için müsait aile odası var mı?",
     "level": "A2",
-    "topic": "Otel"
+    "topic": "Otel",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we have seats together?",
@@ -1245,7 +1400,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we have seats together on the plane?",
     "translation": "Uçakta yan yana koltuk alabilir miyiz?",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Where is the nearest toilet?",
@@ -1253,7 +1409,8 @@ window.DAILY_PATTERNS=[
     "example": "Excuse me, where is the nearest toilet?",
     "translation": "Affedersiniz, en yakın tuvalet nerede?",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Could you show me where the lift is?",
@@ -1261,7 +1418,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you show me where the lift is, please?",
     "translation": "Asansörün nerede olduğunu gösterebilir misiniz, lütfen?",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Is there a waiting list?",
@@ -1269,7 +1427,8 @@ window.DAILY_PATTERNS=[
     "example": "Is there a waiting list for a table outside?",
     "translation": "Dışarıdaki masalar için bekleme listesi var mı?",
     "level": "B1",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "How long is the wait?",
@@ -1277,7 +1436,8 @@ window.DAILY_PATTERNS=[
     "example": "How long is the wait for a table for two?",
     "translation": "İki kişilik masa için bekleme süresi ne kadar?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you recommend a traditional dessert?",
@@ -1285,7 +1445,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you recommend a traditional dessert from this area?",
     "translation": "Bu yöreye özgü geleneksel bir tatlı önerebilir misiniz?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we have the leftovers packed up?",
@@ -1293,7 +1454,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we have the leftovers packed up?",
     "translation": "Kalan yemekleri paket yaptırabilir miyiz?",
     "level": "B1",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "What's the local speciality?",
@@ -1301,7 +1463,8 @@ window.DAILY_PATTERNS=[
     "example": "What's the local speciality here?",
     "translation": "Burada yörenin meşhur yemeği nedir?",
     "level": "B1",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is this a traditional dish?",
@@ -1309,7 +1472,8 @@ window.DAILY_PATTERNS=[
     "example": "Is this a traditional dish from this region?",
     "translation": "Bu bölgeye ait geleneksel bir yemek mi?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "What's the quickest way to get there?",
@@ -1317,7 +1481,8 @@ window.DAILY_PATTERNS=[
     "example": "What's the quickest way to get there at this time of day?",
     "translation": "Günün bu saatinde oraya gitmenin en hızlı yolu nedir?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Which platform does it leave from?",
@@ -1325,7 +1490,8 @@ window.DAILY_PATTERNS=[
     "example": "Which platform does the train leave from?",
     "translation": "Tren hangi perondan kalkıyor?",
     "level": "B1",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is this the right platform for...?",
@@ -1333,7 +1499,8 @@ window.DAILY_PATTERNS=[
     "example": "Is this the right platform for the train to Brighton?",
     "translation": "Brighton trenine binmek için doğru peron bu mu?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you tell me when we arrive?",
@@ -1341,7 +1508,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you tell me when we arrive at the station?",
     "translation": "İstasyona vardığımızda bana söyleyebilir misiniz?",
     "level": "B1",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I need to cancel my booking.",
@@ -1349,7 +1517,8 @@ window.DAILY_PATTERNS=[
     "example": "I need to cancel my booking because my plans have changed.",
     "translation": "Planlarım değiştiği için rezervasyonumu iptal etmem gerekiyor.",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Is there a cancellation fee?",
@@ -1357,7 +1526,8 @@ window.DAILY_PATTERNS=[
     "example": "Is there a cancellation fee if I cancel today?",
     "translation": "Bugün iptal edersem iptal ücreti var mı?",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Could I change the date?",
@@ -1365,7 +1535,8 @@ window.DAILY_PATTERNS=[
     "example": "Could I change the date of my reservation?",
     "translation": "Rezervasyonumun tarihini değiştirebilir miyim?",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Could you check whether my payment has gone through?",
@@ -1373,7 +1544,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you check whether my payment has gone through? I haven't received a confirmation.",
     "translation": "Ödememin gerçekleşip gerçekleşmediğini kontrol edebilir misiniz? Henüz onay almadım.",
     "level": "B1",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "My luggage hasn't arrived.",
@@ -1381,7 +1553,8 @@ window.DAILY_PATTERNS=[
     "example": "My luggage hasn't arrived. Where should I report it?",
     "translation": "Bagajım gelmedi. Bunu nereye bildirmeliyim?",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I've lost my passport.",
@@ -1389,7 +1562,8 @@ window.DAILY_PATTERNS=[
     "example": "I've lost my passport. Where should I go?",
     "translation": "Pasaportumu kaybettim. Nereye gitmeliyim?",
     "level": "A2",
-    "topic": "Sorunlar ve acil durumlar"
+    "topic": "Sorunlar ve acil durumlar",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you call an ambulance?",
@@ -1397,7 +1571,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you call an ambulance, please?",
     "translation": "Ambulans çağırabilir misiniz, lütfen?",
     "level": "A2",
-    "topic": "Sorunlar ve acil durumlar"
+    "topic": "Sorunlar ve acil durumlar",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you help me contact my embassy?",
@@ -1405,7 +1580,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you help me contact my embassy, please?",
     "translation": "Elçiliğimle iletişime geçmeme yardım edebilir misiniz, lütfen?",
     "level": "B1",
-    "topic": "Sorunlar ve acil durumlar"
+    "topic": "Sorunlar ve acil durumlar",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I have travel insurance.",
@@ -1413,7 +1589,8 @@ window.DAILY_PATTERNS=[
     "example": "I have travel insurance. Where can I make a claim?",
     "translation": "Seyahat sigortam var. Nereden talepte bulunabilirim?",
     "level": "B1",
-    "topic": "Sorunlar ve acil durumlar"
+    "topic": "Sorunlar ve acil durumlar",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you help me fill in this form?",
@@ -1421,7 +1598,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you help me fill in this arrival form?",
     "translation": "Bu varış formunu doldurmama yardım edebilir misiniz?",
     "level": "B1",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could I have a printed copy?",
@@ -1429,7 +1607,8 @@ window.DAILY_PATTERNS=[
     "example": "Could I have a printed copy of the itinerary?",
     "translation": "Gezi programının basılı bir kopyasını alabilir miyim?",
     "level": "B1",
-    "topic": "Sohbet ve iletişim"
+    "topic": "Sohbet ve iletişim",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "I have a digital copy on my phone.",
@@ -1437,7 +1616,8 @@ window.DAILY_PATTERNS=[
     "example": "I have a digital copy of the booking on my phone.",
     "translation": "Rezervasyonun dijital kopyası telefonumda var.",
     "level": "A2",
-    "topic": "Sohbet ve iletişim"
+    "topic": "Sohbet ve iletişim",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "Could you check the spelling of my name?",
@@ -1445,7 +1625,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you check the spelling of my name on the ticket?",
     "translation": "Bilette adımın yazılışını kontrol edebilir misiniz?",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "I entered the wrong information by mistake.",
@@ -1453,7 +1634,8 @@ window.DAILY_PATTERNS=[
     "example": "I entered the wrong passport number by mistake.",
     "translation": "Yanlışlıkla yanlış pasaport numarası girdim.",
     "level": "B1",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Could you help me correct it?",
@@ -1461,7 +1643,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you help me correct the date on the booking?",
     "translation": "Rezervasyondaki tarihi düzeltmeme yardım edebilir misiniz?",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "We have all the necessary documents.",
@@ -1469,7 +1652,8 @@ window.DAILY_PATTERNS=[
     "example": "We have all the necessary documents for the trip.",
     "translation": "Gezi için gerekli tüm belgelerimiz var.",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I'm travelling with my family.",
@@ -1477,7 +1661,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm travelling with my family for the school holidays.",
     "translation": "Okul tatili için ailemle seyahat ediyorum.",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "This is my first visit to the UK.",
@@ -1485,7 +1670,8 @@ window.DAILY_PATTERNS=[
     "example": "This is my first visit to the UK, and I'm staying for a week.",
     "translation": "Bu, Birleşik Krallık'a ilk ziyaretim ve bir hafta kalacağım.",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "We're here for tourism.",
@@ -1493,7 +1679,8 @@ window.DAILY_PATTERNS=[
     "example": "We're here for tourism and sightseeing.",
     "translation": "Turistik amaçla ve gezip görmek için buradayız.",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Our accommodation is already booked.",
@@ -1501,7 +1688,8 @@ window.DAILY_PATTERNS=[
     "example": "Our accommodation is already booked, and I have the confirmation.",
     "translation": "Konaklamamız önceden ayarlandı ve onay belgesi yanımda.",
     "level": "B1",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I can show you the hotel booking.",
@@ -1509,7 +1697,8 @@ window.DAILY_PATTERNS=[
     "example": "I can show you the hotel booking on my phone.",
     "translation": "Otel rezervasyonunu telefonumda size gösterebilirim.",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "We're leaving on Sunday evening.",
@@ -1517,7 +1706,8 @@ window.DAILY_PATTERNS=[
     "example": "We're leaving on Sunday evening and returning next week.",
     "translation": "Pazar akşamı ayrılıyoruz ve gelecek hafta dönüyoruz.",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you tell me which queue to join?",
@@ -1525,7 +1715,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you tell me which queue to join for passport control?",
     "translation": "Pasaport kontrolü için hangi sıraya girmem gerektiğini söyleyebilir misiniz?",
     "level": "B1",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Where can I collect my luggage?",
@@ -1533,7 +1724,8 @@ window.DAILY_PATTERNS=[
     "example": "Where can I collect my luggage after passport control?",
     "translation": "Pasaport kontrolünden sonra bagajımı nereden alabilirim?",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is there a separate queue for families?",
@@ -1541,7 +1733,8 @@ window.DAILY_PATTERNS=[
     "example": "Is there a separate queue for families with children?",
     "translation": "Çocuklu aileler için ayrı bir sıra var mı?",
     "level": "B1",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we go through passport control together?",
@@ -1549,7 +1742,8 @@ window.DAILY_PATTERNS=[
     "example": "Could our family go through passport control together?",
     "translation": "Ailece pasaport kontrolünden birlikte geçebilir miyiz?",
     "level": "B1",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Do children need to show their own passports?",
@@ -1557,7 +1751,8 @@ window.DAILY_PATTERNS=[
     "example": "Do children need to show their own passports at this desk?",
     "translation": "Çocukların bu bankoda kendi pasaportlarını göstermesi gerekiyor mu?",
     "level": "B1",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you explain the procedure?",
@@ -1565,7 +1760,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you explain the procedure for travelling with a child?",
     "translation": "Çocukla seyahat ederken izlememiz gereken prosedürü açıklayabilir misiniz?",
     "level": "B1",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I have a valid visa for the UK.",
@@ -1573,7 +1769,8 @@ window.DAILY_PATTERNS=[
     "example": "I have a valid visa for the UK, and here's my return ticket.",
     "translation": "Birleşik Krallık için geçerli vizem var, dönüş biletim de burada.",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I can show you my return ticket.",
@@ -1581,7 +1778,8 @@ window.DAILY_PATTERNS=[
     "example": "I can show you my return ticket on my phone.",
     "translation": "Dönüş biletimi telefonumda size gösterebilirim.",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you tell us if anything else is required?",
@@ -1589,7 +1787,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you tell us if anything else is required for our child?",
     "translation": "Çocuğumuz için başka bir şey gerekip gerekmediğini söyleyebilir misiniz?",
     "level": "B1",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you help us find the family waiting area?",
@@ -1597,7 +1796,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you help us find the family waiting area near the gate?",
     "translation": "Kapının yakınındaki aile bekleme alanını bulmamıza yardım edebilir misiniz?",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we board a little earlier?",
@@ -1605,7 +1805,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we board a little earlier because we're travelling with a child?",
     "translation": "Çocukla seyahat ettiğimiz için biraz daha erken binebilir miyiz?",
     "level": "B1",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Where should we collect the pushchair?",
@@ -1613,7 +1814,8 @@ window.DAILY_PATTERNS=[
     "example": "Where should we collect the pushchair after landing?",
     "translation": "İnişten sonra bebek arabasını nereden almalıyız?",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you help us with the pushchair?",
@@ -1621,7 +1823,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you help us with the pushchair at the stairs?",
     "translation": "Merdivenlerde bebek arabası konusunda bize yardım edebilir misiniz?",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "We need to keep the children together.",
@@ -1629,7 +1832,8 @@ window.DAILY_PATTERNS=[
     "example": "We need to keep the children together in the crowd.",
     "translation": "Kalabalıkta çocukları bir arada tutmamız gerekiyor.",
     "level": "B1",
-    "topic": "Aileyle seyahat"
+    "topic": "Aileyle seyahat",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you recommend a family-friendly tour?",
@@ -1637,7 +1841,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you recommend a family-friendly tour of the city?",
     "translation": "Şehirde ailece katılabileceğimiz bir tur önerebilir misiniz?",
     "level": "B1",
-    "topic": "Aileyle seyahat"
+    "topic": "Aileyle seyahat",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is the walking tour suitable for children?",
@@ -1645,7 +1850,8 @@ window.DAILY_PATTERNS=[
     "example": "Is the walking tour suitable for young children?",
     "translation": "Yürüyüş turu küçük çocuklar için uygun mu?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "How much walking is involved?",
@@ -1653,7 +1859,8 @@ window.DAILY_PATTERNS=[
     "example": "How much walking is involved in the tour?",
     "translation": "Turda ne kadar yürümek gerekiyor?",
     "level": "B1",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we take a shorter route?",
@@ -1661,7 +1868,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we take a shorter route with the children?",
     "translation": "Çocuklarla daha kısa bir güzergâh kullanabilir miyiz?",
     "level": "B1",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Where can we buy some snacks?",
@@ -1669,7 +1877,8 @@ window.DAILY_PATTERNS=[
     "example": "Where can we buy some snacks for the children?",
     "translation": "Çocuklar için biraz atıştırmalık nereden alabiliriz?",
     "level": "A2",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you recommend a nearby playground?",
@@ -1677,7 +1886,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you recommend a nearby playground for children?",
     "translation": "Çocuklar için yakınlarda bir oyun parkı önerebilir misiniz?",
     "level": "B1",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "We'd prefer a less crowded place.",
@@ -1685,7 +1895,8 @@ window.DAILY_PATTERNS=[
     "example": "We'd prefer a less crowded place to eat.",
     "translation": "Yemek yemek için daha az kalabalık bir yeri tercih ederiz.",
     "level": "B1",
-    "topic": "Aileyle seyahat"
+    "topic": "Aileyle seyahat",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we sit somewhere quieter?",
@@ -1693,7 +1904,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we sit somewhere quieter, away from the speakers?",
     "translation": "Hoparlörlerden uzakta daha sessiz bir yerde oturabilir miyiz?",
     "level": "B1",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "It's a little too loud in here.",
@@ -1701,7 +1913,8 @@ window.DAILY_PATTERNS=[
     "example": "It's a little too loud in here. Could we move?",
     "translation": "Burası biraz fazla gürültülü. Yer değiştirebilir miyiz?",
     "level": "A2",
-    "topic": "Günlük tepkiler"
+    "topic": "Günlük tepkiler",
+    "category": "Fikirler ve Tepkiler"
   },
   {
     "front": "Could we have another chair?",
@@ -1709,7 +1922,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we have another chair for our child?",
     "translation": "Çocuğumuz için bir sandalye daha alabilir miyiz?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is there a children's menu?",
@@ -1717,7 +1931,8 @@ window.DAILY_PATTERNS=[
     "example": "Is there a children's menu, or can you prepare a smaller portion?",
     "translation": "Çocuk menünüz var mı, yoksa daha küçük bir porsiyon hazırlayabilir misiniz?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you warm up the baby's food?",
@@ -1725,7 +1940,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you warm up the baby's food, please?",
     "translation": "Bebeğin yemeğini ısıtabilir misiniz, lütfen?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is there a park within walking distance?",
@@ -1733,7 +1949,8 @@ window.DAILY_PATTERNS=[
     "example": "Is there a park within walking distance of the hotel?",
     "translation": "Otele yürüme mesafesinde park var mı?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I'm looking for somewhere quiet to have breakfast.",
@@ -1741,7 +1958,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm looking for somewhere quiet to have breakfast with my family.",
     "translation": "Ailemle kahvaltı yapmak için sakin bir yer arıyorum.",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I'm not sure what to order.",
@@ -1749,7 +1967,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm not sure what to order. What is popular here?",
     "translation": "Ne sipariş edeceğimden emin değilim. Burada ne meşhur?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we share this dessert?",
@@ -1757,7 +1976,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we share this dessert and have an extra spoon?",
     "translation": "Bu tatlıyı paylaşabilir miyiz ve ekstra kaşık alabilir miyiz?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you bring the bill to the table?",
@@ -1765,7 +1985,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you bring the bill to the table, please?",
     "translation": "Hesabı masaya getirebilir misiniz, lütfen?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we pay at the counter?",
@@ -1773,7 +1994,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we pay at the counter instead of here?",
     "translation": "Burada değil de kasada ödeme yapabilir miyiz?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "We didn't order this dish.",
@@ -1781,7 +2003,8 @@ window.DAILY_PATTERNS=[
     "example": "Sorry, we didn't order this dish.",
     "translation": "Üzgünüz, bu yemeği sipariş etmedik.",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I'm afraid this soup is cold.",
@@ -1789,7 +2012,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm afraid this soup is cold. Could you heat it up?",
     "translation": "Maalesef bu çorba soğuk. Isıtabilir misiniz?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could I have the sauce separately?",
@@ -1797,7 +2021,8 @@ window.DAILY_PATTERNS=[
     "example": "Could I have the sauce separately, please?",
     "translation": "Sosu ayrı alabilir miyim, lütfen?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we have some more bread?",
@@ -1805,7 +2030,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we have some more bread, please?",
     "translation": "Biraz daha ekmek alabilir miyiz, lütfen?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Everything was delicious.",
@@ -1813,7 +2039,8 @@ window.DAILY_PATTERNS=[
     "example": "Thank you. Everything was delicious.",
     "translation": "Teşekkürler. Her şey çok lezzetliydi.",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is the service charge included?",
@@ -1821,7 +2048,8 @@ window.DAILY_PATTERNS=[
     "example": "Is the service charge included in the bill?",
     "translation": "Servis ücreti hesaba dahil mi?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you recommend a local restaurant?",
@@ -1829,7 +2057,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you recommend a local restaurant near the hotel?",
     "translation": "Otelin yakınında yerel bir restoran önerebilir misiniz?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Does this contain nuts?",
@@ -1837,7 +2066,8 @@ window.DAILY_PATTERNS=[
     "example": "Does this contain nuts? I'm allergic to them.",
     "translation": "Bunun içinde kuruyemiş var mı? Onlara alerjim var.",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I'm looking for a gift for...",
@@ -1845,7 +2075,8 @@ window.DAILY_PATTERNS=[
     "example": "I'm looking for a gift for my daughter.",
     "translation": "Kızım için hediye arıyorum.",
     "level": "A2",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Do you have this in another colour?",
@@ -1853,7 +2084,8 @@ window.DAILY_PATTERNS=[
     "example": "Do you have this in another colour, perhaps blue?",
     "translation": "Bunun başka bir rengi var mı, mesela mavi?",
     "level": "A2",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could I try a larger size?",
@@ -1861,7 +2093,8 @@ window.DAILY_PATTERNS=[
     "example": "Could I try a larger size, please?",
     "translation": "Daha büyük bir beden deneyebilir miyim, lütfen?",
     "level": "A2",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "It doesn't fit me.",
@@ -1869,7 +2102,8 @@ window.DAILY_PATTERNS=[
     "example": "The jacket doesn't fit me. Do you have a larger size?",
     "translation": "Ceket üzerime olmadı. Daha büyük bedeni var mı?",
     "level": "A2",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could I have a bag for these?",
@@ -1877,7 +2111,8 @@ window.DAILY_PATTERNS=[
     "example": "Could I have a bag for these, please?",
     "translation": "Bunlar için poşet alabilir miyim, lütfen?",
     "level": "A2",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is this on sale?",
@@ -1885,7 +2120,8 @@ window.DAILY_PATTERNS=[
     "example": "Is this jacket on sale?",
     "translation": "Bu ceket indirimde mi?",
     "level": "A2",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I'll take it.",
@@ -1893,7 +2129,8 @@ window.DAILY_PATTERNS=[
     "example": "This one fits perfectly. I'll take it.",
     "translation": "Bu tam oldu. Bunu alıyorum.",
     "level": "A2",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "What's the exchange rate?",
@@ -1901,7 +2138,8 @@ window.DAILY_PATTERNS=[
     "example": "What's the exchange rate for euros today?",
     "translation": "Bugün avro için döviz kuru nedir?",
     "level": "A2",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you email me the receipt?",
@@ -1909,7 +2147,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you email me the receipt after payment?",
     "translation": "Ödemeden sonra fişi bana e-postayla gönderebilir misiniz?",
     "level": "A2",
-    "topic": "Alışveriş ve ödeme"
+    "topic": "Alışveriş ve ödeme",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Please take me to this address.",
@@ -1917,7 +2156,8 @@ window.DAILY_PATTERNS=[
     "example": "Please take me to this address. It's near the station.",
     "translation": "Lütfen beni bu adrese götürün. İstasyonun yakınında.",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is this the last stop?",
@@ -1925,7 +2165,8 @@ window.DAILY_PATTERNS=[
     "example": "Excuse me, is this the last stop?",
     "translation": "Affedersiniz, burası son durak mı?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Does this train stop at...?",
@@ -1933,7 +2174,8 @@ window.DAILY_PATTERNS=[
     "example": "Does this train stop at Victoria Station?",
     "translation": "Bu tren Victoria İstasyonu'nda duruyor mu?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is there a direct train to...?",
@@ -1941,7 +2183,8 @@ window.DAILY_PATTERNS=[
     "example": "Is there a direct train to Oxford?",
     "translation": "Oxford'a direkt tren var mı?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Where do I need to change?",
@@ -1949,7 +2192,8 @@ window.DAILY_PATTERNS=[
     "example": "Where do I need to change for the airport?",
     "translation": "Havaalanına gitmek için nerede aktarma yapmam gerekiyor?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "How many stops is it?",
@@ -1957,7 +2201,8 @@ window.DAILY_PATTERNS=[
     "example": "How many stops is it to the city centre?",
     "translation": "Şehir merkezine kaç durak var?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is this seat taken?",
@@ -1965,7 +2210,8 @@ window.DAILY_PATTERNS=[
     "example": "Excuse me, is this seat taken?",
     "translation": "Affedersiniz, bu koltuk dolu mu?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we sit together?",
@@ -1973,7 +2219,8 @@ window.DAILY_PATTERNS=[
     "example": "We are travelling as a family. Could we sit together?",
     "translation": "Ailece seyahat ediyoruz. Yan yana oturabilir miyiz?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Where should I put my suitcase?",
@@ -1981,7 +2228,8 @@ window.DAILY_PATTERNS=[
     "example": "Where should I put my suitcase on this coach?",
     "translation": "Bu otobüste valizimi nereye koymalıyım?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "We're almost at the hotel.",
@@ -1989,7 +2237,8 @@ window.DAILY_PATTERNS=[
     "example": "We're almost at the hotel. It's just ahead.",
     "translation": "Neredeyse otele vardık. Hemen ileride.",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "It's just around the corner.",
@@ -1997,7 +2246,8 @@ window.DAILY_PATTERNS=[
     "example": "The café is just around the corner.",
     "translation": "Kafe hemen köşeyi dönünce.",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Go straight ahead.",
@@ -2005,7 +2255,8 @@ window.DAILY_PATTERNS=[
     "example": "Go straight ahead and turn left at the lights.",
     "translation": "Dümdüz devam edin ve ışıklardan sola dönün.",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Take the first left.",
@@ -2013,7 +2264,8 @@ window.DAILY_PATTERNS=[
     "example": "Take the first left after the bridge.",
     "translation": "Köprüden sonra ilk soldan dönün.",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "It's on your right-hand side.",
@@ -2021,7 +2273,8 @@ window.DAILY_PATTERNS=[
     "example": "The entrance is on your right-hand side.",
     "translation": "Giriş sağ tarafınızda.",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Follow the signs for...",
@@ -2029,7 +2282,8 @@ window.DAILY_PATTERNS=[
     "example": "Follow the signs for the city centre.",
     "translation": "Şehir merkezi tabelalarını takip edin.",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "You'll see it on your left.",
@@ -2037,7 +2291,8 @@ window.DAILY_PATTERNS=[
     "example": "You'll see the museum on your left.",
     "translation": "Müzeyi sol tarafınızda göreceksiniz.",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Where is the meeting point?",
@@ -2045,7 +2300,8 @@ window.DAILY_PATTERNS=[
     "example": "Where is the meeting point for the walking tour?",
     "translation": "Yürüyüş turunun buluşma noktası nerede?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "How long is the tour?",
@@ -2053,7 +2309,8 @@ window.DAILY_PATTERNS=[
     "example": "How long is the walking tour?",
     "translation": "Yürüyüş turu ne kadar sürüyor?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "What's the best time to visit?",
@@ -2061,7 +2318,8 @@ window.DAILY_PATTERNS=[
     "example": "What's the best time to visit the castle?",
     "translation": "Kaleyi ziyaret etmek için en iyi zaman ne?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is it usually crowded?",
@@ -2069,7 +2327,8 @@ window.DAILY_PATTERNS=[
     "example": "Is it usually crowded at weekends?",
     "translation": "Hafta sonları genellikle kalabalık olur mu?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is there a good view from here?",
@@ -2077,7 +2336,8 @@ window.DAILY_PATTERNS=[
     "example": "Is there a good view from here at sunset?",
     "translation": "Gün batımında buradan güzel bir manzara var mı?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you recommend a place with a view?",
@@ -2085,7 +2345,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you recommend a restaurant with a view?",
     "translation": "Manzaralı bir restoran önerebilir misiniz?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I'd like to try something local.",
@@ -2093,7 +2354,8 @@ window.DAILY_PATTERNS=[
     "example": "I'd like to try something local for dinner.",
     "translation": "Akşam yemeğinde yerel bir şey denemek istiyorum.",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Do we need to book a table?",
@@ -2101,7 +2363,8 @@ window.DAILY_PATTERNS=[
     "example": "Do we need to book a table for lunch?",
     "translation": "Öğle yemeği için masa ayırtmamız gerekiyor mu?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "It's a little too spicy for me.",
@@ -2109,7 +2372,8 @@ window.DAILY_PATTERNS=[
     "example": "It's a little too spicy for me. Could I have some water?",
     "translation": "Benim için biraz fazla acılı. Biraz su alabilir miyim?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could I have this without ice?",
@@ -2117,7 +2381,8 @@ window.DAILY_PATTERNS=[
     "example": "Could I have the water without ice, please?",
     "translation": "Suyu buzsuz alabilir miyim, lütfen?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we have the menu in English?",
@@ -2125,7 +2390,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we have the menu in English, please?",
     "translation": "İngilizce menü alabilir miyiz, lütfen?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I'm ready to order.",
@@ -2133,7 +2399,8 @@ window.DAILY_PATTERNS=[
     "example": "We're ready to order now.",
     "translation": "Şimdi sipariş vermeye hazırız.",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you bring us another fork?",
@@ -2141,7 +2408,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you bring us another fork, please?",
     "translation": "Bize bir çatal daha getirebilir misiniz, lütfen?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could I have another key card?",
@@ -2149,7 +2417,8 @@ window.DAILY_PATTERNS=[
     "example": "Could I have another key card for my room?",
     "translation": "Odam için bir anahtar kartı daha alabilir miyim?",
     "level": "A2",
-    "topic": "Otel"
+    "topic": "Otel",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we have a late check-out?",
@@ -2157,7 +2426,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we have a late check-out tomorrow?",
     "translation": "Yarın geç çıkış yapabilir miyiz?",
     "level": "A2",
-    "topic": "Otel"
+    "topic": "Otel",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you call a taxi for me?",
@@ -2165,7 +2435,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you call a taxi for me, please?",
     "translation": "Benim için taksi çağırabilir misiniz, lütfen?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is there a shuttle bus to the airport?",
@@ -2173,7 +2444,8 @@ window.DAILY_PATTERNS=[
     "example": "Is there a shuttle bus to the airport from this hotel?",
     "translation": "Bu otelden havaalanına servis otobüsü var mı?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you show me the nearest bus stop on the map?",
@@ -2181,7 +2453,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you show me the nearest bus stop on the map? I'm not familiar with this area.",
     "translation": "Haritada en yakın otobüs durağını gösterebilir misiniz? Bu bölgeyi tanımıyorum.",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "What's the best way to get to the airport?",
@@ -2189,7 +2462,8 @@ window.DAILY_PATTERNS=[
     "example": "What's the best way to get to the airport at this time of day?",
     "translation": "Günün bu saatinde havaalanına gitmenin en iyi yolu nedir?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "We seem to be lost.",
@@ -2197,7 +2471,8 @@ window.DAILY_PATTERNS=[
     "example": "We seem to be lost. Could you help us?",
     "translation": "Galiba kaybolduk. Bize yardım edebilir misiniz?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "We need to catch the next train.",
@@ -2205,7 +2480,8 @@ window.DAILY_PATTERNS=[
     "example": "We need to catch the next train to London.",
     "translation": "Londra'ya giden bir sonraki trene yetişmemiz gerekiyor.",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you call the police, please?",
@@ -2213,7 +2489,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you call the police, please? I've lost my bag.",
     "translation": "Polisi arayabilir misiniz, lütfen? Çantamı kaybettim.",
     "level": "A2",
-    "topic": "Sorunlar ve acil durumlar"
+    "topic": "Sorunlar ve acil durumlar",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I don't feel well.",
@@ -2221,7 +2498,8 @@ window.DAILY_PATTERNS=[
     "example": "I don't feel well. Is there a pharmacy nearby?",
     "translation": "Kendimi iyi hissetmiyorum. Yakınlarda eczane var mı?",
     "level": "A2",
-    "topic": "Sorunlar ve acil durumlar"
+    "topic": "Sorunlar ve acil durumlar",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you tell me where the nearest hospital is?",
@@ -2229,7 +2507,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you tell me where the nearest hospital is? I need medical help.",
     "translation": "En yakın hastanenin nerede olduğunu söyleyebilir misiniz? Tıbbi yardıma ihtiyacım var.",
     "level": "A2",
-    "topic": "Sorunlar ve acil durumlar"
+    "topic": "Sorunlar ve acil durumlar",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Where is the nearest police station?",
@@ -2237,7 +2516,8 @@ window.DAILY_PATTERNS=[
     "example": "Excuse me, where is the nearest police station?",
     "translation": "Affedersiniz, en yakın polis merkezi nerede?",
     "level": "A2",
-    "topic": "Sorunlar ve acil durumlar"
+    "topic": "Sorunlar ve acil durumlar",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "It happened near the main entrance.",
@@ -2245,7 +2525,8 @@ window.DAILY_PATTERNS=[
     "example": "It happened near the main entrance about ten minutes ago.",
     "translation": "Yaklaşık on dakika önce ana girişin yakınında oldu.",
     "level": "A2",
-    "topic": "Sorunlar ve acil durumlar"
+    "topic": "Sorunlar ve acil durumlar",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I last saw it at the café.",
@@ -2253,7 +2534,8 @@ window.DAILY_PATTERNS=[
     "example": "I last saw my phone at the café.",
     "translation": "Telefonumu en son kafede gördüm.",
     "level": "A2",
-    "topic": "Sorunlar ve acil durumlar"
+    "topic": "Sorunlar ve acil durumlar",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Here's my contact number.",
@@ -2261,7 +2543,8 @@ window.DAILY_PATTERNS=[
     "example": "Here's my contact number in case you need to reach me.",
     "translation": "Gerekirse bana ulaşabilmeniz için iletişim numaramı bırakıyorum.",
     "level": "A2",
-    "topic": "Sorunlar ve acil durumlar"
+    "topic": "Sorunlar ve acil durumlar",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I can show you a photo of it.",
@@ -2269,7 +2552,8 @@ window.DAILY_PATTERNS=[
     "example": "I can show you a photo of the bag on my phone.",
     "translation": "Telefonumda çantanın fotoğrafını gösterebilirim.",
     "level": "A2",
-    "topic": "Sorunlar ve acil durumlar"
+    "topic": "Sorunlar ve acil durumlar",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I'll come back to collect it.",
@@ -2277,7 +2561,8 @@ window.DAILY_PATTERNS=[
     "example": "I'll come back to collect it after lunch.",
     "translation": "Öğle yemeğinden sonra onu almaya geri geleceğim.",
     "level": "A2",
-    "topic": "Sorunlar ve acil durumlar"
+    "topic": "Sorunlar ve acil durumlar",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "I've got a bit of a headache.",
@@ -2285,7 +2570,8 @@ window.DAILY_PATTERNS=[
     "example": "I've got a bit of a headache. Is there a pharmacy nearby?",
     "translation": "Biraz başım ağrıyor. Yakınlarda eczane var mı?",
     "level": "A2",
-    "topic": "Sorunlar ve acil durumlar"
+    "topic": "Sorunlar ve acil durumlar",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we have a high chair?",
@@ -2293,7 +2579,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we have a high chair for our child?",
     "translation": "Çocuğumuz için mama sandalyesi alabilir miyiz?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "We need to take a short break.",
@@ -2301,7 +2588,8 @@ window.DAILY_PATTERNS=[
     "example": "We need to take a short break before the next stop.",
     "translation": "Bir sonraki duraktan önce kısa bir mola vermemiz gerekiyor.",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Our child is tired.",
@@ -2309,7 +2597,8 @@ window.DAILY_PATTERNS=[
     "example": "Our child is tired. Could we sit down for a while?",
     "translation": "Çocuğumuz yorgun. Bir süre oturabilir miyiz?",
     "level": "A2",
-    "topic": "Aileyle seyahat"
+    "topic": "Aileyle seyahat",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you warm this milk up for the baby?",
@@ -2317,7 +2606,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you warm this milk up for the baby, please? It has gone cold.",
     "translation": "Bebek için bu sütü ısıtabilir misiniz, lütfen? Soğumuş.",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you show us where the family room is?",
@@ -2325,7 +2615,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you show us where the family room is, please?",
     "translation": "Aile odasının nerede olduğunu gösterebilir misiniz, lütfen?",
     "level": "A2",
-    "topic": "Aileyle seyahat"
+    "topic": "Aileyle seyahat",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "We need to change our child's clothes.",
@@ -2333,7 +2624,8 @@ window.DAILY_PATTERNS=[
     "example": "We need to change our child's clothes after the flight.",
     "translation": "Uçuştan sonra çocuğumuzun kıyafetlerini değiştirmemiz gerekiyor.",
     "level": "A2",
-    "topic": "Aileyle seyahat"
+    "topic": "Aileyle seyahat",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Please stay with us until the police arrive.",
@@ -2341,7 +2633,8 @@ window.DAILY_PATTERNS=[
     "example": "Please stay with us until the police arrive. We don't know what to do.",
     "translation": "Polis gelene kadar lütfen yanımızda kalın. Ne yapacağımızı bilmiyoruz.",
     "level": "A2",
-    "topic": "Sorunlar ve acil durumlar"
+    "topic": "Sorunlar ve acil durumlar",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could you tell us where to wait for the guide?",
@@ -2349,7 +2642,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you tell us where to wait for the guide? We don't want to miss the group.",
     "translation": "Rehberi nerede beklememiz gerektiğini söyleyebilir misiniz? Grubu kaçırmak istemiyoruz.",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Could we stop for a photo?",
@@ -2357,7 +2651,8 @@ window.DAILY_PATTERNS=[
     "example": "Could we stop for a photo of the bridge?",
     "translation": "Köprünün fotoğrafını çekmek için durabilir miyiz?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "What else is there to see?",
@@ -2365,7 +2660,8 @@ window.DAILY_PATTERNS=[
     "example": "We've seen the castle. What else is there to see?",
     "translation": "Kaleyi gördük. Başka görülecek neler var?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Is there a shortcut to the station?",
@@ -2373,7 +2669,8 @@ window.DAILY_PATTERNS=[
     "example": "Is there a shortcut to the station? We're running late.",
     "translation": "İstasyona kestirme bir yol var mı? Geç kalıyoruz.",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Does this road lead to the river?",
@@ -2381,7 +2678,8 @@ window.DAILY_PATTERNS=[
     "example": "Does this road lead to the river, or should we turn left?",
     "translation": "Bu yol nehre çıkar mı, yoksa sola mı dönmeliyiz?",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "What's the Wi-Fi password?",
@@ -2389,7 +2687,8 @@ window.DAILY_PATTERNS=[
     "example": "Excuse me, what's the Wi-Fi password?",
     "translation": "Affedersiniz, Wi-Fi şifresi nedir?",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "Could you send the address as a message?",
@@ -2397,7 +2696,8 @@ window.DAILY_PATTERNS=[
     "example": "Could you send the address as a message? It's easier for me to follow on my phone.",
     "translation": "Adresi mesaj olarak gönderebilir misiniz? Telefonumdan takip etmem daha kolay olur.",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "You alright?",
@@ -2405,7 +2705,8 @@ window.DAILY_PATTERNS=[
     "example": "You alright? — Yeah, good, thanks. You?",
     "translation": "Nasılsın? — İyiyim, teşekkürler. Ya sen?",
     "level": "A2",
-    "topic": "Günlük konuşma"
+    "topic": "Günlük konuşma",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "No worries.",
@@ -2413,7 +2714,8 @@ window.DAILY_PATTERNS=[
     "example": "No worries, I can wait a few minutes.",
     "translation": "Sorun değil, birkaç dakika bekleyebilirim.",
     "level": "A2",
-    "topic": "Günlük konuşma"
+    "topic": "Günlük konuşma",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "Cheers for your help.",
@@ -2421,7 +2723,8 @@ window.DAILY_PATTERNS=[
     "example": "Cheers for your help. I really appreciate it.",
     "translation": "Yardımın için teşekkürler. Gerçekten minnettarım.",
     "level": "A2",
-    "topic": "Günlük konuşma"
+    "topic": "Günlük konuşma",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "Fair enough.",
@@ -2429,7 +2732,8 @@ window.DAILY_PATTERNS=[
     "example": "You'd rather stay at home? Fair enough.",
     "translation": "Evde kalmayı mı tercih edersin? Peki, anladım.",
     "level": "B1",
-    "topic": "Günlük konuşma"
+    "topic": "Günlük konuşma",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "I reckon so.",
@@ -2437,7 +2741,8 @@ window.DAILY_PATTERNS=[
     "example": "Do you think the shop is still open? — I reckon so.",
     "translation": "Sence dükkân hâlâ açık mı? — Sanırım açık.",
     "level": "B1",
-    "topic": "Günlük konuşma"
+    "topic": "Günlük konuşma",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "I don't mind.",
@@ -2445,7 +2750,8 @@ window.DAILY_PATTERNS=[
     "example": "Where shall we sit? I don't mind.",
     "translation": "Nereye oturalım? Benim için fark etmez.",
     "level": "A2",
-    "topic": "Günlük konuşma"
+    "topic": "Günlük konuşma",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "I mean...",
@@ -2453,7 +2759,8 @@ window.DAILY_PATTERNS=[
     "example": "I mean, we could take the bus instead.",
     "translation": "Yani, onun yerine otobüse binebiliriz.",
     "level": "A2",
-    "topic": "Günlük konuşma"
+    "topic": "Günlük konuşma",
+    "category": "Sohbet ve Günlük İletişim"
   },
   {
     "front": "even if",
@@ -2461,7 +2768,8 @@ window.DAILY_PATTERNS=[
     "example": "Even if it rains, we'll still go for a walk.",
     "translation": "Yağmur yağsa bile yine de yürüyüşe çıkacağız.",
     "level": "B1",
-    "topic": "Bağlaçlar ve yapılar"
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
   },
   {
     "front": "Could I get a coffee, please?",
@@ -2469,7 +2777,8 @@ window.DAILY_PATTERNS=[
     "example": "Could I get a coffee and a glass of water, please?",
     "translation": "Bir kahve ve bir bardak su alabilir miyim, lütfen?",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "according to",
@@ -2477,7 +2786,8 @@ window.DAILY_PATTERNS=[
     "example": "According to the timetable, the train leaves at nine.",
     "translation": "Tarifeye göre tren saat dokuzda kalkıyor.",
     "level": "A2",
-    "topic": "Ulaşım ve şehir gezisi"
+    "topic": "Ulaşım ve şehir gezisi",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "instead of",
@@ -2485,7 +2795,8 @@ window.DAILY_PATTERNS=[
     "example": "We walked instead of taking a taxi.",
     "translation": "Taksiye binmek yerine yürüdük.",
     "level": "A2",
-    "topic": "Günlük ifadeler"
+    "topic": "Günlük ifadeler",
+    "category": "Sabit İfadeler ve Edat Kalıpları"
   },
   {
     "front": "in case",
@@ -2493,7 +2804,8 @@ window.DAILY_PATTERNS=[
     "example": "Take a jumper in case it gets cold.",
     "translation": "Hava soğursa diye yanına bir kazak al.",
     "level": "B1",
-    "topic": "Bağlaçlar ve yapılar"
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
   },
   {
     "front": "I have a UK eVisa.",
@@ -2501,7 +2813,8 @@ window.DAILY_PATTERNS=[
     "example": "I have a UK eVisa. Would you like to see the details?",
     "translation": "Birleşik Krallık e-vizem var. Ayrıntılarını görmek ister misiniz?",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Here you are.",
@@ -2509,7 +2822,8 @@ window.DAILY_PATTERNS=[
     "example": "Of course. Here you are.",
     "translation": "Elbette. Buyurun.",
     "level": "A2",
-    "topic": "Restoran ve kafe"
+    "topic": "Restoran ve kafe",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "What's the purpose of your visit?",
@@ -2517,7 +2831,8 @@ window.DAILY_PATTERNS=[
     "example": "What's the purpose of your visit to the UK?",
     "translation": "Birleşik Krallık'a ziyaret amacınız nedir?",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "How long are you staying in the UK?",
@@ -2525,7 +2840,8 @@ window.DAILY_PATTERNS=[
     "example": "How long are you staying in the UK? — Just one week.",
     "translation": "Birleşik Krallık'ta ne kadar kalacaksınız? — Sadece bir hafta.",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Where will you be staying?",
@@ -2533,7 +2849,8 @@ window.DAILY_PATTERNS=[
     "example": "Where will you be staying while you're in London?",
     "translation": "Londra'dayken nerede konaklayacaksınız?",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Who are you travelling with?",
@@ -2541,7 +2858,8 @@ window.DAILY_PATTERNS=[
     "example": "Who are you travelling with? — With my wife and child.",
     "translation": "Kiminle seyahat ediyorsunuz? — Eşim ve çocuğumla.",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Can I see your passport, please?",
@@ -2549,7 +2867,8 @@ window.DAILY_PATTERNS=[
     "example": "Good morning. Can I see your passport, please?",
     "translation": "Günaydın. Pasaportunuzu görebilir miyim, lütfen?",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "Do you have anything to declare?",
@@ -2557,7 +2876,8 @@ window.DAILY_PATTERNS=[
     "example": "Do you have anything to declare? — No, nothing to declare.",
     "translation": "Gümrüğe beyan etmeniz gereken bir şey var mı? — Hayır, beyan edecek bir şeyim yok.",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
   },
   {
     "front": "We're staying at the Riverside Hotel.",
@@ -2565,6 +2885,313 @@ window.DAILY_PATTERNS=[
     "example": "We're staying at the Riverside Hotel in central London.",
     "translation": "Londra merkezindeki Riverside Otel'de kalıyoruz.",
     "level": "A2",
-    "topic": "Havaalanı ve pasaport"
+    "topic": "Havaalanı ve pasaport",
+    "category": "Seyahat ve Günlük İhtiyaçlar"
+  },
+  {
+    "front": "Do you think you could...?",
+    "meaning": "... yapabilir misiniz / yapabilir misin diye düşünüyorum. Nazikçe ricada bulunmak için kullanılır.",
+    "example": "Do you think you could show me the way to the station?",
+    "translation": "Bana istasyonun yolunu gösterebilir misiniz?",
+    "level": "B1",
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
+  },
+  {
+    "front": "Could I ask you a favour?",
+    "meaning": "Sizden bir ricada bulunabilir miyim?",
+    "example": "Could I ask you a favour? Would you mind watching my bag for a moment?",
+    "translation": "Sizden bir ricada bulunabilir miyim? Bir anlığına çantama göz kulak olur musunuz?",
+    "level": "B1",
+    "topic": "Rica ve nezaket",
+    "category": "Rica ve Nezaket"
+  },
+  {
+    "front": "Are we still on for...?",
+    "meaning": "... planımız hâlâ geçerli mi?",
+    "example": "Are we still on for dinner tomorrow?",
+    "translation": "Yarın akşam yemeği planımız hâlâ geçerli mi?",
+    "level": "B1",
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
+  },
+  {
+    "front": "What time works best for you?",
+    "meaning": "Senin için en uygun saat hangisi?",
+    "example": "What time works best for you? I can meet after lunch.",
+    "translation": "Senin için en uygun saat hangisi? Öğle yemeğinden sonra buluşabilirim.",
+    "level": "A2",
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
+  },
+  {
+    "front": "Does ... suit you?",
+    "meaning": "... sana uygun mu?",
+    "example": "Does Friday afternoon suit you?",
+    "translation": "Cuma öğleden sonra sana uygun mu?",
+    "level": "A2",
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
+  },
+  {
+    "front": "I'm running a bit late.",
+    "meaning": "Biraz gecikiyorum.",
+    "example": "I'm running a bit late, but I'll be there in ten minutes.",
+    "translation": "Biraz gecikiyorum ama on dakika içinde orada olacağım.",
+    "level": "A2",
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
+  },
+  {
+    "front": "I'll be there in about ten minutes.",
+    "meaning": "Yaklaşık on dakika içinde orada olacağım.",
+    "example": "I'm just leaving now. I'll be there in about ten minutes.",
+    "translation": "Şimdi çıkıyorum. Yaklaşık on dakika içinde orada olacağım.",
+    "level": "A2",
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
+  },
+  {
+    "front": "I should be back by...",
+    "meaning": "... saatine kadar dönmüş olurum.",
+    "example": "I should be back by six, so we can have dinner then.",
+    "translation": "Altıya kadar dönmüş olurum, o zaman akşam yemeği yiyebiliriz.",
+    "level": "B1",
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
+  },
+  {
+    "front": "We need to leave by...",
+    "meaning": "... saatine kadar çıkmamız gerekiyor.",
+    "example": "We need to leave by half past eight to catch the train.",
+    "translation": "Trene yetişmek için sekiz buçuğa kadar çıkmamız gerekiyor.",
+    "level": "A2",
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
+  },
+  {
+    "front": "I haven't made any plans yet.",
+    "meaning": "Henüz herhangi bir plan yapmadım.",
+    "example": "I haven't made any plans yet. What did you have in mind?",
+    "translation": "Henüz herhangi bir plan yapmadım. Aklında ne vardı?",
+    "level": "A2",
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
+  },
+  {
+    "front": "Have you got anything planned for...?",
+    "meaning": "... için herhangi bir planın var mı?",
+    "example": "Have you got anything planned for the weekend?",
+    "translation": "Hafta sonu için herhangi bir planın var mı?",
+    "level": "A2",
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
+  },
+  {
+    "front": "Let's see how it goes.",
+    "meaning": "Bakalım nasıl gidecek.",
+    "example": "Let's try the new café and see how it goes.",
+    "translation": "Yeni kafeyi deneyelim, bakalım nasıl olacak.",
+    "level": "B1",
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
+  },
+  {
+    "front": "We'll work it out.",
+    "meaning": "Bir yolunu buluruz; hallederiz.",
+    "example": "Don't worry about the travel arrangements. We'll work it out.",
+    "translation": "Seyahat düzenlemeleri için endişelenme. Bir yolunu buluruz.",
+    "level": "B1",
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
+  },
+  {
+    "front": "I'll let you know as soon as I can.",
+    "meaning": "En kısa zamanda sana haber vereceğim.",
+    "example": "I'll check the train times and let you know as soon as I can.",
+    "translation": "Tren saatlerini kontrol edip en kısa zamanda sana haber vereceğim.",
+    "level": "B1",
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
+  },
+  {
+    "front": "Could we put it off until tomorrow?",
+    "meaning": "Bunu yarına erteleyebilir miyiz?",
+    "example": "I'm not feeling well. Could we put the meeting off until tomorrow?",
+    "translation": "Kendimi iyi hissetmiyorum. Toplantıyı yarına erteleyebilir miyiz?",
+    "level": "B1",
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
+  },
+  {
+    "front": "That's a bit short notice.",
+    "meaning": "Bu biraz son dakika oldu; haber vermek için biraz geç kaldın.",
+    "example": "I'd love to come, but it's a bit short notice.",
+    "translation": "Gelmek isterdim ama bu biraz son dakika oldu.",
+    "level": "B1",
+    "topic": "Plan ve zaman",
+    "category": "Planlar ve Zaman"
+  },
+  {
+    "front": "Although...",
+    "meaning": "... olmasına rağmen. Beklenenin tersine bir durum belirtir.",
+    "example": "Although it was cold, we sat outside.",
+    "translation": "Hava soğuk olmasına rağmen dışarıda oturduk.",
+    "level": "A2",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "Even though...",
+    "meaning": "... olmasına rağmen. Gerçek bir duruma rağmen sonucu anlatır.",
+    "example": "Even though I was tired, I finished the journey.",
+    "translation": "Yorgun olmama rağmen yolculuğu tamamladım.",
+    "level": "B1",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "Unless...",
+    "meaning": "... olmadıkça. Olumsuz koşul belirtir.",
+    "example": "You won't catch the bus unless you hurry.",
+    "translation": "Acele etmedikçe otobüse yetişemezsin.",
+    "level": "B1",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "As long as...",
+    "meaning": "... sürece. Bir koşulun geçerli olduğunu anlatır.",
+    "example": "You can borrow my car as long as you drive carefully.",
+    "translation": "Dikkatli kullandığın sürece arabamı ödünç alabilirsin.",
+    "level": "B1",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "Provided that...",
+    "meaning": "... şartıyla. Bir koşulun yerine getirilmesi gerektiğini belirtir.",
+    "example": "You can check in early provided that your room is ready.",
+    "translation": "Odan hazır olduğu şartıyla erken giriş yapabilirsin.",
+    "level": "B1",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "So that...",
+    "meaning": "... diye / ... amacıyla. Amaç veya beklenen sonucu belirtir.",
+    "example": "I'll speak slowly so that everyone can understand.",
+    "translation": "Herkes anlayabilsin diye yavaş konuşacağım.",
+    "level": "A2",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "As soon as...",
+    "meaning": "... olur olmaz. Bir olayın hemen ardından gerçekleşen durumu anlatır.",
+    "example": "Text me as soon as you get to the hotel.",
+    "translation": "Otele varır varmaz bana mesaj at.",
+    "level": "A2",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "Before...",
+    "meaning": "... -meden önce. Bir olayın daha önce gerçekleştiğini belirtir.",
+    "example": "Please check your passport before you leave home.",
+    "translation": "Evden çıkmadan önce lütfen pasaportunu kontrol et.",
+    "level": "A2",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "After...",
+    "meaning": "... -dikten sonra. Bir olayın ardından gerçekleşen durumu anlatır.",
+    "example": "We'll get something to eat after we check in.",
+    "translation": "Otele giriş yaptıktan sonra yiyecek bir şeyler alacağız.",
+    "level": "A2",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "While...",
+    "meaning": "... iken. Aynı zamanda gerçekleşen iki durumu bağlar.",
+    "example": "I listened to a podcast while I was driving.",
+    "translation": "Araba kullanırken podcast dinledim.",
+    "level": "A2",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "Whereas...",
+    "meaning": "Oysa / halbuki. İki durum arasındaki karşıtlığı gösterir.",
+    "example": "The bus is cheaper, whereas the train is quicker.",
+    "translation": "Otobüs daha ucuz, oysa tren daha hızlı.",
+    "level": "B1",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "Since...",
+    "meaning": "... -den beri veya çünkü. Anlamı cümledeki kullanımına göre değişir.",
+    "example": "Since we have some time, let's have a coffee.",
+    "translation": "Biraz vaktimiz olduğuna göre kahve içelim.",
+    "level": "B1",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "Until...",
+    "meaning": "... -e kadar. Bir durumun ne zamana dek sürdüğünü anlatır.",
+    "example": "The museum is open until five.",
+    "translation": "Müze saat beşe kadar açık.",
+    "level": "A2",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "Once...",
+    "meaning": "... -dığı zaman / ... -ınca. Bir koşul tamamlandıktan sonra olanı anlatır.",
+    "example": "Once you have your tickets, go straight to the platform.",
+    "translation": "Biletlerini aldıktan sonra doğrudan perona git.",
+    "level": "B1",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "Because...",
+    "meaning": "Çünkü. Bir durumun nedenini açıklar.",
+    "example": "We took a taxi because it was raining.",
+    "translation": "Yağmur yağdığı için taksiye bindik.",
+    "level": "A2",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "Therefore,...",
+    "meaning": "Bu nedenle / dolayısıyla. Sonuç bildirir; daha çok düzenli veya resmî anlatımda kullanılır.",
+    "example": "The last train has left; therefore, we'll need a taxi.",
+    "translation": "Son tren kalktı; bu nedenle taksiye ihtiyacımız olacak.",
+    "level": "B1",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "However,...",
+    "meaning": "Ancak / bununla birlikte. Önceki düşünceye karşıt veya sınırlayıcı bilgi ekler.",
+    "example": "The room is small. However, it is very comfortable.",
+    "translation": "Oda küçük. Bununla birlikte çok rahat.",
+    "level": "B1",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
+  },
+  {
+    "front": "On the other hand,...",
+    "meaning": "Diğer yandan. Bir konunun karşıt yönünü sunar.",
+    "example": "The hotel is expensive. On the other hand, it's right in the city centre.",
+    "translation": "Otel pahalı. Diğer yandan tam şehir merkezinde.",
+    "level": "B1",
+    "topic": "Bağlaçlar ve yapılar",
+    "category": "Bağlaçlar ve Bağlayıcı Yapılar"
   }
 ];
