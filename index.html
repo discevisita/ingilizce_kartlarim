@@ -53,8 +53,8 @@
   const dailyPhraseCards=Array.isArray(window.DAILY_PATTERNS)?window.DAILY_PATTERNS:[];
   const dailyPhraseFronts=new Set(dailyPhraseCards.map(c=>normalize(c.front)));
   originalVerbs.forEach((c,i)=>{if(!dailyPhraseFronts.has(normalize(c.front)))addCard(c,'verbs',i)});
-  const existingSentenceFronts=new Set(decks.sentences.map(c=>normalize(c.front)));
-  dailyPhraseCards.forEach(c=>{if(!existingSentenceFronts.has(normalize(c.front)))decks.sentences.push({...c,meaning:'Günlük Kalıplar — '+c.meaning})});
+  const existingSentenceIndex=new Map(decks.sentences.map((c,i)=>[normalize(c.front),i]));
+  dailyPhraseCards.forEach(c=>{const found=existingSentenceIndex.get(normalize(c.front));const daily={...c,meaning:'Günlük Kalıplar — '+c.meaning};if(found===undefined){existingSentenceIndex.set(normalize(c.front),decks.sentences.length);decks.sentences.push(daily)}else{decks.sentences[found]={...decks.sentences[found],...daily}}});
   function categoryOf(card,source,index){
    const key=normalize(card.front),parts=key.split(/\s+/);
    const speech=new Set(["would you mind...?","do you mind if...?","could you possibly...?","would you like to...?","shall we...?","why don't we...?","let me...","how about...?","what if...?","as far as i know","to be honest","it depends on","by the way","would it be possible to...?","could you tell me...?","i would appreciate it if..."]);
