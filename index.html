@@ -37,6 +37,7 @@ body.card-style-standard .example{
 .lesson .lesson-note{color:#f4dca1}
 .lesson .lesson-contrast{color:#b9d7ff}
 .lesson .lesson-tip{color:#b8c4d9;font-size:12px;margin-top:10px}
+.lesson .lesson-forms{line-height:2.05;white-space:pre-wrap;margin-top:4px;margin-bottom:8px;padding:2px 0;}
 </style>
 <script src="./shared-language-data.js?v=2"></script>
 
@@ -276,7 +277,7 @@ body.card-style-standard .example{
     return;
    }
    add('Ne zaman ve neden kullanılır?',lesson.usage);
-   add('Kullanım kalıbı',lesson.forms);
+   add('Kullanım kalıbı',lesson.forms,'lesson-forms');
    add('Örnek cümleler',lesson.examples);
    add('Dikkat edilmesi gerekenler',lesson.note,'lesson-note');
    add('Karıştırılan yapılarla farkı',lesson.contrast,'lesson-contrast');
