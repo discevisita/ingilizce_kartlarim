@@ -93,9 +93,9 @@ For every content release:
 ## Current audit snapshot
 
 - Word records: 1,109; all are now loaded rather than silently limiting the app to the first 1,000.
-- Verb and verb-pattern records: 547.
+- Verb and verb-pattern records: 546.
 - Sentence records: 1,266.
-- Daily-expression records: 312.
+- Daily-expression records: 314.
 - Duplicate English fronts: none within each of the four content collections at the last structural check.
 - Missing required fields: none at the last structural check.
 - The 13 tense filters remain intact: 50 examples in each group except Past Perfect Continuous, which has 30.
@@ -116,7 +116,7 @@ A model-assisted, record-by-record semantic pass has now been completed across a
 - 1,109 word cards: meanings, example fit, common multiple senses, register and selected British/US distinctions.
 - 546 verb and multi-word pattern cards: pattern meaning, required prepositions/particles, gerund/infinitive complements, example fit and Turkish equivalents.
 - 1,266 sentence cards: English/Turkish alignment, including person, tense/aspect, negation, modality, time references and omitted/added details.
-- 313 daily expressions: naturalness, politeness, register and travel-context fit.
+- 314 daily expressions: naturalness, politeness, register and travel-context fit.
 
 ### Corrections made
 - Replaced unrelated Turkish sample text in tense metadata with accurate, reusable explanations of each tense.
@@ -127,9 +127,11 @@ A model-assisted, record-by-record semantic pass has now been completed across a
 - Added British-English distinctions: practise (verb) / practice (noun), programme (broadcast) / program (computing), flat / apartment, autumn / fall, city centre / downtown, motorway / highway, shopping centre / mall, queue, pushchair, bill and service charge.
 - Corrected the UK travel phrase for a visa so it does not assume a physical visa sticker, and added “I have a UK eVisa.”
 - Removed one duplicate get along with pattern and corrected additional verb-pattern translations.
+- Classified **be supposed to** as a grammar structure rather than a basic lexical verb.
+- Added **Here you are** as a natural A2 expression used when handing something to another person, with a restaurant/café example.
 
 ### Validation result
-- Counts: 1,109 words, 546 verb/pattern cards, 1,266 sentences and 313 daily expressions.
+- Counts: 1,109 words, 546 verb/pattern cards, 1,266 sentences and 314 daily expressions.
 - Exact duplicate card fronts: zero in each collection.
 - Missing required fields: zero in each collection.
 - All 13 tense groups are present; 50 examples in 12 groups and 30 in Past Perfect Continuous.
@@ -139,6 +141,9 @@ A model-assisted, record-by-record semantic pass has now been completed across a
 - This is a model-assisted linguistic review, not a guarantee that no nuance or regional preference remains to be improved. A final native-speaker/editorial proofread is still advisable before describing the translations as professionally certified.
 - Corpus-frequency ranking is not claimed. BNC2014 remains a usage reference, but an exact frequency-ranked deck requires checking the actual frequency lists and dispersion data item by item.
 
+
+### App runtime deck totals
+After cross-deck duplicate handling, the two visible tabs currently contain 1,541 word/verb cards and 1,578 sentence/expression cards. The latter includes 1,266 sentence records plus 314 daily-expression records, with two shared fronts merged.
 
 ### Verb-deck classification
 The 546 records are not all phrasal verbs. Their meaning notes now identify the record type: basic verb, verb-particle/preposition pattern, verb-noun collocation, auxiliary/grammar structure, gerund/infinitive pattern, conjunction/preposition phrase, travel expression, or fixed conversational chunk. This prevents learners from treating every multi-word item as a phrasal verb.
