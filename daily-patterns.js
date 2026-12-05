@@ -3193,8 +3193,7 @@ window.DAILY_PATTERNS = [
     "level": "B1",
     "topic": "Bağlaçlar ve yapılar",
     "category": "Bağlaçlar ve Bağlayıcı Yapılar"
-  }
-,
+  },
   {
     "front": "take a nap",
     "meaning": "Kısa süreli uyumak; kestirmek. Doğal kullanım: take a nap (❌ sleep a nap denmez).",
@@ -3212,5 +3211,176 @@ window.DAILY_PATTERNS = [
     "level": "A2",
     "topic": "Zaman ve süre",
     "category": "Zaman ve Süre İfadeleri"
+  },
+  {
+    "front": "hang on",
+    "meaning": "Biraz bekle; hatta bekle.",
+    "example": "Hang on a second. I need my keys.",
+    "translation": "Bir saniye bekle. Anahtarlarıma ihtiyacım var.",
+    "level": "A2",
+    "topic": "Sohbet ve Günlük İletişim",
+    "category": "Sohbet ve Günlük İletişim"
+  },
+  {
+    "front": "hold on",
+    "meaning": "Biraz bekle; telefonda hatta kal.",
+    "example": "Hold on, please. I'll check that for you.",
+    "translation": "Biraz bekleyin lütfen. Sizin için kontrol edeceğim.",
+    "level": "A2",
+    "topic": "Telefon ve İletişim",
+    "category": "Telefon ve İletişim"
+  },
+  {
+    "front": "show up",
+    "meaning": "Gelmek; ortaya çıkmak (özellikle beklenen yere).",
+    "example": "He didn't show up last night.",
+    "translation": "Dün gece gelmedi.",
+    "level": "B1",
+    "topic": "Sohbet ve Günlük İletişim",
+    "category": "Sohbet ve Günlük İletişim"
+  },
+  {
+    "front": "might as well",
+    "meaning": "Madem öyle, bari ...; başka daha iyi seçenek yoksa yapılan öneri.",
+    "example": "It's getting late. We might as well go home.",
+    "translation": "Geç oluyor. Bari eve gidelim.",
+    "level": "B1",
+    "topic": "Fikirler ve Tepkiler",
+    "category": "Fikirler ve Tepkiler"
+  },
+  {
+    "front": "can't help doing something",
+    "meaning": "Kendini ... yapmaktan alamamak; ...meden edememek. Ardından fiil-ing gelir.",
+    "example": "I can't help laughing when I watch this scene.",
+    "translation": "Bu sahneyi izlerken gülmeden edemiyorum.",
+    "level": "B1",
+    "topic": "Duygular ve Tepkiler",
+    "category": "Duygular ve Tepkiler"
+  },
+  {
+    "front": "No way!",
+    "meaning": "Asla; mümkün değil; şaşkınlık veya inanmama ifadesi. Tonlamaya göre anlamı değişir.",
+    "example": "No way! You met the actor?",
+    "translation": "Yok artık! Oyuncuyla mı tanıştın?",
+    "level": "A2",
+    "topic": "Duygular ve Tepkiler",
+    "category": "Duygular ve Tepkiler"
+  },
+  {
+    "front": "You bet.",
+    "meaning": "Tabii ki; elbette. Samimi ve doğal bir onay ifadesi.",
+    "example": "Can you help me? You bet!",
+    "translation": "Bana yardım edebilir misin? Tabii ki!",
+    "level": "B1",
+    "topic": "Rica ve Nezaket",
+    "category": "Rica ve Nezaket"
+  },
+  {
+    "front": "I'm afraid ...",
+    "meaning": "Üzgünüm ama; maalesef. Kibarca olumsuz veya hoş olmayan bilgi verirken kullanılır.",
+    "example": "I'm afraid we are fully booked tonight.",
+    "translation": "Maalesef bu akşam tamamen doluyuz.",
+    "level": "B1",
+    "topic": "Rica ve Nezaket",
+    "category": "Rica ve Nezaket"
+  },
+  {
+    "front": "at least",
+    "meaning": "En azından.",
+    "example": "At least we know the truth now.",
+    "translation": "En azından artık gerçeği biliyoruz.",
+    "level": "A2",
+    "topic": "Fikirler ve Tepkiler",
+    "category": "Fikirler ve Tepkiler"
+  },
+  {
+    "front": "for a while",
+    "meaning": "Bir süreliğine; bir müddet.",
+    "example": "Let's stay here for a while.",
+    "translation": "Bir süre burada kalalım.",
+    "level": "A2",
+    "topic": "Zaman ve Süre İfadeleri",
+    "category": "Zaman ve Süre İfadeleri"
+  },
+  {
+    "front": "in a hurry",
+    "meaning": "Acele içinde; acele ediyor olmak.",
+    "example": "Sorry, I'm in a hurry.",
+    "translation": "Üzgünüm, acelem var.",
+    "level": "A2",
+    "topic": "Günlük Yaşam",
+    "category": "Günlük Yaşam"
+  },
+  {
+    "front": "What do you mean?",
+    "meaning": "Ne demek istiyorsun? Açıklama istemek veya şaşkınlık belirtmek için kullanılır.",
+    "example": "What do you mean? I don't understand.",
+    "translation": "Ne demek istiyorsun? Anlamıyorum.",
+    "level": "A2",
+    "topic": "Anlama ve İletişim",
+    "category": "Anlama ve İletişim"
+  },
+  {
+    "front": "Are you kidding?",
+    "meaning": "Şaka mı yapıyorsun? Şaşkınlık veya inanmama bildirir.",
+    "example": "Are you kidding? That's fantastic!",
+    "translation": "Şaka mı yapıyorsun? Bu harika!",
+    "level": "A2",
+    "topic": "Duygular ve Tepkiler",
+    "category": "Duygular ve Tepkiler"
+  },
+  {
+    "front": "That makes sense.",
+    "meaning": "Bu mantıklı; şimdi anlaşıldı.",
+    "example": "That makes sense. Thanks for explaining.",
+    "translation": "Bu mantıklı. Açıklama için teşekkürler.",
+    "level": "B1",
+    "topic": "Anlama ve İletişim",
+    "category": "Anlama ve İletişim"
+  },
+  {
+    "front": "It sounds like ...",
+    "meaning": "Kulağa ... gibi geliyor; duyulana göre izlenim belirtir.",
+    "example": "It sounds like you had a great time.",
+    "translation": "Kulağa çok güzel vakit geçirmişsin gibi geliyor.",
+    "level": "B1",
+    "topic": "Anlama ve İletişim",
+    "category": "Anlama ve İletişim"
+  },
+  {
+    "front": "I'm just saying ...",
+    "meaning": "Sadece söylüyorum ...; görüşü yumuşatarak belirtir.",
+    "example": "I'm just saying we should be careful.",
+    "translation": "Sadece dikkatli olmamız gerektiğini söylüyorum.",
+    "level": "B1",
+    "topic": "Sohbet ve Günlük İletişim",
+    "category": "Sohbet ve Günlük İletişim"
+  },
+  {
+    "front": "kind of",
+    "meaning": "Biraz; bir bakıma; tam olarak değil ama ... gibi. Günlük konuşmada sık geçer.",
+    "example": "I'm kind of tired today.",
+    "translation": "Bugün biraz yorgunum.",
+    "level": "A2",
+    "topic": "Sohbet ve Günlük İletişim",
+    "category": "Sohbet ve Günlük İletişim"
+  },
+  {
+    "front": "sort of",
+    "meaning": "Biraz; aşağı yukarı; bir bakıma. Kind of ile benzer, konuşma dilindedir.",
+    "example": "I sort of understand what you mean.",
+    "translation": "Ne demek istediğini aşağı yukarı anlıyorum.",
+    "level": "B1",
+    "topic": "Sohbet ve Günlük İletişim",
+    "category": "Sohbet ve Günlük İletişim"
+  },
+  {
+    "front": "whatever",
+    "meaning": "Her neyse; ne olursa olsun; ne ... ise. Tonlamaya göre kayıtsız veya umursamaz duyulabilir.",
+    "example": "Whatever happens, call me.",
+    "translation": "Ne olursa olsun beni ara.",
+    "level": "B1",
+    "topic": "Sohbet ve Günlük İletişim",
+    "category": "Sohbet ve Günlük İletişim"
   }
 ];
