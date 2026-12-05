@@ -110,21 +110,34 @@ The card audio defaults to British English (`en-GB`) to match the app's UK-learn
 
 ## Semantic review log — 5 December 2026
 
-This review is being performed in controlled batches. Structural validation is not treated as semantic approval.
+A model-assisted, record-by-record semantic pass has now been completed across all four content collections. This is separate from structural validation and does not amount to certification by a professional human translator or a UK native-speaker panel.
 
-### Changes made in this pass
-- Rewrote the tense descriptions so they explain the function of the tense instead of embedding unrelated Turkish sample sentences.
-- Rebuilt the 50 Future Simple and 50 Be going to cards with aligned English subjects, Turkish person endings, and natural future/plan translations.
-- Corrected a duration mismatch in Future Perfect Continuous cards and aligned the English and Turkish time spans.
-- Refined high-impact lexical notes for polysemous items and common patterns: get, take, make, look, turn, since, while, over, through, by, mind, miss, book, charge, bill, coach, and modal/verb constructions.
-- Added British-English distinctions where relevant: practise (verb) / practice (noun), programme (general broadcast/event) / program (computing), flat (common UK everyday term) / apartment, autumn / fall, queue, pushchair, and bill.
-- Corrected several example translations and replaced a US-leaning stroller item with pushchair.
+### Scope reviewed
+- 1,109 word cards: meanings, example fit, common multiple senses, register and selected British/US distinctions.
+- 546 verb and multi-word pattern cards: pattern meaning, required prepositions/particles, gerund/infinitive complements, example fit and Turkish equivalents.
+- 1,266 sentence cards: English/Turkish alignment, including person, tense/aspect, negation, modality, time references and omitted/added details.
+- 313 daily expressions: naturalness, politeness, register and travel-context fit.
 
-### Status and limits
-- Counts remain 1,109 words, 546 verb records, 1,266 sentence records, and 313 daily patterns.
-- The changes above are targeted semantic corrections, not a completed line-by-line human review of every record.
-- Remaining work: review all remaining word senses and collocations; distinguish lexical verbs from phrasal verbs and verb-preposition patterns; check every sentence translation for person, tense, polarity, modality and meaning; and review every daily expression for naturalness and register.
-- Corpus-frequency ranking is still not claimed. BNC2014 is the reference for contemporary British usage, but a frequency-ranked deck requires checking actual wordlist data and dispersion, not merely selecting plausible words.
+### Corrections made
+- Replaced unrelated Turkish sample text in tense metadata with accurate, reusable explanations of each tense.
+- Rebuilt Future Simple and Be going to examples/translations to distinguish prediction from prior intention and to align Turkish person endings.
+- Corrected future-perfect subordinate clauses and future-perfect-continuous duration references.
+- Fixed a range of mistranslations, missing or added referents, awkward Turkish phrasing and ambiguous pronoun references.
+- Improved polysemous-word notes and examples for items including get, take, make, just, since, as, like, while, over, through, by, miss, book, charge, bill, coach, mind and others.
+- Added British-English distinctions: practise (verb) / practice (noun), programme (broadcast) / program (computing), flat / apartment, autumn / fall, city centre / downtown, motorway / highway, shopping centre / mall, queue, pushchair, bill and service charge.
+- Corrected the UK travel phrase for a visa so it does not assume a physical visa sticker, and added “I have a UK eVisa.”
+- Removed one duplicate get along with pattern and corrected additional verb-pattern translations.
+
+### Validation result
+- Counts: 1,109 words, 546 verb/pattern cards, 1,266 sentences and 313 daily expressions.
+- Exact duplicate card fronts: zero in each collection.
+- Missing required fields: zero in each collection.
+- All 13 tense groups are present; 50 examples in 12 groups and 30 in Past Perfect Continuous.
+- JavaScript syntax check passed; cache-busting references were refreshed.
+
+### Limits that remain explicit
+- This is a model-assisted linguistic review, not a guarantee that no nuance or regional preference remains to be improved. A final native-speaker/editorial proofread is still advisable before describing the translations as professionally certified.
+- Corpus-frequency ranking is not claimed. BNC2014 remains a usage reference, but an exact frequency-ranked deck requires checking the actual frequency lists and dispersion data item by item.
 
 
 ### Verb-deck classification
