@@ -78,7 +78,7 @@
    return 'other';
   }
   originalWords.forEach((c,i)=>{combined[sourceMap.words[i]].category=categoryOf(c,'words',i)});
-  originalVerbs.forEach((c,i)=>{const target=sourceMap.verbs[i];if(combined[target].category==='other'||combined[target].category===undefined)combined[target].category=categoryOf(c,'verbs',i)});
+  originalVerbs.forEach((c,i)=>{const target=sourceMap.verbs[i];if(target!==undefined&&(combined[target].category==='other'||combined[target].category===undefined))combined[target].category=categoryOf(c,'verbs',i)});
   decks.words=combined;decks.verbs=[];
   let deck='words',idx=0,visible=[];
   const names=['Simple Present','Present Continuous','Simple Past','Past Continuous','Present Perfect','Present Perfect Continuous','Past Perfect','Past Perfect Continuous','Future Simple (will)','Be going to','Future Continuous','Future Perfect','Future Perfect Continuous'];
