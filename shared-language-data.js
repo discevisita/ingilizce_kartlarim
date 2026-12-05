@@ -716,7 +716,7 @@ window.PRONOUN_LESSONS = [
   {
     "name": "Özne zamirleri",
     "usage": "Cümlede işi yapan kişiyi veya varlığı gösterir. Genellikle çekimli fiilden önce kullanılır. Türkçede özne bazen söylenmese de İngilizcede özne çoğu cümlede açıkça bulunur.",
-    "forms": "I / you / he / she / it / we / they + fiil\nHe / she / it ile Simple Present olumlu cümlede fiile -s/-es gelir.\nÖzne zamiri fiilden önce gelir; nesne zamiriyle yer değiştirmez.",
+    "forms": "I / you / he / she / it / we / they + verb\n\nI / you / he / she / it / we / they + fiil\n\nHe / she / it + verb-s/-es (Simple Present affirmative)\n\nHe / she / it + fiil-s/-es (Geniş zamanda olumlu cümle)\n\nSubject pronoun + verb\n\nÖzne zamiri + fiil",
     "examples": "I work in a hotel. — Bir otelde çalışıyorum.\nShe speaks English very well. — Çok iyi İngilizce konuşur.\nThey are waiting for us. — Bizi bekliyorlar.",
     "note": "You hem tekil hem çoğul 'sen/siz' anlamına gelebilir. It cansız varlıklar, hayvanlar ve hava/saati bildiren yapılarda kullanılır. He/she seçimi kişiye göre yapılır.",
     "contrast": "I called him. cümlesinde I işi yapan özne, him ise aranan kişidir. Özne ve nesne görevlerini karıştırma."
@@ -724,7 +724,7 @@ window.PRONOUN_LESSONS = [
   {
     "name": "Nesne zamirleri",
     "usage": "Fiilin veya edatın etkilediği kişiyi/varlığı belirtir. Özne zamirleri gibi cümlenin öznesi olarak kullanılmaz; çoğunlukla fiilden ya da edattan sonra gelir.",
-    "forms": "me / you / him / her / it / us / them\nÖzne + fiil + nesne zamiri\nEdat + nesne zamiri (with me, for her, to them)",
+    "forms": "me / you / him / her / it / us / them\n\nbeni / seni-sizi / onu / onu / onu / bizi / onları\n\nSubject + verb + object pronoun\n\nÖzne + fiil + nesne zamiri\n\nPreposition + object pronoun (with me, for her, to them)\n\nEdat + nesne zamiri (benimle, onun için, onlara)",
     "examples": "Can you help me? — Bana yardım edebilir misin?\nI saw him at the station. — Onu istasyonda gördüm.\nThis present is for them. — Bu hediye onlar için.",
     "note": "İngilizcede 'I saw he' değil 'I saw him' denir. 'Between you and me' doğrudur; edattan sonra nesne zamiri kullanılır.",
     "contrast": "She knows I. yanlış; She knows me. doğru. She knows I cümlesinde özne biçimi nesne konumunda kullanılmış olur."
@@ -732,7 +732,7 @@ window.PRONOUN_LESSONS = [
   {
     "name": "İyelik sıfatları",
     "usage": "Bir şeyin kime ait olduğunu belirtir ve mutlaka ardından bir isim gelir. Tek başına isim yerine kullanılamaz.",
-    "forms": "my / your / his / her / its / our / their + isim\nİyelik sıfatı + isim\nİsim tekil/çoğul olabilir; iyelik sıfatı sahip olunan şeye göre değil, sahibine göre seçilir.",
+    "forms": "my / your / his / her / its / our / their + noun\n\nbenim / senin-sizin / onun / onun / onun / bizim / onların + isim\n\nPossessive adjective + noun\n\nİyelik sıfatı + isim\n\nThe possessive adjective agrees with the owner, not with the thing owned.\n\nİyelik sıfatı, sahip olunan şeye değil sahibine göre seçilir.",
     "examples": "This is my passport. — Bu benim pasaportum.\nTheir children are at school. — Onların çocukları okulda.\nHer phone is on the table. — Onun telefonu masanın üzerinde.",
     "note": "its iyelik bildirir; it's ise it is veya it has kısaltmasıdır. His erkek sahibin, her kadın sahibin iyelik sıfatı olarak kullanılabilir.",
     "contrast": "This is my bag. doğru; This bag is my. yanlış. İsimden sonra tek başına iyelik zamiri (mine) gerekir."
@@ -740,7 +740,7 @@ window.PRONOUN_LESSONS = [
   {
     "name": "İyelik zamirleri",
     "usage": "Sahipliği bildirir ve ismin yerine geçer. Ardından tekrar isim getirilmez; böylece aynı ismi tekrar etmeyiz.",
-    "forms": "mine / yours / his / hers / ours / theirs\nÖzne + be + iyelik zamiri\nİyelik zamiri tek başına isim grubunun yerini tutar.",
+    "forms": "mine / yours / his / hers / ours / theirs\n\nbenimki / seninki-sizinki / onunki / onunki / bizimki / onlarınki\n\nSubject + be + possessive pronoun\n\nÖzne + be (am / is / are) + iyelik zamiri\n\nPossessive pronoun (without a noun)\n\nİyelik zamiri (ardından isim gelmeden, ismin yerine)",
     "examples": "This seat is mine. — Bu koltuk benim.\nIs that umbrella yours? — Şu şemsiye senin mi?\nTheir room is larger than ours. — Onların odası bizimkinden daha büyük.",
     "note": "İyelik zamirlerinde apostrof kullanılmaz: yours, hers, ours, theirs. 'Her' iyelik sıfatı olabilir; 'hers' iyelik zamiridir.",
     "contrast": "my + isim (my bag); mine tek başına (The bag is mine). 'mine bag' denmez."
@@ -748,7 +748,7 @@ window.PRONOUN_LESSONS = [
   {
     "name": "Dönüşlülük zamirleri",
     "usage": "Özne ile nesne aynı kişiyse veya kişi eylemi kendi başına yaptığını özellikle vurguluyorsa kullanılır.",
-    "forms": "myself / yourself / himself / herself / itself / ourselves / yourselves / themselves\nÖzne + fiil + dönüşlülük zamiri\nVurgu için isimden/özne zamirinden sonra da kullanılabilir: I did it myself.",
+    "forms": "myself / yourself / himself / herself / itself / ourselves / yourselves / themselves\n\nkendim / kendin-kendiniz / kendisi / kendisi / kendisi / kendimiz / kendiniz / kendileri\n\nSubject + verb + reflexive pronoun\n\nÖzne + fiil + dönüşlülük zamiri\n\nSubject + verb + object + reflexive pronoun (emphasis)\n\nÖzne + fiil + nesne + dönüşlülük zamiri (vurgu için)\n\nI did it myself. — I did it on my own.\n\nBunu kendim yaptım. — Bunu kendi başıma yaptım.",
     "examples": "I taught myself English. — İngilizceyi kendi kendime öğrendim.\nShe looked at herself in the mirror. — Aynada kendine baktı.\nWe prepared everything ourselves. — Her şeyi kendimiz hazırladık.",
     "note": "Dönüşlülük zamiri özneyle uyumlu olmalıdır: I–myself, he–himself, they–themselves. 'Myself went' denmez; özne olarak I gerekir.",
     "contrast": "I cut me. yerine I cut myself. kullanılır; çünkü kesen ve kesilen aynı kişidir."
