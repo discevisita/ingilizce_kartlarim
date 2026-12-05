@@ -127,9 +127,6 @@
     migrateOldWordIndices(two.words);migrateOldSentenceIndices(two.sentences);
    }else{
     let old={};try{old=JSON.parse(localStorage.getItem('ik-progress')||'{}')||{}}catch(e){}
-    const mapped=new Set();
-    (Array.isArray(old.words)?old.words:[]).forEach(n=>{if(Number.isInteger(n)&&sourceMap.words[n]!==undefined)mapped.add(sourceMap.words[n])});
-    (Array.isArray(old.verbs)?old.verbs:[]).forEach(n=>{if(Number.isInteger(n)&&sourceMap.verbs[n]!==undefined)mapped.add(sourceMap.verbs[n])});
     (Array.isArray(old.words)?old.words:[]).forEach(n=>{if(Number.isInteger(n)&&sourceMap.words[n]!==undefined)wordDone.add(sourceMap.words[n]);else if(Number.isInteger(n)&&originalWords[n]&&phraseIndexByFront.has(normalize(originalWords[n].front)))phraseDone.add(phraseIndexByFront.get(normalize(originalWords[n].front)))});
     (Array.isArray(old.verbs)?old.verbs:[]).forEach(n=>{if(Number.isInteger(n)&&sourceMap.verbs[n]!==undefined)wordDone.add(sourceMap.verbs[n]);else if(Number.isInteger(n)&&originalVerbs[n]&&phraseIndexByFront.has(normalize(originalVerbs[n].front)))phraseDone.add(phraseIndexByFront.get(normalize(originalVerbs[n].front)))});
     migrateOldSentenceIndices(old.sentences);
