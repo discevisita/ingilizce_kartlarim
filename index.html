@@ -29,8 +29,8 @@
 
 <div class="note" id="note">İçerikler yükleniyor…</div>
 </main>
-<script src="./data.js?v=87"></script>
-<script src="./daily-patterns.js?v=7"></script>
+<script src="./data.js?v=88"></script>
+<script src="./daily-patterns.js?v=8"></script>
 <script>
 (function(){
  'use strict';
@@ -41,7 +41,7 @@
    $('note').textContent='Kart verileri yüklenemedi. Sayfayı yeniden açın.';return;
   }
   // Ana yapı: Kelimeler ve Cümleler; cümlelerde 13 zaman ve zamansız günlük kalıplar.
-  const originalWords=decks.words.slice(0,1000),originalVerbs=decks.verbs.slice();
+  const originalWords=decks.words.slice(),originalVerbs=decks.verbs.slice();
   const normalize=s=>String(s||'').trim().toLocaleLowerCase('en');
   const combined=[],combinedIndex=new Map(),sourceMap={words:[],verbs:[]};
   function addCard(card,source,index){
