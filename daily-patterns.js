@@ -3194,4 +3194,23 @@ window.DAILY_PATTERNS = [
     "topic": "Bağlaçlar ve yapılar",
     "category": "Bağlaçlar ve Bağlayıcı Yapılar"
   }
+,
+  {
+    "front": "take a nap",
+    "meaning": "Kısa süreli uyumak; kestirmek. Doğal kullanım: take a nap (❌ sleep a nap denmez).",
+    "example": "I'm going to take a nap after lunch.",
+    "translation": "Öğle yemeğinden sonra biraz kestireceğim.",
+    "level": "A2",
+    "topic": "Günlük rutinler",
+    "category": "Günlük Yaşam"
+  },
+  {
+    "front": "till / until",
+    "meaning": "-e kadar. İkisi de bir zamanın veya olayın son sınırını belirtir. Till daha çok günlük konuşmada; until hem konuşmada hem yazıda kullanılır.",
+    "example": "Please wait here until I come back.",
+    "translation": "Ben dönene kadar lütfen burada bekleyin.",
+    "level": "A2",
+    "topic": "Zaman ve süre",
+    "category": "Zaman ve Süre İfadeleri"
+  }
 ];
