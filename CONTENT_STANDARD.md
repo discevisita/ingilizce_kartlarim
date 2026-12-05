@@ -159,3 +159,8 @@ Added seven practical A2 cards covering the purpose of the visit, length of stay
 ### British everyday vocabulary expansion — 5 December 2026
 
 Added 22 high-utility words and expressions to the word collection: mate, cheers, queue, loo, lift, flat, rubbish, brilliant, knackered, fancy, takeaway, chemist's, postcode, petrol, motorway, roundabout, lovely, anyway, maybe, stuff, pretty and properly. Entries include UK-specific usage/register notes where relevant and original English examples with Turkish translations. This is a practical British-English supplement, not a claim that these items occupy exact corpus frequency ranks.
+
+
+### Sentence and expression separation — 5 December 2026
+
+The default “Tüm cümleler” view now excludes records tagged as “Günlük Kalıplar”, preventing standalone expressions and conjunctions from appearing mixed into full-sentence tense practice. These records remain accessible through the separate “Günlük Kalıplar ve İfadeler” filter. “in case” and “even if” are classified under “Bağlaçlar ve yapılar”; “I mean” and “Fair enough” under “Günlük konuşma”.
