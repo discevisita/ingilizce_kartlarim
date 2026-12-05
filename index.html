@@ -93,7 +93,7 @@
    if(parts.length===1&&(commonNouns.has(key)||nounSuffixes.some(x=>key.endsWith(x))))return 'noun';
    return 'other';
   }
-  originalWords.forEach((c,i)=>{combined[sourceMap.words[i]].category=categoryOf(c,'words',i)});
+  originalWords.forEach((c,i)=>{const target=sourceMap.words[i];if(target!==undefined)combined[target].category=categoryOf(c,'words',i)});
   originalVerbs.forEach((c,i)=>{const target=sourceMap.verbs[i];if(target!==undefined&&(combined[target].category==='other'||combined[target].category===undefined))combined[target].category=categoryOf(c,'verbs',i)});
   decks.words=combined;decks.verbs=[];
   let deck='words',idx=0,visible=[];
